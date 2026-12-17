@@ -1,5 +1,7 @@
 # INDEX — Komentár k zákonu č. 301/2005 Z. z., Trestný poriadok
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 - [00-uvod.md](00-uvod.md) — Komentár k zákonu č. 301/2005 Z. z., Trestný poriadok
 - [01-prva-cast-prva-druha-hlava-a.md](01-prva-cast-prva-druha-hlava-a.md) — Prvá časť, Prvá a Druhá hlava (I.) — Základné ustanovenia, Súd a osoby zúčastnené na konaní, I. (§ 1 – § 33a)
 - [02-prva-cast-druha-tretia-hlava-b.md](02-prva-cast-druha-tretia-hlava-b.md) — Prvá časť, Druhá hlava (II.) a Tretia hlava — Súd a osoby zúčastnené na konaní, II., Všeobecné ustanovenia o úkonoch trestného konania (§ 33b – § 70)

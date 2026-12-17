@@ -603,6 +603,11 @@ Poskytovateľ služieb predloží požadovaný údaj alebo jeho kópiu priamo or
 >
 > *(14) Agent môže plniť svoje úlohy i na území iného štátu. O jeho vyslaní do zahraničia po predchádzajúcom súhlase príslušných orgánov štátu, na ktorého území má pôsobiť, a na základe príkazu podľa odseku 5 rozhoduje prezident Policajného zboru, ak medzinárodná zmluva neustanovuje iný postup. Rovnako sa postupuje, ak má na území Slovenskej republiky pôsobiť ako agent príslušník iného štátu.*
 
+**Judikatúra (z miestnych zdrojov) — § 117**
+
+- <a name="jud-sk-147367"></a>*NS SR* [1Tdo/66/2015](https://www.nsud.sk/data/att/2fe/686718.e4a146.pdf#page=9) — 2017-04-12, PDF, s. 9 · [karta rozhodnutia](judikatura/NS-SR-1Tdo-66-2015.md) · Historická citácia, [znenie ku dňu rozhodnutia](https://static.slov-lex.sk/static/SK/ZZ/2005/301/20170101.html#paragraf-117) sa líši od znenia v komentári.
+  > „K námietke obvineného týkajúcej sa neprípustnej aktivity agentov najvyšší súd uvádza, že v zmysle § 117 ods. 2 Tr. por. konanie agenta musí byť v súlade s účelom tohto zákona a musí byť úmerné protiprávnosti konania, na odhaľovaní, zisťovaní alebo usvedčovaní ktorého sa zúčastňuje.“
+
 **Výklad:**
 
 Použitie agenta je najhlbším zásahom operatívno-pátracej povahy do práv osôb, keďže nejde len o pasívne získavanie informácií, ale o aktívnu, utajovanú účasť príslušníka orgánov činných v trestnom konaní (alebo inej poverenej osoby) na dianí, ktoré je predmetom vyšetrovania. Vecná pôsobnosť je preto obmedzená na najzávažnejšiu trestnú činnosť — zločiny, korupciu, extrémizmus, zneužívanie právomoci verejného činiteľa, poškodzovanie finančných záujmov EÚ a legalizáciu výnosov — a podmienená tak subsidiaritou (podstatné sťaženie iným spôsobom), ako aj existenciou konkrétneho podozrenia zo spáchaného alebo pripravovaného trestného činu (odsek 1).
