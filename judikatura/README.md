@@ -1,0 +1,9 @@
+# Judikatúra NS SR
+
+Výber citácií z odôvodnení. Číslo strany odkazuje na PDF súdu. Použiteľnosť na konkrétny prípad a časové znenie predpisu treba overiť osobitne.
+
+| Ustanovenie | Spisová značka | Dátum | Zdroj |
+|---|---|---|---|
+| [§ 117](../04-prva-cast-stvrta-piata-hlava-b.md#jud-sk-147367) | [1Tdo/66/2015](NS-SR-1Tdo-66-2015.md) | 2017-04-12 | [PDF, s. 9](https://www.nsud.sk/data/att/2fe/686718.e4a146.pdf#page=9) |
+| [§ 379](../12-tretia-cast-osma-hlava-mimoriadne-opravne-prostriedky.md#jud-sk-149364) | [6Tdo/6/2017](NS-SR-6Tdo-6-2017.md) | 2017-02-22 | [PDF, s. 4](https://www.nsud.sk/data/att/7da/651766.b3bc65.pdf#page=4) |
+| [§ 417](../13-stvrta-cast-prva-hlava-vykon-trestov.md#jud-sk-147550) | [6Urtos/2/2017](NS-SR-6Urtos-2-2017.md) | 2017-04-05 | [PDF, s. 3](https://www.nsud.sk/data/att/c6c/577199.5843fa.pdf#page=3) |

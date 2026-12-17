@@ -1,10 +1,12 @@
 # Komentár k zákonu č. 301/2005 Z. z., Trestný poriadok
 
+[Výber z judikatúry NS SR](judikatura/README.md)
+
 > **Téma kapitoly:** Tento komentár vykladá **Trestný poriadok (TP)** — procesný kódex slovenského trestného konania, ktorý s účinnosťou od 1. januára 2006 nahradil dovtedajší Trestný poriadok (141/1961 Zb.). Zákon nadväzuje na Trestný zákon (300/2005 Z. z. — pozor, ide o samostatný, hmotnoprávny kódex komentovaný v sesterskom repozitári [Komentar-SK-TZ-300-2005](https://github.com/LexaurinTheDog/Komentar-SK-TZ-300-2005)) a upravuje postup orgánov činných v trestnom konaní a súdov. Zákon má sedem častí: **Všeobecné ustanovenia** (§ 1 – § 195 — základné zásady, súd a osoby zúčastnené na konaní, úkony trestného konania, zaistenie osôb a vecí, zabezpečovanie informácií, dokazovanie, rozhodnutia, sťažnosť), **Predsúdne konanie** (§ 196 – § 236 — postup pred začatím trestného stíhania, prípravné konanie, dozor prokurátora), **Súdne konanie** (§ 237 – § 405d — konanie pred súdom prvej inštancie, hlavné pojednávanie, verejné a neverejné zasadnutie, odvolanie, osobitné spôsoby konania, mimoriadne opravné prostriedky), **Vykonávacie konanie** (§ 406 – § 476 — výkon trestov, výkon ochranných opatrení, zahladenie odsúdenia, milosť a amnestia), **Právny styk s cudzinou** (§ 477 – § 552 — extradícia, právna pomoc), **Trovy trestného konania** (§ 553 – § 559) a **Spoločné, prechodné a záverečné ustanovenia** (§ 560 – § 569).
 
 ## O tomto komentári
 
-Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **18. 8. 2026**). Nevyužíva žiadnu živú právnu databázu. Táto prvá verzia obsahuje doslovné znenie a vecný výklad každého ustanovenia; judikatúra a kazuistika budú doplnené neskôr, rovnako ako u sesterských komentárov [Komentar-SK-TZ-300-2005](https://github.com/LexaurinTheDog/Komentar-SK-TZ-300-2005), [Komentar-SK-SSP-162-2015](https://github.com/LexaurinTheDog/Komentar-SK-SSP-162-2015), [Komentar-SK-ZP-311-2001](https://github.com/LexaurinTheDog/Komentar-SK-ZP-311-2001) a [Komentar-SK-CSP-160-2015](https://github.com/LexaurinTheDog/Komentar-SK-CSP-160-2015).
+Komentár vznikol **výhradne z miestne dostupných materiálov** — konsolidovaného znenia zo štátneho portálu [Slov-Lex](https://www.slov-lex.sk/) (znenie účinné od **18. 8. 2026**). Nevyužíva žiadnu živú právnu databázu. Táto prvá verzia obsahuje doslovné znenie a vecný výklad každého ustanovenia.
 
 ## Základné údaje
 

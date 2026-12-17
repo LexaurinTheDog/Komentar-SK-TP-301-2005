@@ -280,6 +280,11 @@ Odsek 2 rieši osobitnú situáciu podmienečného prepustenia spojeného s kont
 >
 > *(3) Proti uzneseniu podľa § 415 ods. 3 je prípustná sťažnosť proti výroku o určení dĺžky skúšobnej doby. Proti ostatným rozhodnutiam podľa § 415 a § 416 je prípustná sťažnosť, ktorá má odkladný účinok.*
 
+**Judikatúra (z miestnych zdrojov) — § 417**
+
+- <a name="jud-sk-147550"></a>*NS SR* [6Urtos/2/2017](https://www.nsud.sk/data/att/c6c/577199.5843fa.pdf#page=3) — 2017-04-05, PDF, s. 3 · [karta rozhodnutia](judikatura/NS-SR-6Urtos-2-2017.md) · Historická citácia, [znenie ku dňu rozhodnutia](https://static.slov-lex.sk/static/SK/ZZ/2005/301/20170101.html#paragraf-417) sa líši od znenia v komentári.
+  > „V zmysle § 417 ods. 2 Tr. por. pred rozhodnutím o podmienečnom prepustení musí byť odsúdený vyslúchnutý.“
+
 **Výklad:**
 
 Miestna príslušnosť sa opäť riadi princípom blízkosti k výkonu trestu — o samotnom prepustení rozhoduje súd v obvode výkonu trestu, o následnom osvedčení rozhoduje ten istý súd, ktorý prepustenie nariadil, čím sa zachováva kontinuita rozhodovania v rukách jedného súdu počas celej skúšobnej doby.
