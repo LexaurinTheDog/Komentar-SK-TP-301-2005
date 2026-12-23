@@ -332,6 +332,11 @@ Prvým krokom po predložení veci dovolaciemu súdu je predbežné preskúmanie
 >
 > *(3) Predseda senátu dovolacieho súdu preruší dovolacie konanie, ak požiada Európsky súd pre ľudské práva o vydanie poradného stanoviska k zásadným otázkam týkajúcim sa výkladu alebo uplatňovania práv a slobôd uvedených v Dohovore o ochrane ľudských práv a základných slobôd. Ak je dovolacie konanie prerušené podľa predchádzajúcej vety, môže predseda senátu dovolacieho súdu v dovolacom konaní pokračovať aj vtedy, ak Európsky súd pre ľudské práva poradné stanovisko nevydal a sú na pokračovanie v dovolacom konaní závažné dôvody.*
 
+**Judikatúra (z miestnych zdrojov) — § 379**
+
+- <a name="jud-sk-149364"></a>*NS SR* [6Tdo/6/2017](https://www.nsud.sk/data/att/7da/651766.b3bc65.pdf#page=4) — 2017-02-22, PDF, s. 4 · [karta rozhodnutia](judikatura/NS-SR-6Tdo-6-2017.md) · Historická citácia, [znenie ku dňu rozhodnutia](https://static.slov-lex.sk/static/SK/ZZ/2005/301/20170101.html#paragraf-379) sa líši od znenia v komentári.
+  > „Najvyšší súd môže v zmysle § 379 ods. 2 Tr. por. vykonať vyšetrovanie v obmedzenom rozsahu, a to iba za účelom objasnenia takých okolností, ktoré sú potrebných na rozhodnutie o dovolaní.“
+
 **Výklad:**
 
 Zistí-li predseda senátu formálne nedostatky dovolania, ktoré sú odstrániteľné, vyzve dovolateľa (resp. obhajcu obvineného) na ich odstránenie v primeranej lehote namiesto toho, aby dovolanie hneď odmietol — ide o prejav zásady minimalizácie formalistických zásahov do práva na prístup k mimoriadnemu opravnému prostriedku. Až márne uplynutie takto poskytnutej lehoty umožňuje dovolanie odmietnuť podľa § 382 písm. d) alebo e).
