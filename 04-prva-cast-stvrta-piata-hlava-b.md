@@ -32,6 +32,22 @@ Osobitný režim platí pre veci hroziace skazou (odsek 3) — tie sa predajú v
 
 Rozhodovacia právomoc je zverená predsedovi senátu, v prípravnom konaní prokurátorovi alebo policajtovi; proti uzneseniu o vrátení a vydaní veci je prípustná sťažnosť s odkladným účinkom, zatiaľ čo proti ostatným uzneseniam (napríklad o predaji či zničení) sťažnosť prípustná nie je. Odsek 6 upravuje procesný postup pri odovzdaní prepadnutého majetku do správy štátu po márnom uplynutí lehoty.
 
+**Žiadosť o vrátenie pred rozhodnutím o prepadnutí.** Na žiadosť obžalovaného o vrátenie počítačov a telefónu súd najprv uznesením vyslovil, že podmienky odseku 1 nie sú splnené. V rozsudku potom odôvodnil prepadnutie použitím vecí na spáchanie činu. Odvolací súd v konaní 2To/10/2020 po zrušení výroku o treste prepadnutie znovu uložil.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 20. 8. 2020, [4T/17/2020](https://obcan.justice.sk/content/public/item/5e7bc2b5-bf52-4089-b1ed-ecf2994a4eeb), ECLI:SK:SSPK:2020:9520100123.3.*
+
+**Žiadosť o vrátenie peňazí pred rozhodnutím o zhabaní.** Dovolací súd označil výhradu k postupu pri vrátení veci za procesnú. Doplnil, že podľa odseku 1 musí odpadnúť potreba veci na ďalšie konanie a zároveň nesmie prichádzať do úvahy jej prepadnutie ani zhabanie. Ak taká možnosť trvá, súd sa podľa tohto výkladu žiadosťou o vrátenie nezaoberá.
+
+*NS SR, uznesenie zo dňa 17. 12. 2018, [2TdoV/8/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=133182), ECLI:SK:NSSR:2018:9515100213.1.*
+
+**Vyriešenie vlastníctva a vrátenie veci.** Výzvami na uplatnenie nároku v civilnom konaní okresný súd sledoval vyriešenie sporného vlastníctva. Vyjadrenie vo výzvach, že veci už nie sú potrebné, označil ústavný súd za poznámku nad rámec ich účelu. O ďalšom trvaní zaistenia rozhodol okresný súd až uznesením, v ktorom poukázal na možnosť prepadnutia vecí pri uznaní viny. Námietku rozporu medzi výzvami a uznesením ústavný súd odmietol ako zjavne neopodstatnenú (body 2 a 7).
+
+*Ústavný súd SR, uznesenie zo dňa 15. 1. 2026, [III. ÚS 22/2026](https://www.ustavnysud.sk/docDownload/efcc0f66-98aa-45b1-981e-149dfe55db02).*
+
+**Opakovaná žiadosť pri dlhom zaistení.** Sťažovateľ namietal nečinnosť súdu bez označenia aktuálneho rozhodnutia s dôvodmi ďalšieho obmedzenia vlastníckeho práva. Ústavný súd túto časť sťažnosti odmietol pre neprípustnosť. Vysvetlil, že sťažovateľ môže opätovne požiadať o vrátenie vecí a predložiť argumenty o dĺžke konania aj ďalších okolnostiach, aby sa s nimi okresný súd mohol vysporiadať (body 20, 21 a 23).
+
+*Ústavný súd SR, uznesenie zo dňa 16. 6. 2026, [IV. ÚS 350/2026](https://www.ustavnysud.sk/docDownload/cc321021-3f8a-46b4-a3cd-ecececeb1c6b).*
+
 ### § 98 — Naloženie s vecou neznámeho vlastníka
 
 > **§ 98**
@@ -102,6 +118,18 @@ Odsek 1 výslovne rozširuje pojem „vec" nachádzajúca sa v obydlí aj na po�
 
 Odsek 4 dopĺňa osobnú prehliadku o samostatný bezpečnostný dôvod, ktorý sa neviaže na vyhľadanie dôkazu, ale na ochranu života a zdravia osôb pri kontakte so zadržanou, zatknutou alebo do väzby branou osobou — ide o prevenciu, nie o dokazovanie, čo má význam aj pre nižší formálny štandard jej vykonania podľa § 99 ods. 4 v spojení s ďalšími ustanoveniami tohto dielu.
 
+**Účel prehliadky a neočakávaný nález.** Pri domovej prehliadke nariadenej vo veci podvodu polícia našla zbraň a strelivo. Najvyšší súd zdôraznil nečakanosť nálezu a absenciu náznakov manipulácie zo strany polície. Pri zákonnom vydaní alebo odňatí vecí ich použiteľnosti nebránilo, že v pôvodnom príkaze neboli uvedené. Súd teda posúdil aj okolnosti nálezu a následného zaistenia.
+
+*NS SR, uznesenie zo dňa 20. 11. 2019, [3Tdo/37/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128585), ECLI:SK:NSSR:2019:4415010348.1.*
+
+**Zánik pôvodného dôvodného podozrenia.** Keď polícia zistila, že obvinený už látky, ktorých sa týkal príkaz, predal, podľa najvyššieho súdu zanikol dôvod na jeho vykonanie. Neskoršia informácia o iných látkach vyžadovala nový návrh. Pôvodný príkaz nemohol slúžiť na prehliadku podľa budúcich zistení.
+
+*NS SR, uznesenie zo dňa 27. 4. 2021, [4Tdo/33/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=172801), ECLI:SK:NSSR:2021:2215010367.1.*
+
+**Podnet na prehliadku vozidla.** Podľa odvolacieho súdu nebolo rozhodujúce, či na vozidlo upozornil sám obžalovaný. Podstatné bolo podozrenie z držby falošných peňazí po predložení falzifikátu pri platení a súvislosť prehliadky s týmto podozrením. V tejto veci súd posúdil prehliadku ako zákonnú.
+
+*Krajský súd v Bratislave, uznesenie zo dňa 15. 5. 2018, [4To/47/2018](https://obcan.justice.sk/content/public/item/db091f7a-ed2a-4988-8077-86a581e61de8), ECLI:SK:KSBA:2018:1117010688.3.*
+
 ### § 100 — Príkaz na domovú prehliadku
 
 > **§ 100**
@@ -117,6 +145,18 @@ Domovú prehliadku môže nariadiť len súd — v konaní pred súdom predseda 
 Príkaz musí byť vždy písomný a odôvodnený, s uvedením opisu hľadanej veci alebo osoby, ak je známa. Osobitne prísne požiadavky zákon kladie na prípad, keď sa má zaistiť počítačový systém, pamäťový nosič alebo počítačový údaj — táto skutočnosť musí byť v príkaze výslovne uvedená a odôvodnená konkrétnymi skutkovými okolnosťami, čo bráni tomu, aby sa digitálne stopy zaisťovali „mimochodom" na základe všeobecne formulovaného príkazu.
 
 Doručenie príkazu vlastníkovi alebo užívateľovi obydlia je pravidlom priamo pri prehliadke; ak to nie je možné (napríklad pre neprítomnosť dotknutej osoby), musí sa tak stať najneskôr do 24 hodín po odpadnutí prekážky — ide o zabezpečenie následnej možnosti brániť sa proti zákonnosti zásahu. Samotné vykonanie prehliadky patrí buď orgánu, ktorý ju nariadil, alebo policajtovi na jeho príkaz, a musí sa uskutočniť bez meškania.
+
+**Nesprávna kvalifikácia v príkaze a identifikácia vykonávateľov.** V príkaze bola uvedená kvalifikácia neodvedenia dane a poistného, hoci návrhy aj odôvodnenie príkazu jednoznačne smerovali k vyšetrovaniu podvodu. Najvyšší súd preto nesúlad vyhodnotil ako pisársku chybu bez zásadného vplyvu na zákonnosť príkazu. Za dostatočné v danej veci považoval všeobecné označenie vykonávajúcich osôb. Zo zistenia nezákonnej účasti psovoda v inom konaní nevyvodil nezákonnosť celej prehliadky v časti týkajúcej sa zbrane.
+
+*NS SR, uznesenie zo dňa 20. 11. 2019, [3Tdo/37/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128585), ECLI:SK:NSSR:2019:4415010348.1.*
+
+**Čas od vydania príkazu po prehliadku.** Krajský súd odlíšil stručnosť odôvodnenia príkazu od zákonnosti jeho výkonu. Príkaz vydaný 10. októbra 2014 polícia vykonala až 3. decembra 2014. Takmer dvojmesačný odstup nepovažoval za výkon bez meškania a poukázal na to, že prokurátor napriek námietke obhajoby nepreukázal dôvody čakania.
+
+*Krajský súd v Trnave, rozsudok zo dňa 4. 6. 2019, [6To/4/2019](https://obcan.justice.sk/content/public/item/cf6364d8-9144-4c0f-8561-e6e838a6d44c), ECLI:SK:KSTT:2019:2215010367.1.*
+
+**Trvanie dôvodu prehliadky počas čakania.** Najvyšší súd viazal výklad požiadavky konať bez meškania na konkrétne okolnosti. V tejto veci polícia po vydaní príkazu zistila, že hľadané látky už obvinený nemá. Čakanie na inú dodávku nemohlo podľa súdu zachovať použiteľnosť pôvodného príkazu.
+
+*NS SR, uznesenie zo dňa 27. 4. 2021, [4Tdo/33/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=172801), ECLI:SK:NSSR:2021:2215010367.1.*
 
 ### § 101 — Príkaz na prehliadku iných priestorov a pozemkov
 
@@ -152,6 +192,10 @@ Odsek 3 zakotvuje dôležitú procesnú záruku dôstojnosti prehliadanej osoby 
 
 Odsek 4 upravuje výnimky z povinnosti mať vopred príkaz alebo súhlas prokurátora — obdobne ako pri prehliadke iných priestorov ide o neodkladné prípady, pristihnutie pri trestnom čine alebo existenciu príkazu na zatknutie; policajt musí o vykonaní úkonu bez meškania upovedomiť oprávnený orgán. Na rozdiel od § 101 ods. 2 tu však zákon nespája nedodatočné schválenie s výslovnou procesnou nepoužiteľnosťou dôkazu — ide skôr o oznamovaciu, dozorovú povinnosť. Osobitne sa bez príkazu alebo súhlasu vykoná aj bezpečnostná osobná prehliadka podľa § 99 ods. 4 (zbraň alebo iná nebezpečná vec u zadržanej, zatknutej alebo do väzby branej osoby), keďže tam ide primárne o ochranu života a zdravia, nie o dokazovanie.
 
+**Rozlíšenie osobnej a bezpečnostnej prehliadky.** Najvyšší súd zo spisu nezistil, že by polícia vykonala osobnú prehliadku podľa odseku 1. Pri posúdení námietky obvineného odlíšil od tohto úkonu bezpečnostnú prehliadku pri služobnom zákroku podľa § 22 ods. 1 zákona o Policajnom zbore.
+
+*NS SR, uznesenie zo dňa 25. 10. 2017, [3Tdo/31/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=142869), ECLI:SK:NSSR:2017:2315010210.1.*
+
 ### § 103 — Vstup do obydlia, iných priestorov a na pozemok
 
 > **§ 103**
@@ -184,6 +228,10 @@ Ustanovenie zakotvuje zásadu subsidiarity núteného zásahu — prehliadku mo�
 
 Odsek 2 z tejto zásady pripúšťa výnimku, ak predchádzajúcej výzve bráni závažná prekážka spojená s neodkladnosťou veci, alebo ak by výzva bola zjavne neúspešná — napríklad keď hrozí zničenie alebo ukrytie dôkazu, prípadne útek podozrivej osoby, ešte kým by výzva prebiehala. Absencia predchádzajúcej výzvy bez naplnenia niektorej z týchto výnimiek je procesnou vadou, ktorá môže spochybniť zákonnosť vykonanej prehliadky.
 
+**Výzva pri náleze pôvodne nehľadanej veci.** Predchádzajúca výzva objektívne nemohla zahŕňať nečakane objavené veci. Podľa najvyššieho súdu mal vykonávajúci orgán po náleze požiadať osobu, u ktorej sa prehliadka vykonávala, o dobrovoľné vydanie vecí. Pri odmietnutí prichádzalo do úvahy odňatie. Na takýto postup pri náhodnom náleze vecí nespochybniteľnej trestnej povahy súd nevyžadoval nový príkaz na domovú prehliadku.
+
+*NS SR, uznesenie zo dňa 20. 11. 2019, [3Tdo/37/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128585), ECLI:SK:NSSR:2019:4415010348.1.*
+
 ### § 105 — Výkon prehliadky a vstupu do obydlia, iných priestorov a na pozemky
 
 > **§ 105**
@@ -209,6 +257,10 @@ Ustanovenie upravuje procesné záruky sprevádzajúce samotný výkon prehliadk
 Odsek 3 pripúšťa odopretie účasti dotknutej osoby aj nepribratie nezúčastnenej osoby, ak by tým hrozilo ohrozenie jej života alebo zdravia — ide o výnimku odôvodnenú bezpečnostným rizikom, nie svojvôľou vykonávajúceho orgánu. Odsek 4 zavádza osobitnú ochranu dieťaťa prítomného na mieste prehliadky — úkon sa musí vykonať tak, aby bol pre dieťa čo najšetrnejší a spôsobil mu čo najmenšiu ujmu, čo je prejav zásady najlepšieho záujmu dieťaťa premietnutej do trestného procesu.
 
 Odseky 5 a 6 sa týkajú dokumentácie a informovania dotknutej osoby — do zápisnice sa uvádza, či bola dodržaná predchádzajúca výzva podľa § 104, prípadne dôvody jej nedodržania, a pri vydaní alebo odňatí veci aj náležitosti podľa § 93; dotknutá osoba dostane ihneď, najneskôr do 24 hodín, písomné potvrdenie o výsledku úkonu a prevzatých veciach alebo rovnopis zápisnice. Odsek 7 napokon rozširuje celý tento súbor záruk primerane aj na vstup do obydlia, iných priestorov a na pozemky podľa § 103, hoci ten sa formálne od prehliadky odlišuje.
+
+**Zápisnica a prerušenie prehliadky.** Pri neočakávane objavenej zbrani a strelive najvyšší súd zdôraznil potrebu zachytiť vydanie alebo odňatie vecí v zápisnici podľa odseku 4. Výhradu proti prerušeniu prehliadky uznal za dôvodnú, v konkrétnom postupe však nezistil chybu spôsobujúcu nezákonnosť úkonu. Z preskúmaného rozsudku nevyplýval vstup ďalšej osoby do bytu ani manipulácia s vecami nájdenými pred prerušením.
+
+*NS SR, uznesenie zo dňa 20. 11. 2019, [3Tdo/37/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128585), ECLI:SK:NSSR:2019:4415010348.1.*
 
 ### § 106 — Povinnosť strpieť úkon a prekonanie odporu
 
@@ -450,6 +502,14 @@ Osobitne prísny je režim záznamu spojeného s priamym vstupom do obydlia — 
 
 Dôkazná použiteľnosť záznamu sa spravuje primerane § 115 ods. 6, v inej trestnej veci len pri porovnateľne závažnej trestnej činnosti ako je vymedzená v odseku 1 (odseky 6 a 7). Osobitne rozsiahla je úprava zničenia nepotrebného záznamu a následného informovania dotknutej osoby (odsek 8) — informačná povinnosť má trojročnú lehotu od právoplatného skončenia trestného stíhania a viaže sa na orgán, ktorého rozhodnutím sa vec skončila, pričom sa neuplatňuje pri najzávažnejšej alebo organizovanej trestnej činnosti, pri nedoriešenom konaní voči spolupáchateľom, alebo ak by informovanie zmarilo účel trestného konania — ide o vyváženie práva dotknutej osoby na informáciu o zásahu do jej súkromia s legitímnym záujmom na ochrane prebiehajúceho vyšetrovania.
 
+**Príkaz na vyhotovenie záznamu a jeho výsledok.** Obhajoba mala pri štúdiu spisu prístup k utajovanej prílohe. Pôvodne vytýkala, že príkaz nebol vykonaný na hlavnom pojednávaní. Najvyšší súd odlíšil rozhodnutie umožňujúce získať informácie od záznamu preukazujúceho priebeh skutku. V odvolacom konaní vykonal aj samotný príkaz a po preskúmaní jeho odôvodnenia ho vyhodnotil ako zákonný, legitímny a primeraný.
+
+*NS SR, rozsudok zo dňa 3. 3. 2021, [6To/11/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=122825), ECLI:SK:NSSR:2021:9519100161.3.*
+
+**Zvukový záznam a účel konania.** Najvyšší súd pri hodnotení zámeru obžalovanej vychádzal aj z prepisu rozhovoru zo 17. mája 2017 v advokátskej kancelárii. Obsah rozhovoru o kontaktoch s prokurátorom podľa súdu svedčil o reálnom úsilí uplatniť vplyv.
+
+*NS SR, uznesenie zo dňa 20. 5. 2020, [3To/7/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126296), ECLI:SK:NSSR:2020:9519100005.1.*
+
 ### § 115 — Odpočúvanie a záznam telekomunikačnej prevádzky
 
 > **§ 115**
@@ -485,6 +545,40 @@ Príkaz vydáva súd — predseda senátu, v prípravnom konaní sudca pre príp
 Mimoriadne podrobný je režim dôkazného využitia záznamu (odsek 6) — vyhotovuje sa doslovný prepis, záznam sa uchováva v celosti v spise, kópie si môže vyžiadať prokurátor aj obvinený či obhajca, ktorí si po skončení odpočúvania môžu na vlastné náklady vyhotoviť vlastný prepis; hodnovernosť prepisu napokon posudzuje súd. Záznam možno ako dôkaz použiť až po skončení samotného odpočúvania, čím sa vylučuje jeho predčasné použitie počas prebiehajúceho utajovaného úkonu. Dôkazné využitie v inej trestnej veci je obmedzené len na trestné činy uvedené v odseku 1 (odsek 7).
 
 Zákon ďalej upravuje osud nepotrebného záznamu — bezodkladné zničenie so zápisnicou do spisu (odsek 8) a následnú informačnú povinnosť voči dotknutej osobe vrátane poučenia o práve podať do dvoch mesiacov návrh na preskúmanie zákonnosti príkazu príslušnému nadriadenému súdu (odsek 9) — ide o dôležitú dodatočnú súdnu záruku, ktorá kompenzuje utajovaný charakter samotného zásahu. Výnimky z informačnej povinnosti (odsek 10) kopírujú štruktúru výnimiek pri záznamoch podľa § 114 ods. 8. Odsek 11 napokon rozširuje celý režim aj na obsahové údaje prenášané v reálnom čase prostredníctvom počítačového systému, čím zákon zahŕňa aj modernú internetovú komunikáciu (napríklad hlasové alebo video hovory cez internet) pod rovnaký ochranný štandard ako klasické odpočúvanie telefónu.
+
+**Odôvodnenie potreby odpočúvania**
+
+Ústavný súd zohľadnil, že príkaz sa vydáva v štádiu, keď orgány ešte len získavajú dôkazy. Napriek tomu musí súd uviesť konkrétne okolnosti odôvodňujúce očakávaný prínos odpočúvania a vysvetliť primeranosť zásahu do súkromia. V skúmanej veci prepis výroku o začatí trestného stíhania, nezdôvodnené podozrenie a formulárová úvaha o možnosti objasniť korupciu nestačili. Ústavný súd príkaz zrušil a dotknutým policajným útvarom prikázal zabezpečiť zničenie záznamov, prepisov a ďalších odvodených materiálov týkajúcich sa sťažovateľky.
+
+*ÚS SR, III. ÚS 669/2023, 17. 12. 2025, [ECLI:SK:USSR:2025:3.US.669.2023.1](https://www.ustavnysud.sk/docDownload/cddf4e07-2178-4a14-abb8-cb3580d478eb), nález, výroky 1 až 4 a body 11 až 17.*
+
+**Starší výklad časovej súvislosti.** V prípade obecnej zákazky senát odmietol použiť záznamy z inej veci získané od septembra do decembra 2011. Vychádzal z toho, že trestné stíhanie v posudzovanej veci sa začalo až 3. januára 2012. Tento časový výklad odseku 7 treba čítať spolu s odlišným záverom trestnoprávneho kolégia, ktorý neskôr použil Najvyšší súd vo veci 3Tdo/64/2020.
+
+*NS SR, uznesenie zo dňa 24. 7. 2019, [6To/6/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=130012), ECLI:SK:NSSR:2019:9513100084.1.*
+
+**Vecná súvislosť a kontrola zákonnosti odpočúvania.** Najvyšší súd vychádzal zo stanoviska Tpj/46/2020, podľa ktorého sa výraz „súčasne“ v odseku 7 viaže na požadovanú právnu kvalifikáciu aj v druhej veci. Časové prekrývanie konaní sa nevyžadovalo. Použiť zákonne získaný záznam bolo teda v zásade možné aj pri stíhaní pre posudzovaný zločin krádeže. Súdy však nezabezpečili rozhodnutie, na základe ktorého sa odpočúvalo. Bez preskúmania jeho obsahu a odôvodnenia nemohli overiť zákonnosť získania nahrávky.
+
+*NS SR, rozsudok zo dňa 4. 11. 2020, [3Tdo/64/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123369), ECLI:SK:NSSR:2020:7117010237.1.*
+
+**Režim použitia záznamu v inej veci.** Podľa právneho názoru, na ktorý nový odvolací senát odkázal, sa vtedajší odsek 7 týkal odpočúvania podľa Trestného poriadku. Pri zázname získanom podľa zákona č. 166/2003 Z. z. súd posudzoval jeho použiteľnosť v inej veci podľa osobitného režimu tohto zákona.
+
+*NS SR, rozsudok zo dňa 22. 7. 2020, [6To/10/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=124122), ECLI:SK:NSSR:2020:9514100084.4.*
+
+**Účel opatrení sprevádzajúcich použitie agentky.** Pri námietke provokácie súd posudzoval aj súdne povolené odpočúvanie spolu s ostatnými opatreniami. Dôvodnosť zásahu oprel o to, že ponuka vybaviť zastavenie stíhania už zaznela. Samostatný rozbor náležitostí príkazu na odpočúvanie v tejto časti nepodal.
+
+*NS SR, uznesenie zo dňa 20. 5. 2020, [3To/7/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126296), ECLI:SK:NSSR:2020:9519100005.1.*
+
+**Predloženie správ samotnou adresátkou.** Obhajoba žiadala posúdiť získanie komunikácie podľa § 115 alebo § 116. Súd vychádzal z toho, že poškodená správy prijala do vlastného telefónu a sama ich poskytla orgánom činným v trestnom konaní. V tomto postupe nezistil porušenie § 115.
+
+*Okresný súd Levice, rozsudok zo dňa 15. 11. 2018, [4T/54/2016](https://obcan.justice.sk/content/public/item/ec9f137e-8b61-4c00-bd9a-179d28010b5d), ECLI:SK:OSLV:2018:4316010387.9.*
+
+**Príkaz na odpočúvanie a použiteľnosť záznamu.** Ústavný súd rozlíšil dve otázky. Súd konajúci o obžalobe nemohol vysloviť nezákonnosť samotných príkazov vydaných inými okresnými súdmi. Mohol však posúdiť, či dôkazy získané na ich základe sú nezákonné a v trestnom konaní neprípustné. Odmietnutím ústavnej sťažnosti pre nedostatok právomoci ústavný súd nerozhodol o zákonnosti odpočúvania (body 16 až 20).
+
+*Ústavný súd SR, uznesenie zo dňa 13. 5. 2021, [III. ÚS 293/2021](https://www.ustavnysud.sk/docDownload/f2d5e067-bfbd-43b7-bede-f84d5eac7746).*
+
+**Od príkazu až po úplnosť záznamu.** Po odstránení skorších nedostatkov najvyšší súd posúdil podmienky nariadenia odpočúvania, príslušnosť orgánu, náležitosti príkazu, súlad vykonania s príkazom aj úplnosť záznamu. Pri preverovaní výpovedí mali byť na hlavnom pojednávaní prehraté záznamy v rozsahu navrhnutom obhajobou alebo prokuratúrou.
+
+*Najvyšší súd SR, uznesenie zo dňa 5. 12. 2019, [5To/6/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=128190), ECLI:SK:NSSR:2019:9515100093.7.*
 
 ### § 115a — Zaznamenávanie údajov o telekomunikačnej prevádzke
 
@@ -536,6 +630,14 @@ Ustanovenie upravuje tzv. rýchle zmrazenie (quick freeze) počítačových úda
 Neodkladný postup policajta bez predchádzajúceho súhlasu prokurátora je prípustný, avšak s povinným dodatočným potvrdením do 24 hodín, inak príkaz stráca platnosť a prebiehajúce uchovávanie sa musí ukončiť (odsek 2) — ide o obdobný mechanizmus ako pri iných neodkladných úkonoch v tejto hlave, tu však bez sankcie procesnej nepoužiteľnosti už získaných informácií, keďže samotné uchovanie údaja ešte nie je jeho predložením či skúmaním obsahu.
 
 Časové obmedzenie uchovávania alebo znemožnenia prístupu je stanovené na najviac 90 dní, s možnosťou vydania nového príkazu pri pretrvávajúcej potrebe (odsek 3) — ide o výrazne kratšiu lehotu než pri odpočúvaní či sledovaní, čo zodpovedá dočasnému, zabezpečovaciemu charakteru tohto opatrenia. Ak uchovávanie prestane byť potrebné, musí byť bezodkladne zrušené (odsek 4), a príkaz sa vždy doručuje poskytovateľovi služieb, ktorému možno uložiť aj povinnosť mlčanlivosti o uložených opatreniach (odsek 5) — táto utajovacia povinnosť má zabrániť tomu, aby sa dotknutá osoba o zásahu dozvedela skôr, než to bude vhodné z hľadiska vyšetrovania.
+
+**Zdroj predloženej komunikácie.** Pri námietke chýbajúceho postupu podľa § 116 súd zdôraznil, že adresátka mohla prijaté správy zaznamenať, uchovať a predložiť. Posudzoval použitie správ z jej telefónu. Rozsudok neriešil podmienky získania prevádzkových údajov od poskytovateľa.
+
+*Okresný súd Levice, rozsudok zo dňa 15. 11. 2018, [4T/54/2016](https://obcan.justice.sk/content/public/item/ec9f137e-8b61-4c00-bd9a-179d28010b5d), ECLI:SK:OSLV:2018:4316010387.9.*
+
+**Obsah príkazov na získanie údajov o prevádzke.** Popri nepríslušnosti sudcov NS vytkol príkazom na zistenie a oznámenie údajov o uskutočnenej telekomunikačnej prevádzke aj chýbajúce označenie úmyselného trestného činu a nedostatočné skutkové odôvodnenie. Zdôraznil potrebu preskúmať aj obsah žiadostí a návrhov.
+
+*NS SR, rozsudok zo dňa 15. 11. 2016, [1To/3/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=152112), ECLI:SK:NSSR:2016:9513100195.2.*
 
 ### § 116a — Predloženie počítačového údaja poskytovateľom služieb
 
@@ -608,6 +710,8 @@ Poskytovateľ služieb predloží požadovaný údaj alebo jeho kópiu priamo or
 - <a name="jud-sk-147367"></a>*NS SR* [1Tdo/66/2015](https://www.nsud.sk/data/att/2fe/686718.e4a146.pdf#page=9) — 2017-04-12, PDF, s. 9 · [karta rozhodnutia](judikatura/NS-SR-1Tdo-66-2015.md) · Historická citácia, [znenie ku dňu rozhodnutia](https://static.slov-lex.sk/static/SK/ZZ/2005/301/20170101.html#paragraf-117) sa líši od znenia v komentári.
   > „K námietke obvineného týkajúcej sa neprípustnej aktivity agentov najvyšší súd uvádza, že v zmysle § 117 ods. 2 Tr. por. konanie agenta musí byť v súlade s účelom tohto zákona a musí byť úmerné protiprávnosti konania, na odhaľovaní, zisťovaní alebo usvedčovaní ktorého sa zúčastňuje.“
 
+  **Aktivita osoby pred nasadením agenta.** Pri námietke neprípustného navádzania súd vychádzal zo zistení nižších súdov o zapojení dotknutej osoby do drogovej trestnej činnosti už pred nasadením agentov. Agenti podľa senátu využili jej dovtedajšiu aktivitu na odhalenie ďalších páchateľov. Práve táto časová a skutková súvislosť vysvetľuje posúdenie námietky k postupu agentov podľa § 117 ods. 2. [S. 9 a 11](https://www.nsud.sk/data/att/2fe/686718.e4a146.pdf#page=9)
+
 **Výklad:**
 
 Použitie agenta je najhlbším zásahom operatívno-pátracej povahy do práv osôb, keďže nejde len o pasívne získavanie informácií, ale o aktívnu, utajovanú účasť príslušníka orgánov činných v trestnom konaní (alebo inej poverenej osoby) na dianí, ktoré je predmetom vyšetrovania. Vecná pôsobnosť je preto obmedzená na najzávažnejšiu trestnú činnosť — zločiny, korupciu, extrémizmus, zneužívanie právomoci verejného činiteľa, poškodzovanie finančných záujmov EÚ a legalizáciu výnosov — a podmienená tak subsidiaritou (podstatné sťaženie iným spôsobom), ako aj existenciou konkrétneho podozrenia zo spáchaného alebo pripravovaného trestného činu (odsek 1).
@@ -619,6 +723,14 @@ Agent koná pod dočasnou alebo trvalou legendou, prípadne bez nej, pričom leg
 Časové obmedzenie (šesť mesiacov, predĺžiteľné opakovane o dva mesiace) a obmedzené zakladanie písomností do spisu len pri navrhnutí dôkazu v obžalobe (odseky 7 a 8) zodpovedajú utajovanému charakteru inštitútu. Vstup agenta do obydlia je prípustný len so súhlasom oprávnenej osoby získaným pri použití legendy, nikdy nie na základe predstieraného práva vstupu (odsek 9) — ide o jasnú hranicu medzi legitímnym využitím legendy a nedovoleným zneužitím úradnej autority. Pravá totožnosť agenta zostáva utajená aj po skončení jeho použitia, s výnimkou oznámenia príslušným rozhodujúcim orgánom na ich žiadosť (odsek 10); jeho výsluch v prípravnom konaní aj na súde sa vykonáva pri primeranom použití ustanovení o utajenom svedkovi tak, aby jeho totožnosť nemohla byť odhalená (odsek 11).
 
 Dôkazná využiteľnosť poznatkov o inej trestnej činnosti, než pre ktorú bol agent nasadený, je obmedzená len na zločiny, korupciu, zneužívanie právomoci verejného činiteľa a legalizáciu výnosov (odsek 12) — obdobne reštriktívne ako pri iných operatívnych prostriedkoch tejto hlavy. Popri osobnom nasadení agenta možno použiť aj informačno-technické prostriedky (odsek 13) a agent môže plniť úlohy aj na území iného štátu, o čom po predchádzajúcom súhlase dotknutého štátu a na základe súdneho príkazu rozhoduje prezident Policajného zboru, ak medzinárodná zmluva neustanovuje inak; rovnaký postup platí opačne, ak má na území Slovenskej republiky pôsobiť agent iného štátu (odsek 14).
+
+**Čas vstupu agentky do deja.** Ponuka vybaviť zastavenie stíhania výmenou za predaj pozemkov predchádzala použitiu agentky. Tá podľa súdu reagovala na už prebiehajúce konanie. Pri námietke, že bez podnecovania by nedošlo k podpisu zmluvy, súd vysvetlil, prečo by znaky činu boli naplnené aj bez podpisu.
+
+*NS SR, uznesenie zo dňa 20. 5. 2020, [3To/7/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126296), ECLI:SK:NSSR:2020:9519100005.1.*
+
+**Vedomá účasť na odhaľovaní korupcie.** V bode 17 ústavný súd zhrnul odpoveď dovolacieho súdu na výhradu proti ustanoveniu agentky. Dovolací súd práve v aktívnej a vedomej účasti pri utajení postavenia pred páchateľom videl dôvod na použitie tohto procesného režimu. Od príkazu sudcu sa očakávalo zistenie skutočností dôležitých pre odhalenie a usvedčenie páchateľa.
+
+*Ústavný súd SR, uznesenie zo dňa 28. 5. 2024, [II. ÚS 273/2024](https://www.ustavnysud.sk/docDownload/fa921dcd-ac0f-4798-b687-9a58e7673d5a).*
 
 ### § 118 — Porovnávanie údajov v informačných systémoch
 
@@ -638,7 +750,7 @@ Dôkazná využiteľnosť poznatkov o inej trestnej činnosti, než pre ktorú b
 >
 > *(7) V inej trestnej veci, ako je tá, v ktorej sa vykonalo porovnanie údajov, možno záznam ako dôkaz použiť len vtedy, ak ide o trestné konanie pre trestný čin uvedený v odseku 1.*
 >
-> *(8) Ak sa pri porovnávaní údajov nezistili skutočnosti významné pre trestné konanie, orgán činný v trestnom konaní, súd alebo príslušník Policajného zboru, ktorý vykonával porovnávanie údajov, ich musí predpísaným spôsobom bez meškania zničiť.*
+> *(8) Ak sa pri porovnávaní údajov nezistili skutočnosti významné pre trestné konanie, orgán činný v trestnom konaní, súd alebo príslušník Policajného zboru, ktorý vykonával porovnávanie, musí získané záznamy predpísaným spôsobom bez meškania zničiť.*
 
 **Výklad:**
 

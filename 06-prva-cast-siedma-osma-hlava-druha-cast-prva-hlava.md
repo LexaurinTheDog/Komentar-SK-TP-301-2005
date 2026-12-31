@@ -55,6 +55,66 @@ Odsek 3 upravuje najdôležitejšiu obsahovú požiadavku výrokovej časti — 
 
 Odsek 4 sa týka len rozsudkov vyhlasovaných senátom a vyžaduje uviesť pomer hlasov pri jednotlivých výrokoch (vina, trest, ochranné opatrenie). Táto informácia súvisí s právom na pripojenie odlišného stanoviska podľa § 170 ods. 6 a slúži aj kontrole transparentnosti rozhodovacieho procesu senátu.
 
+**Rozhodujúce zistenia iba v odôvodnení rozsudku.** Okresný súd sa pri dokazovaní zaoberal okolnosťami prevodu nehnuteľností, svoje zistenia však dostatočne nepremietol do výroku. Podľa Najvyššieho súdu chýbajúce údaje potrebné na posúdenie rozsahu zmareného uspokojenia veriteľov nemohlo nahradiť odôvodnenie. Pre právnu kvalifikáciu skutku a uloženie sankcie bol rozhodujúci opis skutku vo výroku.
+
+*NS SR, rozsudok zo dňa 17. 7. 2019, [6Tdo/26/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=130198), ECLI:SK:NSSR:2019:4112010481.1.*
+
+**Chýbajúci znak činu vo výroku o vine.** V rozhodnutí o neodvedení a nezaplatení poistného Najvyšší súd porovnal opis skutku vo výroku so znakmi oboch trestných činov. Nižšie súdy sa zavinením zaoberali v odôvodnení, no v skutkovej vete uviedli iba podanie výkazov a nesplnenie odvodových povinností. Z výroku preto nebolo zrejmé, či konateľ konal úmyselne, ani aký prospech chcel pri neodvedení zrazeného poistného zadovážiť.
+
+*NS SR, rozsudok zo dňa 26. 4. 2018, [3Tdo/85/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=138336), ECLI:SK:NSSR:2018:5114010975.1.*
+
+**Zmena kvalifikácie a obsah skutkovej vety.** Pri zmene z ublíženia na zdraví na pokus vraždy krajský súd podľa Najvyššieho súdu neprispôsobil opis skutku novej kvalifikácii. V skutkovej vete chýbali okolnosti, z ktorých by bolo zrejmé, že konanie smerovalo k usmrteniu a úmysel zahŕňal smrť poškodeného.
+
+*NS SR, rozsudok zo dňa 4. 7. 2018, [3Tdo/29/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=136375), ECLI:SK:NSSR:2018:8114011056.1.*
+
+**Zrozumiteľnosť výroku pri viacerých obžalovaných.** Najvyšší súd vytkol nesúlad medzi právnou vetou a kvalifikáciou pri vlámaní a stupni škody. Pri jednom obžalovanom musel z výroku o treste vyvodzovať aj to, či dva útoky súd považoval za čiastkové útoky pokračovacích trestných činov.
+
+*NS SR, uznesenie zo dňa 18. 8. 2020, [2Tdo/33/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123826), ECLI:SK:NSSR:2020:6112010674.1.*
+
+**Časové vymedzenie skutku vo výroku.** Dátum skutku bol zachytený v uznesení o vznesení obvinenia, chýbal však v obžalobe aj v prvostupňovom rozsudku. Krajský súd s využitím tohto uznesenia a zápisnice o zadržaní doplnil do skutkovej vety deň a približný čas konania.
+
+*Krajský súd v Bratislave, rozsudok zo dňa 11. 9. 2019, [1To/53/2019](https://obcan.justice.sk/content/public/item/dec164e9-6ff6-4abb-9c33-fc13a87f7f8d), ECLI:SK:KSBA:2019:1119010210.2.*
+
+**Opis zákonného znaku vo výroku.** Najvyšší súd rozlíšil právnu vetu, v ktorej sa uvádza zákonná formulácia, a skutkovú vetu, ktorá jej musí obsahovo zodpovedať. Pri pomste postačoval konkrétny opis, prečo útočník privolal poškodeného, čo mu povedal a za akých okolností útok ukončil. Chýbajúce slová „z pomsty“ preto nepovažoval za vadu.
+
+*NS SR, uznesenie zo dňa 3. 3. 2021, [4Tdo/21/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=122849), ECLI:SK:NSSR:2021:7918010542.1.*
+
+**Skutkový podklad kvalifikačného znaku.** Najvyšší súd vychádzal zo skutkovej vety výroku o vine. Chýbajúcu súvislosť medzi vekom poškodenej a činom nepovažoval za možné nahradiť odkazom na svedecké výpovede, ktorých nové hodnotenie by prekročilo rozsah dovolacieho prieskumu.
+
+*NS SR, rozsudok zo dňa 6. 11. 2019, [3Tdo/30/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128719), ECLI:SK:NSSR:2019:8518010066.1.*
+
+**Skutková veta a zákonný znak pohnútky.** Najvyšší súd vyžadoval obsahovú zhodu skutkovej a právnej vety. Pri útoku na starostu ju zabezpečil opis sporu na zasadnutí, následného rozhovoru o prerokovaných bodoch a úderu bezprostredne po rokovaní. Doslovné prevzatie zákonnej formulácie o násilí pre výkon právomoci do opisu skutku preto nebolo potrebné.
+
+*NS SR, uznesenie zo dňa 20. 4. 2021, [4Tdo/9/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=122570), ECLI:SK:NSSR:2021:6413010192.1.*
+
+**Doplnenie miesta činu do skutkovej vety.** Pri niektorých čiastkových konaniach obžaloba neuvádzala miesto. Súd ho doplnil do rozsudku ako povinný údaj na vymedzenie skutku. Vysvetlil aj to, prečo tým po prijatí vyhlásení o vine neprekročil ich rozsah. Spôsob vykonania činu i následok zostali zachované.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 16. 7. 2020, [4T/31/2019](https://obcan.justice.sk/content/public/item/edeb0416-4aae-41fa-8b5b-4e902837506c), ECLI:SK:SSPK:2020:9519100240.7.*
+
+**Preskúmateľnosť odôvodnenia ako súčasti rozsudku.** Najvyšší súd spojil požiadavku na odôvodnenie podľa odseku 1 písm. d) s obsahom predpísaným v § 168. Z reprodukcie výpovedí nebolo zrejmé, ktoré konkrétne rozpory viedli k odmietnutiu usvedčujúcej výpovede. Prvý oslobodzujúci rozsudok preto v tejto časti nebolo možné preskúmať.
+
+*NS SR, uznesenie zo dňa 2. 12. 2015, [3To/8/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=160971), ECLI:SK:NSSR:2015:9514100130.1.*
+
+**Skutková a právna veta.** Po vrátení veci súd vypustil údaj o úderoch do zariadenia bistra, ktorý nepotvrdil žiadny vypočutý svedok. Od tohto dôvodu odlíšil vypustenie hodnotiacich prívlastkov. V opise ponechal konkrétne pohyby pri vyvádzaní a pojem hrubej neslušnosti zaradil do právnej vety.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 17. 7. 2020, [5T/7/2019](https://obcan.justice.sk/content/public/item/74b85c58-fd76-463b-8265-10263375a574), ECLI:SK:SSPK:2020:9519100167.3.*
+
+**Údaj uvedený len v odôvodnení.** Obžalovaný namietal, že mu neboli známe tvrdenia o zmene zamestnania a pobytu poškodenej. Krajský súd vysvetlil, že údaj o tejto zmene okresný súd nezahrnul do skutkovej vety. V novom výroku opísal konkrétne zásahy do dochádzania a výkonu práce.
+
+*Krajský súd v Trnave, rozsudok zo dňa 20. 12. 2018, [5To/75/2018](https://obcan.justice.sk/content/public/item/c1e2ca46-0e4a-4ba1-94c8-9409e68e88f2), ECLI:SK:KSTT:2018:2317010125.2.*
+
+**Skutkový opis a nadbytočné číslo predpisu.** V skutkovej vete musia byť okolnosti zodpovedajúce použitej kvalifikácii. V právnej vete sa odkaz na iný predpis vyjadrí v rozsahu znenia použitej skutkovej podstaty. Bližšie posúdenie účelového viazania príspevku patrilo do odôvodnenia. Chybnú citáciu bolo preto potrebné odlíšiť od chýbajúceho opisu vlastného konania obžalovaného.
+
+*NS SR, rozsudok zo dňa 14. 6. 2017, [1TdoV/7/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=146379), ECLI:SK:NSSR:2017:9512100006.1.*
+
+**Skutková veta pri poškodzovaní veriteľa.** Podľa bodov 41 až 45 má opis skutku súčasne odlíšiť konkrétnu udalosť od inej a zachytiť okolnosti zodpovedajúce zákonným znakom činu. Pri tvrdenom nedostatku úmyslu záleží aj na tom, či opísané vonkajšie konanie umožňuje záver o požadovanej forme zavinenia. Ústavný súd pri preskúmaní dovolacieho rozhodnutia nezistil porušenie práva na súdnu ochranu.
+
+*Ústavný súd SR, nález zo dňa 4. 8. 2021, [I. ÚS 177/2021](https://www.ustavnysud.sk/docDownload/f72f2890-4ee0-498e-a051-16b40520b1cd).*
+
+**Nezameniteľnosť skutku pri použití fiktívnych dokladov.** V bode 49 ústavný súd reprodukoval úvahu dovolacieho súdu k ods. 3. K určitému vymedzeniu skutku prispeli dátumy alebo evidenčné čísla dokladov, účastníci fiktívnych vzťahov, predmety plnenia a ceny. V bode 51 ústavný súd považoval opis účasti sťažovateľa na zabezpečení vystavenia dokladov za dostatočný.
+
+*Ústavný súd SR, uznesenie zo dňa 9. 2. 2021, [IV. ÚS 70/2021](https://www.ustavnysud.sk/docDownload/64d09a30-a028-438a-a361-951fc213c8f7).*
+
 ### § 164 — Ďalšie povinné výroky pri rozhodnutí o vine
 
 > **§ 164**
@@ -83,6 +143,14 @@ Odsek 1 vyžaduje, aby výrok o treste presne uvádzal zákonný základ jeho ul
 
 Odsek 2 upravuje obsahové požiadavky na oslobodzujúci výrok — nestačí len konštatovať oslobodenie, ale musí byť jednoznačne identifikovaný konkrétny dôvod podľa § 285 (napr. že sa skutok nestal, že skutok nie je trestným činom, že nebolo preukázané, že skutok spáchal obžalovaný a pod.), a to tak odkazom na zákonné ustanovenie, ako aj jeho slovným vyjadrením. Presné označenie dôvodu oslobodenia má význam najmä pre uplatnenie nároku na náhradu škody spôsobenej trestným stíhaním a pre posúdenie prípustnosti opravných prostriedkov.
 
+**Výslovné uloženie probačného dohľadu.** Krajský súd vytkol, že prvostupňový výrok citoval § 51 ods. 1 Trestného zákona, ale nevyjadril podmienečný odklad spojený s uložením probačného dohľadu. V novom výroku dohľad nad správaním obžalovaného v skúšobnej dobe uviedol výslovne.
+
+*Krajský súd v Nitre, rozsudok zo dňa 23. 5. 2019, [4To/25/2019](https://obcan.justice.sk/content/public/item/82e1e101-1eb4-415d-b470-713f982ada9f), ECLI:SK:KSNR:2019:4316010004.5.*
+
+**Povaha rozsudku po zaplatení peňažného trestu.** Druhý senát v časti II.A vychádzal pri výklade odsudzujúceho rozsudku z výroku o vine. Pre prístup k dovolaniu skúmal existenciu a právoplatnosť rozhodnutia. Neskorší účinok zahladenia voči osobe odsúdeného nemení obsah výroku, ktorým ju súd uznal za vinnú.
+
+*Ústavný súd SR, uznesenie zo dňa 18. 3. 2015, [PLz. ÚS 4/2015](https://www.ustavnysud.sk/docDownload/04c928b6-cab7-4f82-b5d3-814eb34e4476).*
+
 ### § 166 — Rozsah nového rozsudku pri čiastočnom zrušení
 
 > **§ 166**
@@ -92,6 +160,14 @@ Odsek 2 upravuje obsahové požiadavky na oslobodzujúci výrok — nestačí le
 **Výklad:**
 
 Ustanovenie rieši procesnú situáciu, keď bol skorší rozsudok zrušený len sčasti — napríklad v dôsledku odvolania, dovolania alebo obnovy konania, ktoré sa týkalo len niektorého výroku alebo niektorej osoby. Súd, ktorý vo veci znovu rozhoduje, sa obmedzí len na zrušenú (znovu prejednávanú) časť a nemá dôvod opakovať výroky, ktoré zostali právoplatnými a nedotknutými. Zároveň však musí vo výroku nového rozsudku vyznačiť väzbu medzi novo rozhodovanými výrokmi a tými, ktoré ostali v platnosti, aby bol z rozhodnutia ako celku zrejmý celkový výsledok trestného konania. Táto technika šetrí procesnú ekonómiu a súčasne zabezpečuje prehľadnosť a právnu istotu ohľadom rozsahu, v akom vec nadobudla právoplatnosť.
+
+**Rozsah nového výroku po čiastočnom zrušení.** Pri treťom rozsudku okresného súdu Najvyšší súd označil za správne, že súd znovu rozhodoval už iba o treste. Osobitne posudzoval obsah tohto výroku, v ktorom okresný súd zopakoval chyby predchádzajúceho rozhodnutia.
+
+*NS SR, uznesenie zo dňa 12. 5. 2021, [1Tdo/7/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=172064), ECLI:SK:NSSR:2021:7115011449.4.*
+
+**Forma rozhodnutia o treste pri právoplatnom výroku o vine.** Po zrušení výlučne výroku o treste zostala vina právoplatne určená trestným rozkazom. NS vyžadoval rozhodnúť o treste rozsudkom. Vysvetlil, že odpor proti ďalšiemu trestnému rozkazu by aj tak vyvolal potrebu vec prejednať na hlavnom pojednávaní.
+
+*NS SR, rozsudok zo dňa 29. 11. 2011, [2 Tdo 52/2011](https://www.nsud.sk/ws/opendata.php?getDecision&id=19018).*
 
 ### § 167 — Označenie skorších rozsudkov pri súhrnnom treste
 
@@ -118,6 +194,210 @@ Odôvodnenie rozsudku je nástrojom preskúmateľnosti súdneho rozhodnutia a s�
 Súčasťou odôvodnenia musí byť aj vysporiadanie sa s obhajobou — súd nemôže argumenty obhajoby jednoducho prejsť mlčaním, ale musí uviesť, prečo ich nepovažoval za dôvodné. Rovnako musí zdôvodniť, prečo prípadne zamietol návrhy na vykonanie ďalších dôkazov, a vysvetliť právne úvahy vedúce k záveru o vine a k výmere trestu. Táto požiadavka je konkretizáciou práva na odôvodnené rozhodnutie ako súčasti práva na spravodlivý proces a zároveň nevyhnutným predpokladom účinného výkonu práva na odvolanie.
 
 Odsek 2 upravuje osobitosti odôvodnenia rozsudku, ktorým sa schvaľuje dohoda o vine a treste — v tomto prípade ťažisko odôvodnenia nespočíva v hodnotení dôkazov (keďže dohoda predpokladá priznanie a súhlas strán), ale v opise priebehu konania o dohode, jeho výsledku a odpovedí obvineného na súdom kladené kontrolné otázky podľa § 333 ods. 3, ktorými sa overuje dobrovoľnosť a informovanosť súhlasu obvineného. Pri mladistvom obvinenom, ktorý v čase konania nedovŕšil osemnásty rok, sa navyše vyžaduje zachytiť aj vyjadrenie obhajcu a zákonného zástupcu, čo reflektuje zvýšenú ochranu záujmov mladistvého v trestnom konaní.
+
+**Odôvodnenie ďalších výrokov rozsudku.** Prvostupňový súd nevysvetlil prepadnutie revolvera ani uloženie ochranného liečenia. Najvyšší súd označil rozsudok v týchto častiach za nepreskúmateľný, hoci obžalovaný proti výrokom vecne nenamietal a sám prejavil záujem o liečenie. V tomto prípade považoval chybu za odstrániteľnú v odvolacom konaní a dôvody oboch výrokov sám doplnil.
+
+*NS SR, rozsudok zo dňa 2. 12. 2015, [3To/11/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=160982), ECLI:SK:NSSR:2015:9515100124.3.*
+
+**Odpoveď na podstatné námietky.** Najvyšší súd posudzoval odôvodnenia oboch stupňov vo vzájomnej súvislosti. Za rozhodujúce považoval objasnenie skutkového a právneho základu a odpoveď na otázky podstatné pre výsledok. Pri listinách predložených obhajobou našiel aj konkrétne vysvetlenie, ktoré dôkazy sa už vykonali a ktoré okolnosti boli preukázané inak.
+
+*NS SR, uznesenie zo dňa 14. 5. 2018, [1TdoV/6/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=137626), ECLI:SK:NSSR:2018:9513100142.1.*
+
+**Vyrovnanie sa s obhajobou v rozsudku.** Najvyšší súd pri hodnotení odôvodnenia vyzdvihol, že prvostupňový súd uviedol preukázané skutočnosti, označil dôkazy, vysvetlil ich hodnotenie a reagoval na obhajobu. Za dostatočné považoval aj právne úvahy o vine a treste. Sám potom podrobnejšie rozobral sporné tvrdenie o vrátení pôžičky.
+
+*NS SR, uznesenie zo dňa 21. 1. 2015, [3To/5/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=165171), ECLI:SK:NSSR:2015:9513100045.1.*
+
+**Vysvetlenie rozporov vo výpovediach.** Pri spore o to, kto ovládal moped, krajský súd preskúmal, či okresný súd vysvetlil hodnotenie odporujúcich si dôkazov aj svoje stanovisko k obhajobe. Odkázal na konkrétnu časť jeho odôvodnenia, ktorú považoval za zrozumiteľnú a úplnú. Osobitne sa zaoberal vierohodnosťou policajtov a podporou ich výpovedí kamerovým záznamom.
+
+*Krajský súd v Trnave, uznesenie zo dňa 9. 1. 2020, [5To/89/2019](https://obcan.justice.sk/content/public/item/4790a520-b8f6-4124-b68e-962f4e7bf7fa), ECLI:SK:KSTT:2020:2318011260.3.*
+
+**Rozsah odpovede na obhajobu.** Pri kontrole odôvodnenia súd skúmal, či rozsudok pomenoval preukázané skutočnosti, podkladové dôkazy a právne úvahy. Za rozhodujúcu považoval odpoveď na podstatné otázky objasňujúce skutkový a právny základ rozhodnutia. Samostatnú odpoveď na každý detail obhajoby nevyžadoval.
+
+*NS SR, rozsudok zo dňa 18. 4. 2018, [3To/5/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=138053), ECLI:SK:NSSR:2018:9017200124.1.*
+
+**Vysvetlenie výberu povinností v skúšobnej dobe.** Pri príkaze ospravedlniť sa policajtom aj pri sociálnom výcviku krajskému súdu chýbali skutkové a právne úvahy odôvodňujúce výber. Pri výcviku upozornil na neurčený cieľ a na chýbajúce zistenia, z ktorých by vyplývalo, aké problémy obžalovaného by mal riešiť.
+
+*Krajský súd v Nitre, rozsudok zo dňa 23. 5. 2019, [4To/25/2019](https://obcan.justice.sk/content/public/item/82e1e101-1eb4-415d-b470-713f982ada9f), ECLI:SK:KSNR:2019:4316010004.5.*
+
+**Odôvodnenie odmietnutia obrany.** Odvolací súd overil, či rozsudok uvádza preukázané skutočnosti, podkladové dôkazy a úvahy pri ich hodnotení. Za podstatné považoval aj vysvetlenie, prečo súd prvého stupňa obhajobe neuveril. Po tejto kontrole výhradu k nedostatočnému odôvodneniu odmietol.
+
+*NS SR, uznesenie zo dňa 27. 3. 2014, [5To/11/2013](https://www.nsud.sk/ws/opendata.php?getDecision&id=170657), ECLI:SK:NSSR:2014:9513100009.1.*
+
+**Prevzatie dôvodov pri zamietnutí odvolania.** Krajský súd najprv overil, či okresný súd označil dôkazy, vysvetlil ich hodnotenie a reagoval na obhajobu. Prevzatie dôvodov podmienil dostatočným odôvodnením prvostupňového rozhodnutia. Sám sa sústredil na odvolacie námietky a pri jednej poľahčujúcej okolnosti výslovne pomenoval chýbajúce vysvetlenie.
+
+*Krajský súd v Trnave, uznesenie zo dňa 2. 6. 2020, [3To/82/2019](https://obcan.justice.sk/content/public/item/a4c467f7-d15b-4743-8578-e38ceb3d798e), ECLI:SK:KSTT:2020:2114010845.7.*
+
+**Prepojenie dôkazov pri odôvodnení viny.** Krajský súd ocenil, že okresný súd rozobral jednotlivé dôkazy, uviedol zistenia z nich a vyhodnotil ich vo vzájomných súvislostiach. Pri preverovaní záveru o omyle notára poukázal na spôsob získania potvrdení obce a vyhlásení obyvateľov.
+
+*Krajský súd v Prešove, uznesenie zo dňa 6. 11. 2019, [9To/5/2018](https://obcan.justice.sk/content/public/item/a7f1851c-74d6-42e7-8536-e427fac1b8cf), ECLI:SK:KSPO:2019:8813010424.1.*
+
+**Preskúmateľnosť odlišných záverov o účasti.** Krajský súd v samostatnej veci jedného odvolateľa preveril, či prvostupňový rozsudok vysvetľuje skutkové zistenia a hodnotenie dôkazov. Pri preskúmaní viny aj oslobodenia sledoval najmä to, čím boli pri jednotlivých útokoch podporené usvedčujúce výpovede.
+
+*Krajský súd v Banskej Bystrici, uznesenie zo dňa 6. 6. 2018, [3To/44/2017](https://obcan.justice.sk/content/public/item/f563d4a2-c496-4311-b767-2931c979a806), ECLI:SK:KSBB:2018:6112010674.9.*
+
+**Vysvetlenie odmietnutia dôkazov oboch strán.** Špecializovaný trestný súd uviedol, prečo nepovažoval za potrebné znalecké skúmanie kontinuity záznamu. Osobitne vysvetlil, prečo záznamy z iných dní navrhnuté prokurátorom nemohli objasniť absolvovanie školenia a testov mimo zaznamenávanej kancelárie.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 18. 9. 2019, [3T/20/2019](https://obcan.justice.sk/content/public/item/36a75271-221b-471c-a5a0-c1d1ae7c647f), ECLI:SK:SSPK:2019:9519100165.5.*
+
+**Preskúmanie odôvodnenia viny.** Najvyšší súd považoval vysvetlenie skutkových záverov za presvedčivé. Preskúmal aj konkrétnu obhajobu, že obžalovaný chcel fľašu iba vyhodiť. Porovnal ju s jeho správaním v kancelárii a možnosťami zbaviť sa fľaše pred vstupom.
+
+*NS SR, rozsudok zo dňa 27. 5. 2020, [3To/1/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=126404), ECLI:SK:NSSR:2020:9519100165.1.*
+
+**Odôvodnenie pri rozpore znaleckých posudkov.** Podľa krajského súdu okresný súd označil preukázané aj pochybné skutočnosti, uviedol podklad svojich zistení a vysvetlil, prečo neprijal verziu o vlastnom poranení poškodenej. Keďže obhajoba v odvolaní opakovala už vyhodnotené dôkazy, krajský súd na tieto dôvody odkázal.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 16. 4. 2019, [5To/26/2019](https://obcan.justice.sk/content/public/item/82e66827-c360-4b77-a70e-de047619816e), ECLI:SK:KSBB:2019:6416010078.1.*
+
+**Vysvetlenie rozporov medzi výpoveďami.** Pri zmene výpovede svedkyne okresný súd rozobral jej vysvetlenie o údajnom ovplyvňovaní aj jej neskoršie naliehanie na poškodeného. Pri ďalšom svedkovi prihliadol na prerušenie pozorovania telefonátom a jeho vzťah k obžalovanému. Týmito okolnosťami zdôvodnil, prečo ich verziu udalosti neprijal.
+
+*Okresný súd Trebišov, rozsudok zo dňa 8. 4. 2019, [7T/111/2018](https://obcan.justice.sk/content/public/item/33dc35c3-ecf8-4a57-abc1-e40e833e1706), ECLI:SK:OSTV:2019:7918010542.4.*
+
+**Preskúmateľnosť odmietnutia dôkazu.** Pri hodnotení dopadu na obhajobu vychádzal Najvyšší súd aj zo stručných vecných dôvodov zachytených v zápisniciach a z hodnotenia ďalších dôkazov v rozsudku. Riziko zásadného porušenia spájal s nevysvetlenou nadbytočnosťou návrhu v spojení s ďalšími známkami neobjektívneho vedenia konania.
+
+*NS SR, uznesenie zo dňa 27. 1. 2021, [3Tdo/82/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124738), ECLI:SK:NSSR:2021:3519010279.1.*
+
+**Čo umožnilo preskúmať skutkové závery.** Krajský súd ocenil, že z odôvodnenia bolo zrejmé, ktoré skutočnosti okresný súd považoval za dokázané, o čo ich oprel a ako riešil rozpory medzi dôkazmi. Vlastné hodnotenie kľúčových výpovedí doplnil odkazom na konkrétne strany rozsudku, ktorých argumentáciu si osvojil.
+
+*Krajský súd v Banskej Bystrici, uznesenie zo dňa 11. 11. 2015, [3To/115/2015](https://obcan.justice.sk/content/public/item/0ce62896-1528-4329-af1d-7f53548e168c), ECLI:SK:KSBB:2015:6713010092.1.*
+
+**Odkaz na odôvodnenie prvostupňového rozsudku.** Krajský súd odkázal v podrobnostiach na rozsudok po overení, že okresný súd zachytil obsah dôkazov, úvahy o ich hodnotení aj právne závery. Na konkrétne výhrady k výsluchom odpovedal osobitne.
+
+*Krajský súd v Nitre, uznesenie zo dňa 29. 1. 2014, [1To/104/2013](https://obcan.justice.sk/content/public/item/53d298b8-75e3-47ba-adae-48b9d6bce9c0), ECLI:SK:KSNR:2014:4413010100.1.*
+
+**Rozdielna kvalita dôvodov o vine a treste.** Krajský súd akceptoval vysvetlenie rozporov medzi dôkazmi aj reakciu na obhajobu. Pri treste však samotný odkaz na zásady jeho ukladania nevysvetľoval, prečo je potrebných práve jedenásť rokov odňatia slobody. Zrušil iba výrok o treste.
+
+*Krajský súd v Nitre, rozsudok zo dňa 3. 5. 2018, [4To/27/2018](https://obcan.justice.sk/content/public/item/bec96a10-0b67-43fb-9561-75cdbef80a92), ECLI:SK:KSNR:2018:4217010221.4.*
+
+**Chýbajúce vysvetlenie súvislosti s vekom.** Najvyšší súd vytkol obom nižším súdom, že bližšie nevysvetlili použitie kvalifikačného znaku chránenej osoby. Po preverení právnej kvalifikácie dospel k záveru, že v tejto veci nedostatok odôvodnenia nemohol viesť k zmene rozhodnutia.
+
+*NS SR, uznesenie zo dňa 4. 3. 2021, [5Tdo/5/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=122837), ECLI:SK:NSSR:2021:4217010863.1.*
+
+**Preskúmateľnosť hodnotenia dôkazov.** Krajský súd skúmal, či okresný súd označil preukázané skutočnosti, ich dôkazný podklad a úvahy pri hodnotení vzájomne rozporných dôkazov. Za dostatočné pokladal vysvetlenie významu svedeckých výpovedí, rekognície aj znaleckých záverov.
+
+*Krajský súd Banská Bystrica, uznesenie zo dňa 14. 6. 2017, [4To/56/2017](https://obcan.justice.sk/content/public/item/add01f60-6d8c-497a-ac40-e5089df5fd7a), ECLI:SK:KSBB:2017:6914010679.1.*
+
+**Odpoveď na rozhodujúce námietky.** Pri preskúmaní výhrady k odôvodneniu rozsudku Najvyšší súd považoval za rozhodujúce, či sa krajský súd vysporiadal so skutočnosťami potrebnými na rozhodnutie. Nevyžadoval odpoveď na každú jednotlivú námietku. Odôvodnenie právnej kvalifikácie prípravy považoval za dostatočné.
+
+*NS SR, uznesenie zo dňa 9. 4. 2018, [6Tdo/54/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=138304), ECLI:SK:NSSR:2018:6112010785.1.*
+
+**Preskúmateľnosť odôvodnenia o vine.** Krajský súd považoval za významné, že okresný súd aj pri stručnom odôvodnení uviedol preukázané skutočnosti, označil dôkazy a vysvetlil ich hodnotenie. Pri preverení výhrad proti vierohodnosti poškodenej sám porovnal výpovede a závery hasičov.
+
+*Krajský súd v Košiciach, rozsudok zo dňa 27. 3. 2013, [4To/20/2013](https://obcan.justice.sk/content/public/item/219d75c3-3f4a-4342-adf8-7521e328d75d), ECLI:SK:KSKE:2013:7611010972.1.*
+
+**Odkaz na odôvodnenie prvostupňového rozsudku.** Krajský súd uviedol, ako sa výpovede poškodených a svedkov dopĺňali so znaleckým posudkom, lekárskymi správami, fotodokumentáciou a zápisnicou o rekognícii. Po overení správnosti skutkových a právnych záverov poukázal v podrobnostiach na odôvodnenie okresného súdu. Obe rozhodnutia vnímal ako jeden celok.
+
+*Krajský súd v Trenčíne, uznesenie zo dňa 19. 5. 2016, [2To/56/2015](https://obcan.justice.sk/content/public/item/ccd62f77-5aee-472e-8302-686a297498dc), ECLI:SK:KSTN:2016:3814010384.2.*
+
+**Odôvodnenie po doplnení dokazovania.** Krajský súd vysvetlil, prečo nemusel opakovať celé odôvodnenie nového rozsudku. Okresný súd podrobne uviedol preukázané skutočnosti aj dôkazy, z ktorých vychádzal. K námietkam odvolateľa krajský súd navyše porovnal zhodu výpovedí poškodeného a očitého svedka v podstatných bodoch s lekárskymi zisteniami a nepriamymi dôkazmi.
+
+*Krajský súd v Banskej Bystrici, uznesenie zo dňa 18. 10. 2017, [3To/109/2017](https://obcan.justice.sk/content/public/item/6f6097c1-d4cc-4268-b9a6-9b105ad62f17), ECLI:SK:KSBB:2017:6413010192.1.*
+
+**Rozsah odôvodnenia po prijatí vyhlásenia o vine.** Prvostupňový súd vysvetlil, prečo v odôvodnení nehodnotí dôkazy o vine. Po prijatí vyhlásení oboch obžalovaných k skutku dokazovanie nevykonal. Osobitne opísal listiny a zistenia, z ktorých vychádzal pri trestaní. Práve výroky o trestoch a spôsobe ich výkonu neskôr nahradil najvyšší súd rozsudkom 3To/3/2015.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 15. 12. 2014, [4T/30/2014](https://obcan.justice.sk/content/public/item/62c3b003-7a98-4250-a3f4-0979ca95b0d7), ECLI:SK:SSPK:2014:9514100114.1.*
+
+**Všeobecné označenie výpovede za rozpornú.** Prvostupňový súd zhrnul výpovede a poukázal na chýbajúce údaje o odovzdaní peňazí. Nevysvetlil však, v čom konkrétne spočívajú rozpory, a jeho úvaha sa nevyrovnala s údajmi ďalšieho svedka. Najvyšší súd požadoval vysvetlenie väzby medzi dôkazmi, obhajobou a skutkovými závermi.
+
+*NS SR, uznesenie zo dňa 2. 12. 2015, [3To/8/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=160971), ECLI:SK:NSSR:2015:9514100130.1.*
+
+**Prečo druhé odôvodnenie obstálo.** Po vrátení veci súd konkretizoval zmeny vo výpovediach o okruhu zapojených osôb, výške peňazí, ich pôvode a mieste odovzdania. Rozlíšil aj to, čo mali ďalší svedkovia iba z počutia. Najvyšší súd považoval takéto odôvodnenie napriek jeho stručnosti za jasné a presvedčivé.
+
+*NS SR, uznesenie zo dňa 26. 4. 2017, [3To/9/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=147450), ECLI:SK:NSSR:2017:9514100130.1.*
+
+**Vnútorný rozpor právnych úvah.** Prvostupňový súd na viacerých miestach uviedol, že obídenie školenia a testu sa nepreukázalo. Súčasne považoval formálne znaky prečinu za splnené a oslobodenie založil na nepatrnej závažnosti. Najvyšší súd porovnal obe časti odôvodnenia a vysvetlil, prečo si pri takto vymedzenom skutku odporujú.
+
+*NS SR, uznesenie zo dňa 10. 6. 2020, [3To/2/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=125992), ECLI:SK:NSSR:2020:9519100212.1.*
+
+**Odpoveď na rozhodujúce námietky.** Súd skúmal, či sa z odôvodnenia dá zistiť, ktoré dôkazy podopierajú skutkové závery a ako sa súd vyrovnal s obhajobou. Vyžadoval odpoveď na rozhodujúce alebo sporné otázky. Pri posúdení námietky svojvôle rozlíšil chýbajúce dôvody a nesúhlas obžalovaného s podaným vysvetlením.
+
+*NS SR, rozhodnutie zo dňa 10. 6. 2021, [5To/12/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=172452), ECLI:SK:NSSR:2021:9519100296.1.*
+
+**Vysvetlenie zmeny skutkových záverov.** Pri zrušení rozsudku Najvyšší súd vytkol, že zmenený opis skutkov nemá oporu v dokazovaní. Pri útoku nožom žiadal vyhodnotiť predchádzajúci dej, výber nástroja a smer útoku. Po doplnení dôkazov mal súd vysvetliť aj záver o zamýšľanom následku.
+
+*NS SR, uznesenie zo dňa 7. 4. 2020, [4To/8/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126909), ECLI:SK:NSSR:2020:9519100167.1.*
+
+**Preskúmateľnosť hodnotenia dôkazov.** Krajský súd skúmal, či rozsudok vysvetľuje výber rozhodujúcich dôkazov aj odpoveď na obranu. Pri námietke, že obžaloba stojí len na jednej výpovedi, sám rozobral jej zhodu s výpoveďou matky, závermi posudku a správou zo šetrenia v rodine.
+
+*Krajský súd v Nitre, uznesenie zo dňa 28. 11. 2019, [4To/81/2019](https://obcan.justice.sk/content/public/item/688113e5-cbef-46b2-9d85-78d4656f826a), ECLI:SK:KSNR:2019:4418010898.1.*
+
+**Odôvodnenie odmietnutia ďalšieho posudku.** Najvyšší súd pri námietke porušenia práva na obhajobu spojil požiadavku presvedčivo vysvetliť nadbytočnosť dôkazu s hodnotením ďalších okolností svedčiacich o neobjektívnom vedení procesu. V tejto veci taký súbeh nedostatkov nezistil.
+
+*NS SR, uznesenie zo dňa 10. 3. 2021, [3Tdo/8/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=122816), ECLI:SK:NSSR:2021:4418010898.1.*
+
+**Rozsah odpovede na obhajobu.** Pri námietke, že súdy pominuli obranu obvineného, dovolací súd hodnotil rozsudok a odvolacie uznesenie vo vzájomnej súvislosti. Zdôraznil rozbor dokazovania a odpovede na podstatné námietky. Stručné a presvedčivé dôvody považoval za postačujúce aj vtedy, keď sa výsledok nezhodoval s predstavou obvineného.
+
+*NS SR, uznesenie zo dňa 10. 12. 2019, [4Tdo/55/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128026), ECLI:SK:NSSR:2019:6115010232.1.*
+
+**Rozlíšenie priameho pozorovania a následkov útoku.** Súd zaradil syna poškodenej medzi priamych svedkov druhého skutku. V reprodukcii výpovede však tento svedok uviedol, že pri útoku nebol. Počul hádku a po príchode videl plačúcu matku na chodníku. Výpoveď tak podporuje opis následkov. Samotný útok z nej nemožno vydávať za priamo pozorovaný týmto svedkom.
+
+*Okresný súd Nitra, rozsudok zo dňa 21. 6. 2017, [21T/97/2014](https://obcan.justice.sk/content/public/item/fc2b50e4-b148-4473-8241-8b6c2ca9d252), ECLI:SK:OSNR:2017:4114011078.14.*
+
+**Opis dôkazov a preukázanie individuálneho konania.** Napriek rozsahu odôvodnenia zostalo nejasné, ako mal práve obžalovaný zabezpečiť presun prospechu z mesta na súkromnú spoločnosť. Chýbalo vysvetlenie rozporu medzi rozhodnutím zastupiteľstva a opomenutím pripísaným primátorovi aj odpoveď na podstatnú obhajobu. Najvyšší súd preto nemohol porovnať dôvody rozsudku s odvolacími námietkami.
+
+*NS SR, uznesenie zo dňa 26. 3. 2014, [3To/7/2013](https://www.nsud.sk/ws/opendata.php?getDecision&id=171288), ECLI:SK:NSSR:2014:9512100006.1.*
+
+**Od zmluvy ku konkrétnemu porušeniu.** Prvostupňový súd neoznačil ustanovenie zmluvy o príspevku ukladajúce mestu podať návrh na kataster či oznámiť zmenu rozhodnutia mesta. Nevysvetlil ani mechanizmus súkromného obohatenia. Odvolací súd požadoval preskúmateľné spojenie dôkazov s konaním konkrétneho obžalovaného, zavinením a následkom.
+
+*NS SR, rozsudok zo dňa 13. 12. 2017, [3To/6/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=141265), ECLI:SK:NSSR:2017:9512100006.3.*
+
+**Kontrola dôvodov rozsudku pri rozsiahlej obhajobe.** Najvyšší súd overil, či z rozsudku vyplývalo hodnotenie jednotlivých dôkazov, odpoveď na obhajobu a právne posúdenie dokázaných skutočností. Pri vlastnom odôvodnení vychádzal z jednoty oboch rozhodnutí. Zameral sa na rozhodujúce sporné otázky a na potrebné doplnenie dôvodov vrátane úmyslu odvolateľa.
+
+*NS SR, uznesenie zo dňa 9. 1. 2019, [3To/11/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=133150), ECLI:SK:NSSR:2019:9512100097.3.*
+
+**Vysvetlenie odmietnutého návrhu v rozsudku.** Ak súd nevysvetlí nadbytočnosť ďalšieho dokazovania pri vyhlásení uznesenia, musí tak podľa dovolacieho súdu urobiť aspoň v odsudzujúcom rozsudku. Vysvetlenie treba čítať spolu s hodnotením už vykonaných dôkazov. V tomto kontexte dovolací súd považoval dôvody odmietnutia ďalšieho znaleckého vyšetrenia za presvedčivé.
+
+*NS SR, uznesenie zo dňa 4. 11. 2020, [3Tdo/55/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123370), ECLI:SK:NSSR:2020:3718010068.1.*
+
+**Prevzatie dôvodov a vlastná odpoveď súdu.** Z odôvodnenia musí byť zrejmé, ako sa súd vyrovnal s podstatnými skutkovými a právnymi otázkami, aj keď preberá dôvody iného rozhodnutia (body 21 až 23). V preskúmavanej veci krajský súd reagoval na odvolacie námietky, vysvetlil hodnotenie dôkazov, právnu kvalifikáciu aj druh a výmeru trestu. Ústavný súd preto v jeho postupe nezistil svojvôľu (body 28 a 29).
+
+*Ústavný súd SR, uznesenie zo dňa 2. 7. 2015, [II. ÚS 431/2015](https://www.ustavnysud.sk/docDownload/b546d723-2bc5-489b-9776-0a59a846d190).*
+
+**Rozsah odpovede na odvolacie námietky.** K výhrade o stručnom odôvodnení Najvyšší súd nad rámec posúdenia dovolacieho dôvodu vysvetlil, že obe rozhodnutia treba čítať spolu. Odvolací súd má odpovedať na rozhodujúce otázky, ktoré zostali sporné, a podľa potreby doplniť dôvody prvostupňového rozhodnutia. V tejto veci podľa neho prvostupňový súd právne námietky vyriešil. Práve na tomto zistení spočíval záver o nadbytočnosti opakovania jeho úvah.
+
+*NS SR, uznesenie zo dňa 26. 4. 2017, [3Tdo/65/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=148866), ECLI:SK:NSSR:2017:6413010845.1.*
+
+**Odôvodnenie záveru o zavinení v disciplinárnej veci.** Pri použití požiadaviek § 168 ods. 1 odvolací disciplinárny senát vytkol prvostupňovému súdu, že z rozhodnutia nebolo možné zistiť, ako vyhodnotil obranu sudcu založenú na počte pridelených vecí a ako zistil zavinené porušenie povinnosti. V bodoch 3 a 4 poukázal aj na chýbajúce preverenie priebehu oboch konaní podľa spisov. Ide o použitie Trestného poriadku v dobovom disciplinárnom konaní.
+
+*NS SR, disciplinárne rozhodnutie zo dňa 16. 8. 2010, [2 Dso 4/2010](https://www.nsud.sk/ws/opendata.php?getDecision&id=23714).*
+
+**Odôvodnenie právnej kvalifikácie pri dovolaní.** NS sa výslovne stotožnil s dôvodmi okresného súdu ku kvalifikácii marenia konkurzu. Osobitne posúdil, či zistený skutok napĺňa znaky oboch trestných činov. Výhradu obvineného smerujúcu k inému hodnoteniu dôkazov od tejto otázky oddelil.
+
+*NS SR, uznesenie zo dňa 26. 2. 2020, [6Tdo/10/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127142), ECLI:SK:NSSR:2020:2713010233.1.*
+
+**Kde súd vysvetlil odmietnutie dôkazného návrhu.** Najvyšší súd overil, či sa okresný súd vyrovnal s návrhom na vyšetrenie duševného stavu svedka. Vysvetlenie našiel v časti odsudzujúceho rozsudku venovanej hodnoteniu výpovede tohto svedka. V spojení so stručnou reakciou krajského súdu ho považoval za zrozumiteľné a dostatočné.
+
+*NS SR, uznesenie zo dňa 4. 11. 2020, [3Tdo/62/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123372), ECLI:SK:NSSR:2020:7617010240.1.*
+
+**Preskúmateľnosť oslobodzujúceho rozsudku.** Krajský súd mohol z odôvodnenia zistiť, ktoré skutočnosti okresný súd považoval za dokázané, o čo ich oprel a ako riešil rozpory v dôkazoch. Pri posúdení presvedčivosti rozsudku prihliadol aj na vysvetlenie postoja k obhajobe a právneho posúdenia skutku.
+
+*Krajský súd v Banskej Bystrici, uznesenie zo dňa 31. 1. 2023, [5To/130/2022](https://obcan.justice.sk/content/public/item/3064baaa-006f-4909-90e1-0a97c63b1430), ECLI:SK:KSBB:2023:6116010268.1.*
+
+**Význam odôvodnenia pre ďalšiu obranu.** Z odôvodnenia má byť zrejmé, ako súd hodnotil protichodné dôkazy, reagoval na obhajobu a právne posúdil vinu a trest. Ústavný súd zdôraznil následok úplného chýbania takého stanoviska pre možnosť obvineného určiť rozsah a spôsob ďalšej obrany. Sťažnosť procesne odmietol (body 12 a 15 až 17).
+
+*Ústavný súd SR, uznesenie zo dňa 18. 1. 2024, [I. ÚS 20/2024](https://www.ustavnysud.sk/docDownload/c35a1ba1-97ba-4e56-86b9-fc5a0578c5e3).*
+
+**Ako zachytiť výpoveď v odôvodnení.** V bode 29 ústavný súd porovnal zápisnicu s tým, ako krajský súd opísal výpoveď. Obžalovaný na pojednávaní vysvetľoval, prečo si podľa vlastných slov skorší príbeh vymyslel. Vypustením tejto výhrady krajský súd zmenil zmysel výpovede, keď ju podal ako potvrdenie priznania. Nález pripúšťa preformulovanie výpovede pri zachovaní jej obsahu.
+
+*Ústavný súd SR, nález zo dňa 18. 8. 2023, [III. ÚS 216/2023](https://www.ustavnysud.sk/docDownload/3b82324e-fab5-4f6b-addb-a19ea5fe2d1e).*
+
+**Chýbajúce dôvody odmietnutia dôkazov.** Pri skutku týkajúcom sa ochrannej známky krajský súd z prvého rozsudku nevedel zistiť, ako okresný súd posúdil dôkazné návrhy obhajoby a prečo im nevyhovel. Tento nedostatok vytkol pri zrušení rozsudku.
+
+*Krajský súd v Trenčíne, uznesenie zo dňa 31. 10. 2019, [2To/52/2019](https://obcan.justice.sk/content/public/item/4a37b716-4e64-4b64-85ef-f7e7996e15e0), ECLI:SK:KSTN:2019:3817010464.1.*
+
+**Odôvodnenie po novom prejednaní.** Krajský súd pri druhom prieskume vyzdvihol vysvetlenie usvedčujúcich dôkazov aj dôvodov, pre ktoré okresný súd považoval ďalšie dokazovanie za nadbytočné. Samotný nesúhlas obžalovaného so závermi súdu podľa neho nepreukazoval ich svojvôľu.
+
+*Krajský súd v Trenčíne, uznesenie zo dňa 30. 11. 2021, [2To/18/2021](https://obcan.justice.sk/content/public/item/82b6a003-4e88-418e-bc27-fb4fd00871d4), ECLI:SK:KSTN:2021:3817010464.2.*
+
+**Odôvodnenie pri dominantnej výpovedi.** Odvolací súd poukázal na súlad výpovede s oznámením na polícii a lekárskymi záznamami. Skontroloval tiež, či prvostupňový súd vysvetlil hodnotenie jednotlivých dôkazov, ich vzájomný vzťah a dôvody odmietnutia obhajoby.
+
+*Krajský súd v Nitre, uznesenie zo dňa 11. 12. 2018, [1To/98/2018](https://obcan.justice.sk/content/public/item/abaddd6d-3729-461a-aeb2-e3df4f099610), ECLI:SK:KSNR:2018:4618010099.3.*
+
+**Odôvodnenie trestu a jeho primeranosť.** Odvolací súd akceptoval, ako prvostupňový súd uviedol dôkazy relevantné pre trest. Súhlasil aj s druhmi trestov. Samostatne však preskúmal ich prísnosť a zasiahol do dĺžky skúšobnej doby a zákazu činnosti.
+
+*Krajský súd v Trenčíne, rozsudok zo dňa 20. 3. 2013, [3To/20/2013](https://obcan.justice.sk/content/public/item/d2a17af6-bcd1-46ba-a83a-902782c848ce), ECLI:SK:KSTN:2013:3210010259.2.*
+
+**Od podpisu k záveru o úmysle.** Súd nevysvetlil, ako z podpisov na dvoch listinách vyvodil uzrozumenie obvinenej s podvodom. Krajský súd síce reprodukoval odvolanie, no na námietky neodpovedal. Parafráza skoršieho dovolacieho rozhodnutia tento nedostatok neodstránila (body 23 a 24).
+
+*Ústavný súd SR, nález zo dňa 27. 10. 2022, [III. ÚS 505/2022](https://www.ustavnysud.sk/docDownload/fd19fca1-e348-426a-a1cc-a63784ae249d).*
 
 ### Porada a hlasovanie o rozsudku
 
@@ -170,6 +450,10 @@ Odseky 3 a 4 upravujú mechanizmus väčšinového hlasovania vrátane osobitné
 
 Poradie hlasovania (odsek 5) — najprv prísediaci a mladší sudcovia, napokon predseda senátu — má zabrániť tomu, aby skúsenejší alebo formálne nadriadený člen senátu svojím hlasom ovplyvnil hlasovanie ostatných. Odsek 6 zakotvuje právo na pripojenie odlišného stanoviska (tzv. dissenting opinion) sudcu alebo prísediaceho, ktorý nesúhlasí s väčšinovým výrokom alebo jeho odôvodnením, čo je významným prvkom transparentnosti súdneho rozhodovania. Odsek 7 napokon zabezpečuje dokumentáciu priebehu hlasovania osobitnou, zapečatenou zápisnicou, ktorá slúži najmä pre potreby prípadného preskúmania.
 
+**Tajnosť hlasovania senátu.** Najvyšší súd s odkazom na stanovisko Tpj 53/2011 považoval pravidlá Trestného poriadku o hlasovaní za osobitné vo vzťahu k zákonu o súdoch. Neuvedením pomeru hlasov členov odvolacieho senátu nedošlo k porušeniu práva na obhajobu. Zverejnenie pomeru by podľa súdu odporovalo pravidlám o tajnosti hlasovania.
+
+*NS SR, uznesenie zo dňa 23. 4. 2019, [2Tdo/9/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=131518), ECLI:SK:NSSR:2019:1113010607.1.*
+
 ### § 171 — Vyhlásenie rozsudku
 
 > **§ 171**
@@ -190,6 +474,10 @@ Poučenie (odsek 3) musí byť dostatočne konkrétne — musí uviesť, ktoré 
 
 Odsek 4 preferuje bezprostredné vyhlásenie rozsudku po skončení pojednávania, pripúšťa však jeho odročenie na účely vyhlásenia najviac o tri pracovné dni — ide o výnimku umožňujúcu senátu dostatočný čas na poradu a vypracovanie výroku pri zložitejších veciach, obmedzenú však krátkou, kogentnou lehotou v záujme rýchlosti konania.
 
+**Doplnenie právnej vety po vyhlásení.** V zápisnici o hlasovaní aj v zápisnici o hlavnom pojednávaní asistentka dodatočne doplnila do právnej vety popri prijatí aj žiadanie úplatku. Odvolací súd zdôraznil povinnosť vyhlásiť výrok v odhlasovanom znení. Asistentka nemala oprávnenie na takú úpravu a jej poznámku o vyhlásenom znení nebolo možné overiť zo zvukového záznamu.
+
+*Najvyšší súd SR, uznesenie zo dňa 20. 2. 2019, [6To/5/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=132131), ECLI:SK:NSSR:2019:9516100177.1.*
+
 ### § 172 — Vyhotovenie rozsudku
 
 > **§ 172**
@@ -209,6 +497,30 @@ Odsek 4 preferuje bezprostredné vyhlásenie rozsudku po skončení pojednávani
 Písomné vyhotovenie musí byť vecne aj formálne v úplnom súlade s tým, čo bolo verejne vyhlásené — nejde teda o priestor na dodatočnú zmenu výroku, ale výlučne o jeho zaznamenanie. Zásadnou výnimkou z povinnosti odôvodniť rozsudok je zjednodušené vyhotovenie podľa odseku 2, ktoré je podmienené súhlasným vzdaním sa odvolania zo strany prokurátora aj obvineného (pri mladistvom aj zákonného zástupcu a orgánu sociálnoprávnej ochrany) v lehote troch pracovných dní — logika je taká, že ak sa strany už vzdali práva napadnúť rozsudok, odôvodnenie stráca svoj hlavný účel, ktorým je umožniť účinné odvolanie.
 
 Odsek 3 stanovuje lehoty na písomné vyhotovenie — kratšiu desaťdňovú vo väzobných veciach (v záujme urýchlenia rozhodovania o väzbe a jej presahoch na ďalšie konanie) a tridsaťdňovú v ostatných veciach, s možnosťou predĺženia predsedom súdu najviac na dvojnásobok pri závažných dôvodoch, o čom musia byť strany upovedomené. Odseky 4 a 5 riešia situácie, keď predseda senátu alebo sudca nemôže rozsudok osobne vyhotoviť alebo podpísať pre dlhodobejšiu prekážku (napríklad chorobu) — v takom prípade vyhotovenie zabezpečí iný sudca na príkaz predsedu súdu, respektíve podpis nahradí iný člen senátu s uvedením dôvodu, čím sa zachováva funkčnosť súdneho rozhodovania aj pri personálnych prekážkach.
+
+**Rozsudok bez odôvodnenia po vzdaní sa odvolania.** Okresný súd vo vyhotovení rozsudku uviedol, že obžalovaný sa vzdal odvolania na hlavnom pojednávaní po vyhlásení rozsudku a prokurátor tak urobil do troch dní. Práve tým súd podľa odseku 2 vysvetlil, prečo vyhotovenie neobsahuje odôvodnenie.
+
+*Okresný súd Trnava, rozsudok zo dňa 30. 10. 2014, [30T/28/2014](https://obcan.justice.sk/content/public/item/d66ec293-be60-433d-9842-89b908a32d4e), ECLI:SK:OSTT:2014:2114010734.1.*
+
+**Zjednodušené vyhotovenie po vzdaní sa odvolania.** Okresný súd vysvetlil absenciu odôvodnenia tým, že obžalovaný, obhajca aj prokurátor sa po vyhlásení rozsudku vzdali práva podať odvolanie. Výrok obsahuje aj presné označenie skorších rozhodnutí dotknutých uložením spoločného trestu.
+
+*Okresný súd Banská Bystrica, rozsudok zo dňa 23. 9. 2021, [1T/35/2021](https://obcan.justice.sk/content/public/item/2289d210-262c-4e3d-a797-481f5511ad99), ECLI:SK:OSBB:2021:6116010595.5.*
+
+**Rozsudok bez odôvodnenia po zmene trestu.** Okresný súd použil odsek 2 po tom, čo sa po vyhlásení rozsudku prokurátor, obhajkyňa a odsúdený vzdali odvolania. Z výroku možno overiť nový trest aj použité ustanovenia. Úvahu, prečo súd zvolil práve osem rokov, písomné vyhotovenie neobsahuje.
+
+*Okresný súd Trenčín, rozsudok zo dňa 17. 7. 2026, [NM-1T/53/2019](https://obcan.justice.sk/content/public/item/73f4a5ff-326e-4a57-9b0e-6c34f96713b4), ECLI:SK:OSTN:2026:3519010279.28.*
+
+**Vzdanie sa odvolania a zjednodušený rozsudok.** Prokurátor aj obvinený sa po poučení výslovne vzdali odvolania. Okresný súd preto vyhotovil rozsudok bez odôvodnenia. Pre následné dovolanie malo význam, že obvinený nevyužil odvolanie a neexistovalo rozhodnutie odvolacieho súdu. Najvyšší súd odôvodnil odmietnutie nesplnením § 372, nie absenciou písomných dôvodov rozsudku.
+
+*NS SR, uznesenie zo dňa 22. 4. 2009, [3 Tdo 16/2009](https://www.nsud.sk/ws/opendata.php?getDecision&id=10270).*
+
+**Zámena kvalifikačného znaku v písomnom vyhotovení.** Pri vyhlásení rozsudku aj v zápisnici o hlasovaní bol odkaz na § 138 písm. h) Trestného zákona. V písomnom vyhotovení ho súd zmenil na písmeno b). Podľa odvolacieho súdu muselo písomné znenie zachytiť aj nesprávne vyhlásený výrok. Nápravu v tomto prípade umožňoval postup podľa § 321 ods. 1 písm. b).
+
+*Najvyšší súd SR, uznesenie zo dňa 20. 2. 2019, [6To/5/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=132131), ECLI:SK:NSSR:2019:9516100177.1.*
+
+**Skrátené vyhotovenie rozsudku.** Súd výslovne spojil vynechanie odôvodnenia podľa odseku 2 so vzdaním sa odvolania prokurátorom aj obžalovaným a s nesúhlasom obžalovaného s odvolaním ďalších osôb v jeho prospech. Z tohto vyhotovenia nemožno rekonštruovať úvahy o vine.
+
+*Okresný súd Malacky, rozsudok zo dňa 19. 6. 2017, [3T/95/2015](https://obcan.justice.sk/content/public/item/966f711a-5d6b-41af-9522-ba0128041fb2), ECLI:SK:OSMA:2017:1615010361.3.*
 
 ### § 173 — Doručenie rozsudku
 
@@ -250,6 +562,20 @@ Inštitút opravy vyhotovenia rieši situácie, keď sa písomné vyhotovenie ro
 
 Rovnopis opravného uznesenia sa doručuje rovnakému okruhu osôb ako pôvodný rozsudok, aby mali všetci účastníci prehľad o konečnom, opravenom znení. Proti rozhodnutiu o oprave je prípustná sťažnosť s odkladným účinkom — táto záruka bráni tomu, aby sa pod zámienkou „opravy" v skutočnosti menil obsah rozhodnutia bez možnosti obrany dotknutej strany. Po nadobudnutí právoplatnosti sa opravné uznesenie stáva integrálnou súčasťou pôvodného rozsudku, čo sa formálne vyznačí pri jeho právoplatnosti.
 
+<a name="jud-sk-174-3tdo-41-2016"></a>
+
+**Oprava záhlavia bez zmeny výroku.** Najvyšší súd odmietol dovolanie podľa § 382 písm. c). V záhlaví písomného vyhotovenia však zostali aj odkazy na § 382a, § 386 ods. 1 a 2 a § 388 ods. 1. Predsedníčka senátu ich dala vypustiť zo záhlavia uznesenia aj z jeho rovnopisov. Výrok o odmietnutí dovolania sa nezmenil.
+
+> „Pri písomnom vyhotovení rozhodnutia došlo k zrejmej nesprávnosti, keď v záhlaví uznesenia boli navyše uvedené ustanovenia zákona, ktoré tam nepatria.“
+
+Poučenie v tomto konkrétnom uznesení uvádza, že sťažnosť nie je prípustná. Odôvodnenie nevysvetľuje vzťah tohto poučenia k § 174 ods. 3.
+
+*NS SR, uznesenie o oprave z 24. 11. 2016, [3Tdo/41/2016](https://obcan.justice.sk/content/public/item/f70a4e1b-e79d-4399-9e8a-13df35ffb776), ECLI:SK:NSSR:2016:8114010809.2, výrok a odôvodnenie.* · [Karta rozhodnutia](judikatura/NS-SR-3Tdo-41-2016.md)
+
+**Nesprávny údaj o forme zasadnutia.** Predseda senátu opravil záhlavie vyhotovenia a rovnopisov uznesenia z 15. augusta 2017. Písomné znenie uvádzalo verejné zasadnutie, hoci o odvolaniach senát rozhodol na neverejnom zasadnutí. Predmetom opravy bol údaj o priebehu rozhodovania.
+
+*Najvyšší súd SR, uznesenie zo dňa 6. 9. 2017, [2To/9/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=144010), ECLI:SK:NSSR:2017:9515100127.2.*
+
 ### § 175 — Účinky opravy
 
 > **§ 175**
@@ -286,6 +612,22 @@ Náležitosti uznesenia sú koncipované analogicky k náležitostiam rozsudku (
 Odsek 2 konkretizuje požadovaný obsah odôvodnenia, pričom slovným spojením „ak to prichádza podľa povahy veci do úvahy" naznačuje, že rozsah odôvodnenia sa prispôsobuje charakteru konkrétneho uznesenia — procesné uznesenie technickej povahy si nevyžaduje rovnako podrobné odôvodnenie ako uznesenie s meritórnym dosahom na práva strán.
 
 Odsek 3 preberá logiku zjednodušeného rozsudku (§ 172 ods. 2) aj pre uznesenia — ak sa oprávnené osoby a prokurátor vzdajú sťažnosti, možno vyhotoviť uznesenie bez odôvodnenia. Zákon však z tejto možnosti výslovne vylučuje rozhodnutia o väzbe, keďže ide o zásah do osobnej slobody, pri ktorom je odôvodnenie nevyhnutným predpokladom kontroly zákonnosti a primeranosti obmedzenia slobody bez ohľadu na procesný postoj strán.
+
+**Všeobecné a osobitné náležitosti.** Najvyšší súd pri troch uzneseniach o začatí trestného stíhania rozlíšil všeobecné náležitosti uznesenia a požiadavky § 199 ods. 4. Popri náležitostiach podľa § 176 overil opis skutkov, zákonné pomenovanie úverového podvodu aj označenie príslušného ustanovenia Trestného zákona. Dovolanie obvineného odmietol.
+
+*NS SR, uznesenie z 13. 1. 2021, [3Tdo/83/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123010), ECLI:SK:NSSR:2021:4114010930.1, výrok a posúdenie troch uznesení vyšetrovateľa.*
+
+**Chýbajúce úvahy o rozhodujúcej otázke.** Najvyšší súd vytkol prvému súdu, že výpočet dôkazov a zistení nevysvetľoval posúdenie vlastníctva peňazí v konkrétnych okolnostiach uzavretia pôžičky. Sťažnostný súd na výhradu nereagoval. Nedostatok preto neodstránilo ani spoločné čítanie oboch odôvodnení.
+
+*NS SR, uznesenie zo dňa 17. 12. 2018, [2TdoV/8/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=133182), ECLI:SK:NSSR:2018:9515100213.1.*
+
+**Odôvodnenie zamietnutia odvolania.** Odvolací súd môže nadviazať na správne skutkové a právne závery rozsudku bez ich opakovania. Musí však odpovedať na rozhodujúce otázky, ktoré zostali sporné, a podľa potreby doplniť dôvody. Dovolací súd si v uznesení overil, ako sa krajský súd s námietkami skutočne vyrovnal.
+
+*NS SR, uznesenie zo dňa 4. 11. 2020, [3Tdo/55/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123370), ECLI:SK:NSSR:2020:3718010068.1.*
+
+**Podmienečné prepustenie v zjednodušenom vyhotovení.** Súd vo výroku určil skúšobnú dobu, dohľad aj povinnosti. V časti venovanej dôvodom odkázal na vtedajší ods. 3 o vzdaní sa sťažnosti. Z písomného vyhotovenia nemožno rekonštruovať úvahy o splnení materiálnych podmienok prepustenia.
+
+*Okresný súd Spišská Nová Ves, uznesenie zo dňa 8. 9. 2015, [1PP/5/2015](https://obcan.justice.sk/content/public/item/a6f90744-178e-4498-b7d6-dd90688beab8), ECLI:SK:OSSN:2015:7615010394.1.*
 
 ### § 177 — Vyhlásenie uznesenia
 
@@ -339,6 +681,18 @@ Odsek 4 chráni záujmy mladistvého obvineného, ktorý v čase vyhlásenia uzn
 
 Odsek 6 obsahuje výnimku pre osobitný postup pri rozhodovaní najvyššieho súdu podľa § 47 ods. 3 (týkajúci sa procesného postupu, keď obvineným je osoba s osobitným postavením, napr. sudca najvyššieho súdu alebo iná chránená funkcia) — tu sa štandardný mechanizmus oznamovania nahrádza doručením generálnemu prokurátorovi a zverejnením vhodným spôsobom, čo reflektuje osobitnú povahu tohto konania.
 
+**Doručenie rovnopisu obom obhajcom.** Pri oznámení odvolacieho uznesenia súd vychádzal z doručenia obom obhajcom. V čase oznámenia nezistil okolnosti vyžadujúce aj oznámenie obvinenému podľa ods. 3. Poukázal tiež na to, že obvinený uviedol novú adresu až vo februári 2019, kým zásielka bola uložená už v júni 2016. Ústavný súd SR v uznesení III. ÚS 301/2023 z 15. júna 2023 (body 8 až 12 a 14) pri druhom dovolaní rozlíšil dve samostatné zásielky od opakovaného doručovania tej istej zásielky. Fikciu doručenia obvinenému podľa § 66 ods. 3 neuznal. Pri riadnom doručení uznesenia obom obhajcom však táto chyba nemala ústavný význam. Súd výslovne odlíšil doručovanie rozsudku.
+
+*NS SR, uznesenie zo dňa 10. 12. 2019, [4Tdo/55/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128026), ECLI:SK:NSSR:2019:6115010232.1.*
+
+**Oznámenie uznesenia o pribratí znalca.** Obhajoba navrhovala znalecké dokazovanie vo vzťahu k svedkovi. Uznesenie o pribratí znalca však dostali znalec, svedok a prokurátor, kým obžalovaní a obhajcovia ho nedostali. Pri posudkoch významných pre vinu a pribratí znalca po vznesení obvinenia súd spojil neoznámenie so stratou možnosti podať sťažnosť.
+
+*NS SR, uznesenie zo dňa 15. 11. 2012, [6To/4/2012](https://www.nsud.sk/ws/opendata.php?getDecision&id=171830), ECLI:SK:NSSR:2012:9511100083.5.*
+
+**Oznámenie uznesenia o pribratí znaleckej organizácie.** Najvyšší súd overil, že u zastúpeného obžalovaného nebola daná žiadna z okolností podľa odseku 3 vyžadujúcich oznámenie aj jemu. Na oznámenie uznesenia preto postačilo doručenie rovnopisu obhajcovi. Súd pritom odlíšil túto čiastkovú procesnú otázku od rozhodovania o samotnej obžalobe.
+
+*Najvyšší súd SR, uznesenie zo dňa 21. 3. 2018, [2Tost/10/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=77901), ECLI:SK:NSSR:2018:9516100014.2.*
+
 ### § 180 — Použitie ustanovení o rozsudku
 
 > **§ 180**
@@ -350,6 +704,18 @@ Odsek 6 obsahuje výnimku pre osobitný postup pri rozhodovaní najvyššieho s�
 Subsidiárna aplikačná klauzula rozširuje ustanovenia o rozsudku (najmä o vyhotovení, oprave, doručení) primerane aj na uznesenie, pokiaľ druhý diel neobsahuje osobitnú, odchylnú úpravu. Táto legislatívno-technická skratka predchádza duplicitnej úprave rovnakých inštitútov a zabezpečuje jednotné zaobchádzanie s obidvomi formami rozhodnutia tam, kde neexistuje vecný dôvod na odlišnosť.
 
 ---
+
+<a name="jud-sk-180-3tdo-41-2016"></a>
+
+**Ako sa opravilo uznesenie.** Pri oprave záhlavia predsedníčka senátu cez § 180 použila pravidlá o oprave vyhotovenia rozsudku. V odôvodnení popri § 174 ods. 1 uviedla aj doručenie rovnopisu tým istým osobám podľa odseku 2 a začlenenie právoplatnej opravy do pôvodného rozhodnutia podľa odseku 4.
+
+Poučenie v tomto konkrétnom uznesení uvádza, že sťažnosť nie je prípustná. Odôvodnenie nevysvetľuje vzťah tohto poučenia k § 174 ods. 3.
+
+*NS SR, uznesenie o oprave z 24. 11. 2016, [3Tdo/41/2016](https://obcan.justice.sk/content/public/item/f70a4e1b-e79d-4399-9e8a-13df35ffb776), ECLI:SK:NSSR:2016:8114010809.2, výrok a odôvodnenie.* · [Karta rozhodnutia](judikatura/NS-SR-3Tdo-41-2016.md)
+
+**Primerané použitie pravidiel o oprave rozsudku.** Pri oprave údaja o zasadnutí predseda senátu použil na uznesenie § 174 ods. 1 prostredníctvom § 180. V poučení uviedol, že sťažnosť má odkladný účinok a opravné uznesenie sa po právoplatnosti stáva súčasťou pôvodného uznesenia.
+
+*Najvyšší súd SR, uznesenie zo dňa 6. 9. 2017, [2To/9/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=144010), ECLI:SK:NSSR:2017:9515100127.2.*
 
 ### Tretí diel — Príkaz
 
@@ -372,6 +738,16 @@ Subsidiárna aplikačná klauzula rozširuje ustanovenia o rozsudku (najmä o vy
 Príkaz je najformálnejšie zredukovanou formou rozhodnutia — v porovnaní s rozsudkom a uznesením zákon nevyžaduje uvedenie mien osôb, ktoré sa na rozhodnutí podieľali, ani poučenie o opravnom prostriedku (keďže podľa odseku 3 proti príkazu spravidla opravný prostriedok vôbec nie je prípustný). Obsahovo musí príkaz identifikovať vydávajúci orgán, dátum a miesto, výrok s právnym základom a spravidla aj skutok s právnou kvalifikáciou, ak z povahy veci nevyplýva inak (napríklad pri príkaze, ktorý sa netýka konkrétneho skutku, ale procesného úkonu).
 
 Odôvodnenie sa vyžaduje len tam, kde to zákon výslovne stanovuje pre konkrétny druh príkazu (napríklad pri príkaze na zatknutie alebo príkaze na domovú prehliadku, kde je odôvodnenie dôležitou zárukou proti svojvoľnému zásahu do základných práv). Absencia opravného prostriedku proti príkazu (odsek 3) je vyvážená tým, že príkaz sa zvyčajne vydáva rýchlo a jeho zákonnosť sa preskúmava inými procesnými mechanizmami (napríklad následným súdnym prieskumom zákonnosti zásahu alebo prostredníctvom iných opravných prostriedkov proti nadväzujúcim rozhodnutiam).
+
+**Identifikácia sudcu pri príkaze na odpočúvanie**
+
+Pri príkaze zo 16. júna 2006 ústavný súd poukázal na to, že odsek 1 výslovne nevyžadoval uvedenie mena a priezviska sudcu. Pre preskúmanie, či príkaz vydal zákonný sudca, však považoval označenie konkrétneho sudcu menom a priezviskom za nevyhnutné. Vo výroku vyslovil aj porušenie čl. 48 ods. 1 ústavy.
+
+*ÚS SR, III. ÚS 669/2023, 17. 12. 2025, [ECLI:SK:USSR:2025:3.US.669.2023.1](https://www.ustavnysud.sk/docDownload/cddf4e07-2178-4a14-abb8-cb3580d478eb), nález, výrok 1 a body 14 a 15.*
+
+**Príkaz na dodanie do výkonu trestu.** V bode 18 Ústavný súd SR odlíšil neprípustnosť opravného prostriedku proti príkazu podľa odseku 3 od sťažnosti proti zamietnutiu žiadosti o odklad výkonu trestu. O sťažnosti odsúdeného rozhodol Najvyšší súd skôr, než špecializovaný súd vydal príkaz.
+
+*Ústavný súd SR, uznesenie zo dňa 10. 9. 2019, [I. ÚS 366/2019](https://www.ustavnysud.sk/docDownload/697420af-e6b2-45d7-ae01-f0d44411a698).*
 
 ### § 182 — Použitie ustanovení o rozsudku
 
@@ -410,6 +786,18 @@ Odsek 2 zavádza dôležitú zásadu deliteľnosti právoplatnosti — odvolanie
 
 Odsek 3 chráni oprávnenú osobu, ktorá zmeškala lehotu na odvolanie, ale požiadala o jej navrátenie — kým sa o žiadosti právoplatne nerozhodne, rozsudok nemožno vykonať. Ide o poistku proti tomu, aby výkon rozsudku predbehol prípadné obnovenie práva na odvolanie a spôsobil nezvratné dôsledky.
 
+**Právoplatnosť po čiastočnej zmene rozsudku.** Odvolací súd sám nanovo rozhodol iba o odkázaní poškodeného so zvyškom nároku na civilný proces. Najvyšší súd spojil právoplatnosť a vykonateľnosť rozsudku s odsekom 1 písm. a) v spojení s § 306 ods. 1. Nevyžadoval, aby odvolací súd osobitne zamietol odvolanie vo vzťahu k nezmeneným výrokom.
+
+*NS SR, uznesenie zo dňa 29. 3. 2017, [3Tdo/13/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=147823), ECLI:SK:NSSR:2017:4616010207.1.*
+
+**Právoplatnosť nedotknutého výroku o vine.** Ak odvolací súd na základe čiastočne dôvodného odvolania zrušil len výrok o treste, nemusel osobitne rozhodovať o zamietnutí odvolania proti vine. Najvyšší súd priznal nevyhoveniu tejto časti odvolania právne účinky jeho zamietnutia. Právoplatnosť nedotknutého výroku o vine odvodil z extenzívneho výkladu odseku 1 písm. b) tretieho bodu.
+
+*NS SR, uznesenie zo dňa 20. 11. 2019, [3Tdo/37/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128585), ECLI:SK:NSSR:2019:4415010348.1.*
+
+**Právoplatnosť v deň vyhlásenia.** Po vzdaní sa odvolania oboma stranami a nesúhlase obžalovaného s odvolaním osôb podľa § 308 ods. 2 určil dovolací súd deň právoplatnosti podľa odseku 1 písm. b) bodu 2 na 19. jún 2017, keď bol rozsudok vyhlásený.
+
+*Najvyšší súd SR, uznesenie zo dňa 17. 6. 2020, [3Tdo/36/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=125965), ECLI:SK:NSSR:2020:1615010361.1.*
+
 ### § 184 — Právoplatnosť a vykonateľnosť uznesenia
 
 > **§ 184**
@@ -434,6 +822,10 @@ Konštrukcia právoplatnosti uznesenia zrkadlí § 183, s tým rozdielom, že op
 Odsek 3 obdobne ako pri rozsudku (§ 183 ods. 2) umožňuje deliteľnú právoplatnosť uznesenia, ak sa sťažnosť týka len niektorej z viacerých osôb alebo vecí a tieto časti možno oddeliť — platí to dokonca aj vtedy, keď sťažnosť má odkladný účinok, pokiaľ ide o oddeliteľné časti. Odsek 4 zopakuje ochranný mechanizmus známy z § 183 ods. 3 aj pre sťažnosť s odkladným účinkom — pri podanej žiadosti o navrátenie zmeškanej lehoty nemožno uznesenie vykonať až do právoplatného rozhodnutia o tejto žiadosti.
 
 ---
+
+**Vykonateľnosť v spore o náhradu škody.** Krajský súd v bode 4.10 vychádzal z vykonateľnosti uznesenia o vznesení obvinenia bez ohľadu na právoplatnosť. V spojení s § 185 ods. 2 a § 206 tým vysvetlil, prečo pri posúdení nároku na náhradu škody osobitne poukázal na § 6 ods. 3 zákona č. 514/2003 Z. z. Išlo o doplňujúcu úvahu civilného odvolacieho súdu.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 19. 10. 2016, [17Co/827/2015](https://obcan.justice.sk/content/public/item/f005262e-0ab7-4f91-9c7d-844fca5c062e), ECLI:SK:KSBB:2016:6614213657.1.*
 
 ## Ôsma hlava — Sťažnosť a konanie o sťažnosti
 
@@ -461,6 +853,18 @@ Odseky 3 a 4 upravujú osobitné situácie, keď je sťažnosť výnimočne prí
 
 Odsek 6 zakotvuje pravidlo, že sťažnosť sama osebe nemá odkladný (suspenzívny) účinok, pokiaľ ho zákon výslovne nepriznáva pre konkrétny typ uznesenia — ide o odklon od zásady vlastnej odvolaniu proti rozsudku a odráža potrebu rýchlosti a nemeniteľnosti mnohých procesných rozhodnutí prijímaných počas trestného konania.
 
+**Prvé rozhodnutie o vzatí do väzby na odvolacom súde.** Najvyšší súd rozhodoval o odvolaniach vo veci samej, pri vzatí obžalovaného do väzby však výslovne opísal svoje postavenie ako prvostupňové. V poučení podľa vtedajšieho ods. 4 uviedol možnosť podať sťažnosť, o ktorej rozhodne iný senát toho istého súdu.
+
+*NS SR, uznesenie zo dňa 22. 7. 2014, [2To/9/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=168988), ECLI:SK:NSSR:2014:9513100066.5.*
+
+**Prípustnosť sťažnosti a jej účinok.** V občianskoprávnom spore súd odlíšil možnosť napadnúť uznesenie o vznesení obvinenia sťažnosťou od jeho vykonateľnosti bez ohľadu na právoplatnosť. V bodoch 4.8 až 4.10 skúmal následky toho, že poškodený dostupný opravný prostriedok nevyužil. Sám o sťažnosti nerozhodoval.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 19. 10. 2016, [17Co/827/2015](https://obcan.justice.sk/content/public/item/f005262e-0ab7-4f91-9c7d-844fca5c062e), ECLI:SK:KSBB:2016:6614213657.1.*
+
+**Príslušnosť pri pokute uloženej v odvolacom konaní.** Poriadkovú pokutu za neúčasť na verejnom zasadnutí uložil predseda senátu odvolacieho súdu. O sťažnosti proti tomuto uzneseniu preto podľa odseku 3 rozhodol iný senát toho istého krajského súdu v postavení nadriadeného orgánu.
+
+*Krajský súd v Žiline, uznesenie zo dňa 25. 6. 2019, [2Tos/28/2019](https://obcan.justice.sk/content/public/item/8d93991d-d3f7-41d5-9905-3a36ce7ca37c), ECLI:SK:KSZA:2019:5614010187.8.*
+
 ### § 186 — Oprávnené osoby
 
 > **§ 186**
@@ -475,6 +879,14 @@ Okruh oprávnených osôb sa odvíja od dvoch kritérií — priamej dotknutosti
 
 Odsek 2 rozširuje okruh osôb oprávnených podať sťažnosť v prospech obvineného pri najzávažnejších zásahoch do osobnej slobody a zdravia — pri uznesení o väzbe a o ochrannom liečení — na všetky osoby, ktoré by mohli v jeho prospech podať odvolanie (typicky príbuzní v priamom rade, súrodenci, manžel či druh). Táto extenzia reflektuje mimoriadnu závažnosť týchto zásahov, pri ktorých je žiaduce umožniť obranu aj tam, kde sám obvinený z rôznych dôvodov nekoná.
 
+**Priame dotknutie uznesením o svedkovi.** Pri sťažnosti obvineného proti zabezpečeniu svedka najvyšší súd skúmal, o čích právach a povinnostiach sa rozhodovalo a či išlo o návrh, ktorý zákon výslovne predpokladá ako podmienku rozhodnutia. U obvineného nezistil titul na podanie tejto sťažnosti.
+
+*NS SR, uznesenie zo dňa 24. 11. 2020, [4Tdo/44/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124944), ECLI:SK:NSSR:2020:2117000424.2.*
+
+**Možnosť napadnúť výber znalca aj vecný základ pribratia.** Pri posudzovaní následkov neoznámenia uznesenia odvolací súd výslovne prihliadol na možnosť obžalovaného a jeho obhajcu podať sťažnosť podľa § 142 ods. 3. Tá umožňovala namietať osobu znalca i vecné dôvody. Pri posudkoch použitých na rozhodnutie o vine po vznesení obvinenia súd videl v odňatí tejto možnosti porušenie práva na obhajobu.
+
+*NS SR, uznesenie zo dňa 15. 11. 2012, [6To/4/2012](https://www.nsud.sk/ws/opendata.php?getDecision&id=171830), ECLI:SK:NSSR:2012:9511100083.5.*
+
 ### § 187 — Lehota a miesto na podanie
 
 > **§ 187**
@@ -488,6 +900,10 @@ Odsek 2 rozširuje okruh osôb oprávnených podať sťažnosť v prospech obvin
 Sťažnosť sa podáva u orgánu, ktorý napadnuté uznesenie vydal (nie priamo u nadriadeného orgánu, ktorý o nej rozhodne), a to v krátkej trojdňovej lehote počítanej v pracovných dňoch od oznámenia uznesenia — táto krátkosť zodpovedá povahe uznesenia ako spravidla procesného, nie meritórneho rozhodnutia, a potrebe rýchleho postupu v trestnom konaní. Výnimku predstavuje sťažnosť proti uzneseniam podľa § 83 ods. 2 a osobitný režim pri konaní podľa § 204 ods. 1 (skrátené vyšetrovanie), kde sťažnosť možno podať až do skončenia skráteného vyšetrovania. Ak sa uznesenie oznamuje viacerým osobám postupne (obvinenému aj zástupcovi/obhajcovi), lehota plynie od posledného z týchto oznámení, čo zaručuje, že žiadna z oprávnených osôb nebude ukrátená na lehote v dôsledku odlišného časového harmonogramu doručovania.
 
 Odsek 2 stanovuje, že tretím osobám oprávneným podať sťažnosť v prospech obvineného lehota uplynie v rovnaký deň ako samotnému obvinenému — ich právo je totiž odvodené a viazané na jeho procesné postavenie. Naopak prokurátorovi vždy plynie samostatná lehota nezávisle od ostatných strán, čo zodpovedá jeho nezávislému procesnému postaveniu.
+
+**Ktoré oznámenie spúšťa lehotu.** Podľa najvyššieho súdu sa na posledné oznámenie prihliada vtedy, ak treba uznesenie oznámiť viacerým osobám. V tejto veci postačilo doručenie obhajcovi 16. februára 2018. Lehota uplynula 19. februára a prípadné nadbytočné doručenie aj obžalovanému by jej začiatok neposunulo.
+
+*Najvyšší súd SR, uznesenie zo dňa 21. 3. 2018, [2Tost/10/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=77901), ECLI:SK:NSSR:2018:9516100014.2.*
 
 ### § 188 — Vzdanie sa a vzatie sťažnosti späť
 
@@ -552,6 +968,10 @@ Ak sa sťažnosti nevyhovie autoremedúrou a uplynula lehota všetkým oprávnen
 
 Odsek 3 stanovuje osobitne rýchly postup pri sťažnosti proti uzneseniu o nevzatí obvineného do väzby (a v obdobných, výslovne vymenovaných prípadoch) — sudca pre prípravné konanie musí vec bez meškania predložiť nadriadenému súdu, pričom samotné predloženie spisu má presne stanovenú lehotu (najneskôr nasledujúci pracovný deň). Táto zrýchlená procedúra zohľadňuje mimoriadnu naliehavosť rozhodovania o väzbe, ktoré sa priamo dotýka osobnej slobody.
 
+**Komu predložiť sťažnosť.** Príkaz rozšíriť stíhanie vyplýval z formulácie prípisu z 8. marca 2019. Hoci prokurátor neurčil presné znenie skutku, o sťažnosti proti uzneseniu vydanému na jeho pokyn mal podľa bodov 67 a 68 rozhodovať nadriadený prokurátor. Vec sa mu predkladá prostredníctvom dozorujúceho prokurátora.
+
+*Ústavný súd SR, nález zo dňa 27. 8. 2020, [II. ÚS 185/2020](https://www.ustavnysud.sk/docDownload/0eb0a859-d626-452e-89fc-e35ccb906f35).*
+
 ### § 191 — Rozhodovanie o sťažnosti sudcom pre prípravné konanie
 
 > **§ 191**
@@ -585,8 +1005,6 @@ Zverenie prieskumu súdu namiesto nadriadenému prokurátorovi zodpovedá požia
 > *(4) O sťažnosti proti uzneseniu, ktorým bolo rozhodnuté o návrhu na predĺženie lehoty väzby, rozhodne nadriadený súd najneskôr do uplynutia lehoty, ktorá sa má predĺžiť, to neplatí, ak sa rozhoduje podľa § 76 ods. 10. O sťažnosti proti rozhodnutiu o väzbe po podaní obžaloby alebo návrhu na schválenie dohody o vine a treste podľa § 76 ods. 3 alebo 4 rozhodne nadriadený súd najneskôr do uplynutia lehoty, ktorá by bola lehotou väzby v prípravnom konaní, to neplatí, ak sa rozhoduje podľa § 76 ods. 10.*
 >
 > *(5) Ak bola podaná sťažnosť proti rozhodnutiu o väzbe podľa § 403, rozhodne sa o nej na neverejnom zasadnutí. Ak bola podaná sťažnosť proti rozhodnutiu o povolení obnovy konania podľa § 400 ods. 1, rozhodne sa o oboch sťažnostiach súčasne; v takom prípade nadriadený súd nie je lehotou uvedenou v odseku 3 prvej vete viazaný. Ak nadriadený súd zruší rozhodnutie podľa § 400 ods. 1 a sám obnovu konania nepovolí, zruší rozhodnutie podľa § 403, a to aj v prípade, ak proti nemu nebola podaná sťažnosť.*
->
-> *(6) Ak nadriadený súd rozhodne o vzatí obvineného do väzby, ihneď nariadi, aby ho dodal do miesta výkonu väzby útvar Policajného zboru, Vojenskej polície alebo Zboru väzenskej a justičnej stráže.*
 
 **Výklad:**
 
@@ -594,7 +1012,77 @@ Rozsah prieskumnej právomoci nadriadeného orgánu je vymedzený tzv. revíznym
 
 Odseky 3 až 5 obsahujú podrobnú a časovo prísne viazanú úpravu rozhodovania o sťažnostiach vo väzobných veciach — rozlišuje sa medzi verejným zasadnutím (napríklad pri sťažnosti proti nevzatiu do väzby alebo pri prepustení zatknutého na slobodu, pri ktorom môže zasadnutie prebehnúť aj bez prítomnosti riadne predvolaného obvineného či upovedomeného obhajcu) a neverejným zasadnutím (napríklad pri sťažnosti proti vzatiu do väzby). Zákonom stanovené lehoty (spravidla päť pracovných dní, respektíve viazanosť na plynutie lehoty väzby) zdôrazňujú naliehavosť rozhodovania tam, kde ide o obmedzenie osobnej slobody. Osobitný mechanizmus podľa odseku 5 rieši súbeh sťažnosti proti rozhodnutiu o väzbe s konaním o povolení obnovy konania — v takom prípade sa o oboch veciach rozhoduje súčasne a nadriadený súd nie je viazaný štandardnou lehotou, pretože výsledok posudzovania obnovy konania môže mať priamy vplyv na dôvodnosť väzby.
 
-Odsek 6 zabezpečuje bezprostrednú vykonateľnosť rozhodnutia nadriadeného súdu o vzatí do väzby tým, že mu ukladá povinnosť ihneď nariadiť dodanie obvineného do miesta výkonu väzby príslušnou zložkou (Policajný zbor, Vojenská polícia alebo Zbor väzenskej a justičnej stráže podľa toho, o koho ide) — takto sa predchádza zbytočnému predĺženiu neistoty o osobnej slobode obvineného po rozhodnutí o väzbe.
+**Preskúmanie spoločného uznesenia o väzbe.** Najvyšší súd podľa odseku 1 písm. a) a b) preskúmal napadnuté výroky aj predchádzajúce konanie. Pri každom z dvoch sťažovateľov osobitne preveril podklad podozrenia a konkrétne okolnosti odôvodňujúce ďalšie obmedzenie slobody. Rozdielne zistenia viedli k zrušeniu uznesenia len vo vzťahu k jednému z nich.
+
+*NS SR, uznesenie zo dňa 12. 4. 2017, [3Tost/13/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=64510).*
+
+**Prieskum rozhodnutia o nevylúčení sudcu.** Krajský súd preskúmal napadnutý výrok aj predchádzajúce konanie. Pri hodnotení námietok odlíšil nesúhlas obžalovaného s výberom dôkazov od otázky, či syn sudcu ako koncipient u obhajcu vykonal v konaní nejaký úkon.
+
+*Krajský súd v Prešove, uznesenie zo dňa 28. 11. 2017, [2Tos/32/2017](https://obcan.justice.sk/content/public/item/0d07498f-715e-4cc8-b3b6-9d4ffecb6068), ECLI:SK:KSPO:2017:8316010767.1.*
+
+**Hranice preskúmania sťažnosti proti väzbe.** Krajský súd preveril napadnuteľné výroky aj predchádzajúci postup vrátane možnosti obžalovaného osobne sa vyjadriť. Námietky smerujúce k vine ponechal na hlavné pojednávanie po podaní odporu proti trestnému rozkazu.
+
+*Krajský súd v Bratislave, uznesenie zo dňa 17. 4. 2019, [1Tos/33/2019](https://obcan.justice.sk/content/public/item/14bada8c-4d77-42fa-8f81-7f6779aa3a38), ECLI:SK:KSBA:2019:1119010210.1.*
+
+**Prieskum vlastníctva ako podmienky zhabania.** Sťažovateľ napadol zistenie, že mu peniaze patrili. Výhrada mohla zmeniť výsledok pri použitom zákonnom dôvode zhabania. Podľa dovolacieho súdu sťažnostný súd nereagoval na túto otázku, hoci mal preveriť správnosť napadnutých výrokov aj konanie, ktoré im predchádzalo.
+
+*NS SR, uznesenie zo dňa 17. 12. 2018, [2TdoV/8/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=133182), ECLI:SK:NSSR:2018:9515100213.1.*
+
+**Rozsah prieskumu pri sťažnosti proti väzbe.** Krajský súd preveril správnosť výrokov aj konanie, ktoré im predchádzalo. Popri podmienkach ďalšej väzby posúdil aj rýchlosť konania a vysporiadal sa s návrhom na nahradenie väzby dohľadom.
+
+*Krajský súd v Nitre, uznesenie zo dňa 10. 10. 2013, [1Tos/118/2013](https://obcan.justice.sk/content/public/item/dae88f22-d559-4eed-b6fb-d168af3e7144), ECLI:SK:KSNR:2013:4413010100.2.*
+
+**Preskúmanie väzby aj bez bližšie odôvodnenej sťažnosti.** Obžalovaný zahlásil sťažnosť do zápisnice a bližšie ju písomne neodôvodnil. Krajský súd preskúmal napadnuté výroky aj predchádzajúci postup a osobitne sa vyjadril k trvaniu dôvodov väzby i neprijatiu sľubu.
+
+*Krajský súd v Košiciach, uznesenie zo dňa 14. 11. 2012, [4Tos/96/2012](https://obcan.justice.sk/content/public/item/efcb7989-35a4-4fee-8420-bf89e10ec90d), ECLI:SK:KSKE:2012:7611010972.1.*
+
+**Rozsah prieskumu zastavenia.** Krajský súd preskúmal výrok aj predchádzajúce konanie. Hoci prokurátor v sťažnosti nenamietal totožnosť skutku, senát k nej zaujal vlastné stanovisko. Ďalej preskúmal účinky nezrušeného opatrenia a návrhy na prerušenie konania.
+
+*Krajský súd v Trenčíne, uznesenie zo dňa 26. 3. 2019, [23Tov/1/2019](https://obcan.justice.sk/content/public/item/de816fd9-ec5b-4e0a-9f10-d14038f622e0), ECLI:SK:KSTN:2019:8117010115.1.*
+
+**Kontrola postupu po skoršom zrušení uznesenia.** Krajský súd po overení prípustnosti, včasnosti a oprávnenia prokurátora preskúmal výrok aj predchádzajúce konanie. Pripomenul, že po prvom postúpení uložil okresnému súdu vykonať kontradiktórne dokazovanie na hlavnom pojednávaní. Pri novom rozhodnutí už posudzoval výsledky takto vykonaného dokazovania.
+
+*Krajský súd Košice, uznesenie zo dňa 22. 2. 2018, [6To/68/2017](https://obcan.justice.sk/content/public/item/95b68ece-f7e6-4981-a3a1-d3f245526972), ECLI:SK:KSKE:2018:7515010763.2.*
+
+**Odpoveď na námietky pri preskúmaní väzby.** Najvyšší súd preskúmal napadnuté výroky aj predchádzajúce konanie. Pri odôvodnení sa sústredil na rozhodujúce otázky, ktoré zostali sporné alebo si vyžadovali doplnenie dôvodov. Podľa jeho hodnotenia sa sudca pre prípravné konanie s právnymi námietkami vysporiadal a nezanechal otvorenú spornú otázku. Preto jeho závery v celom rozsahu neopakoval.
+
+*NS SR, uznesenie zo dňa 9. 1. 2019, [6Tost/1/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=83329), ECLI:SK:NSSR:2019:9518100079.1.*
+
+**Odlišný rozsah preskúmania dvoch výrokov.** Výrok o vykonaní európskeho zatýkacieho rozkazu a výrok o vydávacej väzbe napadla vyžiadaná osoba spoločne. Pri prvom sťažnosť neprešla posúdením prípustnosti. Pri druhom súd podľa § 192 ods. 1 preskúmal samotný výrok aj predchádzajúce konanie vrátane toho, či sú dané okolnosti odôvodňujúce prepustenie.
+
+*NS SR, uznesenie zo dňa 16. 5. 2017, [3Urtos/2/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=146533), ECLI:SK:NSSR:2017:9017200076.1.*
+
+**Sťažnosť zaznamenaná pri výsluchu.** Zadržaný ohlásil sťažnosť do zápisnice a bližšie ju písomne neodôvodnil. Súd preskúmal napadnuté výroky aj predchádzajúce konanie. Overil miestnu príslušnosť, dodržanie lehoty aj vecné podmienky predbežnej väzby. Pri porovnaní vyhláseného rozhodnutia s písomným vyhotovením zistil, že v ňom chýbali údaje o začiatku väzby a mieste jej výkonu.
+
+*NS SR, uznesenie zo dňa 13. 10. 2010, [3 Tost 28/2010](https://www.nsud.sk/ws/opendata.php?getDecision&id=1933).*
+
+**Rozsah preskúmania väzobného uznesenia.** NS osobitne preveril postup pred vydaním uznesenia a skutkový podklad jednotlivých väzobných dôvodov. Hoci postup sudcu považoval za zákonný, sťažnosť bola sčasti dôvodná pre nedostatočný podklad kolúznej väzby. Rozhodnutie sa nezaoberalo konečným posúdením viny.
+
+*NS SR, uznesenie zo dňa 13. 3. 2017, [3Tost/8/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=63492).*
+
+**Rozsah prieskumu pri porovnaní rozhodnutí o spoluobvinených.** NS preskúmal výroky napadnutého väzobného uznesenia aj konanie, ktoré im predchádzalo. Pri námietke rozdielneho zaobchádzania vysvetlil rozdiely v predpokladaných úlohách oboch osôb. Samostatne doplnil dôvody, pre ktoré nepovažoval sľub a dohľad za dostatočné.
+
+*NS SR, uznesenie zo dňa 23. 6. 2015, [2 Tost 20/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=45384).*
+
+**Preskúmanie odmietnutia obžaloby.** Na sťažnosť prokurátora súd preskúmal napadnutý výrok aj predchádzajúce konanie. Za nedostatočné dôvody odmietnutia považoval poukaz na súvislosti s inými vecami, na právny názor z iného konania a na hodnotenie svedeckej výpovede. Dospel k záveru, že sťažnosť bola dôvodná.
+
+*NS SR, uznesenie zo dňa 16. 5. 2018, [3Tost/1/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=78191), ECLI:SK:NSSR:2018:9517100070.1.*
+
+**Rozsah kontroly pri námietke zaujatosti.** Iný senát najvyššieho súdu preskúmal výroky o nevylúčení sudcov aj predchádzajúce konanie. Za podstatné považoval, že napadnuté uznesenie vysvetlilo úlohu jednotlivých sudcov v skoršom konaní a vyhodnotilo údaje z rozvrhu práce.
+
+*Najvyšší súd SR, uznesenie zo dňa 9. 10. 2019, [2TdoVS/2/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=129034), ECLI:SK:NSSR:2019:9505100014.3.*
+
+**Čiastočný úspech z iného dôvodu.** Pri preskúmaní výroku aj predchádzajúceho konania krajský súd neprijal námietky k ospravedlneniu neúčasti. Sám však zistil neprimeranú výšku prvej poriadkovej pokuty. Sťažnosť preto vyhodnotil ako čiastočne dôvodnú z iných dôvodov, než uviedol sťažovateľ.
+
+*Krajský súd v Žiline, uznesenie zo dňa 25. 6. 2019, [2Tos/28/2019](https://obcan.justice.sk/content/public/item/8d93991d-d3f7-41d5-9905-3a36ce7ca37c), ECLI:SK:KSZA:2019:5614010187.8.*
+
+**Preskúmanie postupu pred zastavením stíhania.** Na sťažnosť prokurátora krajský súd preskúmal napadnuté výroky aj konanie, ktoré im predchádzalo. Zaoberal sa preto aj námietkou, že samosudca rozhodol bez kontradiktórneho vykonania dôkazov.
+
+*Krajský súd Bratislava, uznesenie zo dňa 6. 6. 2018, [1To/47/2018](https://obcan.justice.sk/content/public/item/58310413-da71-4b96-869f-00d83236a6f3), ECLI:SK:KSBA:2018:1117010667.1.*
+
+**Kontrola priebehu hlavného pojednávania.** Pri preskúmaní konania pred vydaním napadnutého uznesenia súd porovnal dátum v zápisnici s priebehom odročenia. Opätovné uvedenie 26. novembra 2018 označil za pisársku chybu. Pojednávanie, na ktorom súd rozhodol, sa konalo 23. januára 2019.
+
+*Krajský súd v Banskej Bystrici, uznesenie zo dňa 28. 3. 2019, [4To/19/2019](https://obcan.justice.sk/content/public/item/deef384b-17cf-482b-bb41-453a64ff9843), ECLI:SK:KSBB:2019:6118010824.1.*
 
 ### § 193 — Zamietnutie sťažnosti
 
@@ -612,6 +1100,86 @@ Odsek 6 zabezpečuje bezprostrednú vykonateľnosť rozhodnutia nadriadeného s�
 Ustanovenie vymenúva tri kategórie dôvodov zamietnutia sťažnosti — formálnu neprípustnosť (napr. proti uzneseniu, pri ktorom zákon sťažnosť nepripúšťa), procesné vady na strane podateľa (oneskorenosť, nedostatok aktívnej legitimácie, predchádzajúce vzdanie sa alebo opakované podanie po späťvzatí) a napokon vecnú nedôvodnosť, teda situáciu, keď sťažnosť spĺňa formálne predpoklady, ale napadnuté uznesenie je vecne správne.
 
 Odsek 2 obsahuje dôležitú procesnú poistku v prospech sťažovateľa — ak bola sťažnosť podaná oneskorene výlučne v dôsledku nesprávneho poučenia poskytnutého pri oznámení uznesenia, nemožno ju z tohto dôvodu zamietnuť ako oneskorenú. Ide o prejav zásady, že procesné pochybenie orgánu (nesprávne poučenie) nemôže ísť na ťarchu oprávnenej osoby, ktorá sa spoľahla na informácie od tohto orgánu — súvisí to s obdobnou logikou inštitútu navrátenia lehoty.
+
+**Sťažnosť proti nevykonaniu európskeho zatýkacieho rozkazu.** Prokurátorka navrhla zrušiť uznesenie krajského súdu a rozhodnúť o vykonaní rozkazu. Poukázala aj na možnosť opätovne vyžiadať informácie zo štátu pôvodu. Najvyšší súd preskúmal, na čo sa krajský súd už pýtal a čo rakúske orgány oznámili. Ďalší dopyt nepovažoval za povinný, súhlasil so záverom o premlčaní a sťažnosť podľa ods. 1 písm. c) zamietol ako nedôvodnú.
+
+*NS SR, uznesenie zo dňa 28. 6. 2017, [5Tost/21/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=69770), ECLI:SK:NSSR:2017:9017200104.1.*
+
+**Zamietnutie jednej z dvoch sťažností.** Pri bývalom príslušníkovi polície najvyšší súd vzhľadom na výpovede svedkov a súvislosť stíhaného konania s výkonom služby považoval obavu z ovplyvňovania svedkov za aktuálnu aj po skončení služby. Jeho sťažnosť zamietol podľa odseku 1 písm. c), hoci na základe sťažnosti druhého obvineného to isté uznesenie v príslušnej časti zrušil.
+
+*NS SR, uznesenie zo dňa 12. 4. 2017, [3Tost/13/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=64510).*
+
+**Zamietnutie sťažnosti proti nevylúčeniu sudcu.** Krajský súd po vecnom preskúmaní nezistil dôvod na vylúčenie samosudcu. Výber dôkazov patril konajúcemu sudcovi a účasť jeho syna na úkonoch v tejto veci sa nepotvrdila. Sťažnosť preto zamietol ako nedôvodnú podľa odseku 1 písm. c).
+
+*Krajský súd v Prešove, uznesenie zo dňa 28. 11. 2017, [2Tos/32/2017](https://obcan.justice.sk/content/public/item/0d07498f-715e-4cc8-b3b6-9d4ffecb6068), ECLI:SK:KSPO:2017:8316010767.1.*
+
+**Výsledok prieskumu ďalšieho trvania väzby.** Krajský súd po preskúmaní materiálnych dôvodov preventívnej väzby, postupu okresného súdu a možnosti náhrady dohľadom zamietol sťažnosť obžalovaného ako nedôvodnú podľa odseku 1 písm. c).
+
+*Krajský súd v Bratislave, uznesenie zo dňa 17. 4. 2019, [1Tos/33/2019](https://obcan.justice.sk/content/public/item/14bada8c-4d77-42fa-8f81-7f6779aa3a38), ECLI:SK:KSBA:2019:1119010210.1.*
+
+**Zamietnutie sťažnosti a následná kritika postupu.** Najvyšší súd ako sťažnostný súd zamietol sťažnosť proti zhabaniu podľa odseku 1 písm. c). Dovolací senát mu vytkol opomenutie námietky vlastníctva. Rozhodnutia napokon ponechal v platnosti pre iný dôvod zhabania, založený na verejnom záujme.
+
+*NS SR, uznesenie zo dňa 17. 12. 2018, [2TdoV/8/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=133182), ECLI:SK:NSSR:2018:9515100213.1.*
+
+**Dva výroky pri rozhodnutí o sťažnosti.** Krajský súd nezistil dôvod na zmenu rozhodnutia o neprepustení z väzby a neprijatí sľubu. Sťažnosť zamietol podľa odseku 1 písm. c). O ďalšom návrhu na dohľad rozhodol osobitne podľa § 80 ods. 1 písm. c).
+
+*Krajský súd v Nitre, uznesenie zo dňa 10. 10. 2013, [1Tos/118/2013](https://obcan.justice.sk/content/public/item/dae88f22-d559-4eed-b6fb-d168af3e7144), ECLI:SK:KSNR:2013:4413010100.2.*
+
+**Zamietnutie sťažnosti po preskúmaní väzby.** Krajský súd preskúmal dôvodnosť podozrenia aj okolnosti odôvodňujúce pokračovanie väzby po podaní obžaloby. Sťažnosť proti ponechaniu vo väzbe zamietol podľa odseku 1 písm. c) ako nedôvodnú.
+
+*Krajský súd v Košiciach, uznesenie zo dňa 22. 12. 2011, [4Tos/98/2011](https://obcan.justice.sk/content/public/item/4e8ae716-e497-4f6d-83b0-1d51d400d391), ECLI:SK:KSKE:2011:7611010972.1.*
+
+**Zamietnutie sťažnosti prokurátora.** Súd odmietol predpoklad, že trestný rozsudok sám odstráni účinky skoršieho disciplinárneho opatrenia. Keďže išlo o ten istý skutok a opatrenie nebolo zrušené, sťažnosť proti zastaveniu stíhania zamietol podľa ods. 1 písm. c).
+
+*Krajský súd v Trenčíne, uznesenie zo dňa 26. 3. 2019, [23Tov/1/2019](https://obcan.justice.sk/content/public/item/de816fd9-ec5b-4e0a-9f10-d14038f622e0), ECLI:SK:KSTN:2019:8117010115.1.*
+
+**Nedôvodná sťažnosť proti nevylúčeniu sudcov.** Po preverení prípustnosti, oprávnenia a včasnosti súd preskúmal výrok aj predchádzajúce konanie podľa § 192 ods. 1. Ani rozšírená argumentácia sťažovateľa nepreukázala zákonný dôvod na vylúčenie. Súd preto sťažnosť zamietol podľa odseku 1 písm. c).
+
+*NS SR, uznesenie zo dňa 11. 2. 2020, [2TdoVS/3/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127494), ECLI:SK:NSSR:2020:9512100097.1.*
+
+**Nedôvodná sťažnosť proti postúpeniu.** Prokurátor namietal, že obava poškodenej a opakované konflikty odôvodňovali trestnoprávne posúdenie. Krajský súd vymedzil význam konkrétneho skutku a vysvetlil, prečo ho považoval za vec priestupkového konania. Prípustnú a včas podanú sťažnosť preto zamietol podľa ods. 1 písm. c).
+
+*Krajský súd Košice, uznesenie zo dňa 22. 2. 2018, [6To/68/2017](https://obcan.justice.sk/content/public/item/95b68ece-f7e6-4981-a3a1-d3f245526972), ECLI:SK:KSKE:2018:7515010763.2.*
+
+**Zamietnutie napriek zisteným chybám.** Sťažnostný súd rozlíšil vecnú správnosť ďalšieho trvania väzby a nedostatky uznesenia. Preskúmal zistiteľnosť dôvodov väzby, doplnil opis skutku a overil, či chybné poučenie ovplyvnilo podanie sťažnosti. Po tejto kontrole ju podľa odseku 1 písm. c) zamietol.
+
+*Krajský súd Bratislava, uznesenie zo dňa 8. 11. 2018, [2Tos/119/2018](https://obcan.justice.sk/content/public/item/8c6d8747-b22a-41fd-8cca-7acc1acdb173), ECLI:SK:KSBA:2018:1518010647.2.*
+
+**Dva dôvody zamietnutia v jednom uznesení.** Proti výkonu európskeho zatýkacieho rozkazu vyžiadaná osoba neuplatnila žiadny z prípustných dôvodov podľa vtedajšieho § 23 ods. 1 zákona č. 154/2010 Z. z. Súd preto túto časť sťažnosti zamietol podľa § 193 ods. 1 písm. a). Výrok o vydávacej väzbe preskúmal vecne a sťažnosť proti nemu zamietol podľa písmena c).
+
+*NS SR, uznesenie zo dňa 16. 5. 2017, [3Urtos/2/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=146533), ECLI:SK:NSSR:2017:9017200076.1.*
+
+**Sťažnosť proti nariadeniu výkonu trestu.** Najvyšší súd najprv overil prípustnosť sťažnosti, oprávnenie na jej podanie a zachovanie lehoty. Po preskúmaní napadnutých výrokov aj predchádzajúceho konania podľa § 192 ods. 1 sťažnosť podľa § 193 ods. 1 písm. c) zamietol ako nedôvodnú. Rozhodnutie o výkone trojročného trestu obstálo pre závažné vyhýbanie sa dohľadu počas päťročnej skúšobnej doby.
+
+*NS SR, uznesenie zo dňa 12. 4. 2017, [3Tost/47/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=67114).*
+
+**Zamietnutie sťažnosti po posúdení náhrad väzby.** NS sa stotožnil so záverom o kolúznom aj preventívnom dôvode väzby. Zaoberal sa aj možnosťou dosiahnuť jej účel miernejším opatrením. Keďže v daných okolnostiach nepovažoval sľub ani dohľad za účinný, sťažnosť podľa odseku 1 písm. c) zamietol.
+
+*NS SR, uznesenie zo dňa 23. 6. 2015, [2 Tost 20/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=45384).*
+
+**Dátum zaradenia do senátu.** Pri zamietnutí sťažnosti podľa ods. 1 písm. c) súd poukázal na opatrenie č. 6 k rozvrhu práce. Sudca bol zaradený do senátu až od 16. mája 2016. Pri nápade veci nebol ani zastupujúcim členom a na rozhodovaní o odvolaní sa nezúčastnil.
+
+*Najvyšší súd SR, uznesenie zo dňa 9. 10. 2019, [2TdoVS/2/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=129034), ECLI:SK:NSSR:2019:9505100014.3.*
+
+**Kto podal sťažnosť a kedy.** Hoci podanie bolo označené ako podanie obhajcu, z obsahu a formulácie návrhu najvyšší súd vyvodil, že konal v mene obžalovaného. Samostatne potom preskúmal včasnosť. Po nepovolení navrátenia lehoty zamietol sťažnosť ako oneskorenú podľa odseku 1 písm. b).
+
+*Najvyšší súd SR, uznesenie zo dňa 21. 3. 2018, [2Tost/10/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=77901), ECLI:SK:NSSR:2018:9516100014.2.*
+
+**Nedôvodnosť sťažností vo väzobnej veci.** Najvyšší súd preskúmal výroky aj predchádzajúce konanie. Zaoberal sa pretrvávaním podozrenia, jednotlivými väzobnými obavami aj navrhnutými náhradami väzby. Okolnosť rozptyľujúcu obavy nezistil ani vlastným prieskumom, preto sťažnosti zamietol podľa ods. 1 písm. c).
+
+*Najvyšší súd SR, uznesenie zo dňa 8. 2. 2018, [3Tost/5/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=75453), ECLI:SK:NSSR:2018:9518100008.2.*
+
+**Nesúhlas s časťou dôvodov pri zamietnutí sťažnosti.** Sťažnostný senát pripustil, že vzťah k inému sudcovi môže výnimočne viesť k vylúčeniu. V argumentačnej polemike medzi senátmi však nezistil osobný útok svedčiaci o takom nepriateľstve, ktoré by objektívne spochybnilo nestrannosť. Sťažnosť zamietol.
+
+*Najvyšší súd SR, uznesenie zo dňa 20. 1. 2021, [1TdoVS/2/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=122973), ECLI:SK:NSSR:2021:9514100138.1.*
+
+**Nedôvodná sťažnosť proti zastaveniu stíhania.** Krajský súd zamietol sťažnosť prokurátora podľa odseku 1 písm. c). Súhlasil s tým, že hlavné pojednávanie by nezmenilo dôkaznú situáciu a že zverejnený údaj za daných okolností nebol spôsobilý poškodiť dotknuté osoby v miere vyžadovanej pri ohováraní.
+
+*Krajský súd Bratislava, uznesenie zo dňa 6. 6. 2018, [1To/47/2018](https://obcan.justice.sk/content/public/item/58310413-da71-4b96-869f-00d83236a6f3), ECLI:SK:KSBA:2018:1117010667.1.*
+
+**Zamietnutie sťažnosti prokurátora.** Krajský súd potvrdil, že poškodenou bola spoločnosť a jej odštepný závod nemal vlastnú právnu subjektivitu. Úkon jediného člena predstavenstva pri spoločnom konaní nestačil. Sťažnosť proti zastaveniu stíhania preto zamietol podľa odseku 1 písm. c).
+
+*Krajský súd v Banskej Bystrici, uznesenie zo dňa 28. 3. 2019, [4To/19/2019](https://obcan.justice.sk/content/public/item/deef384b-17cf-482b-bb41-453a64ff9843), ECLI:SK:KSBB:2019:6118010824.1.*
 
 ### § 194 — Zrušenie napadnutého uznesenia
 
@@ -637,7 +1205,67 @@ Ak nadriadený orgán sťažnosť nezamietne, napadnuté uznesenie zruší, pri�
 
 Odseky 2 a 3 rozvíjajú zásadu proporcionality zásahu nadriadeného orgánu do napadnutého uznesenia — ak je chybná len oddeliteľná časť, obmedzí sa zrušenie (či doplnenie) len na túto časť, a ak ide len o chýbajúci alebo neúplný výrok, nemusí byť celé uznesenie zrušené, ale možno ho jednoducho doplniť, prípadne uložiť doplnenie pôvodnému orgánu. Táto technika šetrí procesnú ekonómiu a nezaťažuje konanie zbytočným opakovaním úkonov, ktoré neboli vadné.
 
-Odsek 4 dáva súdu rozhodujúcemu o sťažnosti mimoriadnu právomoc nariadiť, aby sa vec znovu prejednala v inom zložení senátu alebo iným súdom rovnakého druhu a stupňa — ide o nástroj na odstránenie pochybností o nestrannosti alebo o inak narušenom priebehu pôvodného konania, ktorý sa použije, ak to súd pokladá za nevyhnutné. Odsek 5 zakotvuje záväznosť právneho názoru nadriadeného orgánu pre orgán, ktorému bola vec vrátená (kasačná záväznosť), vrátane povinnosti vykonať nariadené úkony — táto väzba je nevyhnutná pre funkčnosť systému opravných prostriedkov, inak by opakované rozhodovanie mohlo viesť k nekonečnému kolobehu bez vyriešenia veci. Odsek 6 preberá rovnaké pravidlo bezprostrednej vykonateľnosti rozhodnutia o vzatí do väzby, aké už bolo uvedené v § 192 ods. 6.
+Odsek 4 dáva súdu rozhodujúcemu o sťažnosti mimoriadnu právomoc nariadiť, aby sa vec znovu prejednala v inom zložení senátu alebo iným súdom rovnakého druhu a stupňa — ide o nástroj na odstránenie pochybností o nestrannosti alebo o inak narušenom priebehu pôvodného konania, ktorý sa použije, ak to súd pokladá za nevyhnutné. Odsek 5 zakotvuje záväznosť právneho názoru nadriadeného orgánu pre orgán, ktorému bola vec vrátená (kasačná záväznosť), vrátane povinnosti vykonať nariadené úkony — táto väzba je nevyhnutná pre funkčnosť systému opravných prostriedkov, inak by opakované rozhodovanie mohlo viesť k nekonečnému kolobehu bez vyriešenia veci. Ak nadriadený súd rozhodne o vzatí obvineného do väzby, podľa odseku 6 ihneď nariadi jeho dodanie do miesta výkonu väzby.
+
+**Vlastné rozhodnutie po doplnení podkladov.** Pri rozhodovaní o sťažnosti odsúdeného si najvyšší súd vyžiadal nové hodnotenie ústavu. To potvrdilo aj dokončenie programu, ktorého neukončenie zavážilo pri zamietnutí žiadosti. Po vyhodnotení aktuálnych podkladov najvyšší súd podľa § 194 ods. 1 písm. a) napadnuté uznesenie zrušil a sám rozhodol o podmienečnom prepustení vrátane skúšobnej doby, dohľadu, obmedzení a povinnosti.
+
+*NS SR, uznesenie zo dňa 22. 6. 2021, [2Urtos/3/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=172691), ECLI:SK:NSSR:2021:3016000021.3.*
+
+**Zrušenie uznesenia o neosvedčení sa.** Najvyšší súd zistil chyby vo výroku a potrebu preveriť priebeh probačného dohľadu. Podľa § 194 ods. 1 písm. b) napadnuté uznesenie zrušil a uložil prvostupňovému súdu, aby znovu konal a rozhodol. Otázku, či možno odsúdenému dať ďalšiu príležitosť, ponechal na nové posúdenie.
+
+*NS SR, uznesenie zo dňa 23. 5. 2018, [3Tost/15/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=78193), ECLI:SK:NSSR:2018:9514100054.1.*
+
+**Čiastočné zrušenie a priame rozhodnutie o prepustení.** Najvyšší súd použil odsek 1 písm. a) a odsek 2 pri preskúmaní spoločného uznesenia o zamietnutí žiadostí dvoch obvinených. Uznesenie zrušil len vo vzťahu k obvinenému, u ktorého nezistil konkrétne dôvody ďalšej väzby. Sám rozhodol o jeho okamžitom prepustení podľa § 79 ods. 1. Sťažnosť druhého obvineného zamietol.
+
+*NS SR, uznesenie zo dňa 12. 4. 2017, [3Tost/13/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=64510).*
+
+**Kedy mal vec vrátiť sťažnostný súd.** Podľa dovolacieho senátu mal sťažnostný súd vzhľadom na nedostatky pri zisťovaní podmienok zhabania prvostupňové uznesenie zrušiť a vec vrátiť. Išlo o hodnotenie skoršieho postupu. Dovolací senát sám rozhodnutia nezrušil, keďže zhabanie obstálo z dôvodu verejného záujmu.
+
+*NS SR, uznesenie zo dňa 17. 12. 2018, [2TdoV/8/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=133182), ECLI:SK:NSSR:2018:9515100213.1.*
+
+**Kedy nepristúpil súd k zrušeniu výroku.** Samotný odkaz na postup po podaní obžaloby a druh rozhodnutia nevystihoval dôvody väzby. Keďže konkrétne dôvody podľa § 71 ods. 1 písm. a) a c) bolo možné bez pochybností zistiť z odôvodnenia, krajský súd v tomto prípade nepovažoval zrušenie výroku za nevyhnutné.
+
+*Krajský súd Bratislava, uznesenie zo dňa 8. 11. 2018, [2Tos/119/2018](https://obcan.justice.sk/content/public/item/8c6d8747-b22a-41fd-8cca-7acc1acdb173), ECLI:SK:KSBA:2018:1518010647.2.*
+
+**Zrušenie uznesenia pri rovnakom výsledku pre odsúdeného.** Z opisu konania v rozhodnutí Najvyššieho súdu vyplýva, že oba súdy dospeli k výkonu dvojročného trestu so stredným stupňom stráženia. Krajský súd však postupoval podľa § 194 ods. 1 písm. a). Pôvodné uznesenie zrušil a vo vlastnom výroku o zaradení použil § 52 ods. 5 Trestného zákona namiesto § 50 ods. 8. Predmetom dovolania bolo práve nové uznesenie krajského súdu.
+
+*NS SR, uznesenie zo dňa 5. 5. 2021, [3Tdo/31/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=175652), ECLI:SK:NSSR:2021:3214010130.1.*
+
+**Zrušenie uznesenia a vlastné rozhodnutie o žiadosti.** Ako uvádza najvyšší súd v prehľade konania, krajský súd podľa § 194 ods. 1 písm. a) zrušil uznesenie o zamietnutí žiadosti o upustenie od výkonu trestu. Sám potom zamietol žiadosť o prepustenie na slobodu spojenú so žiadosťou o rozhodnutie o premlčaní výkonu trestu. Zrušenie uznesenia teda neviedlo k prepusteniu odsúdeného. Najvyšší súd vecnú správnosť nového rozhodnutia v dovolacom konaní neskúmal.
+
+*NS SR, uznesenie zo dňa 8. 10. 2014, [3Tdo/40/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=166455), ECLI:SK:NSSR:2014:9014899066.1.*
+
+**Nové rozhodnutie s rovnakým výsledkom pre odsúdeného.** Krajský súd pri zamietnutí návrhu na podmienečné prepustenie nesprávne určil režim výpočtu potrebnej časti trestu. Podľa Najvyššieho súdu bola splnená aj prísnejšia časová podmienka, no materiálna podmienka splnená nebola. Podľa odseku 1 písm. a) preto uznesenie zrušil a sám návrh opäť zamietol. Výrok tak treba odlíšiť od hodnotenia sťažnosti ako nedôvodnej v odôvodnení.
+
+*NS SR, uznesenie zo dňa 6. 11. 2019, [3Urtos/8/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128715), ECLI:SK:NSSR:2019:7019200456.1.*
+
+**Vrátenie veci na nové verejné zasadnutie.** Chybu krajského súdu bolo potrebné napraviť vytvorením priestoru na účasť odsúdeného. Najvyšší súd preto podľa odseku 1 písm. b) zrušil uznesenie a uložil krajskému súdu znovu konať a rozhodnúť. Sám nerozhodol o tom, či odsúdený vykoná zvyšok trestu.
+
+*NS SR, uznesenie zo dňa 24. 10. 2018, [3Urtos/8/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=134298), ECLI:SK:NSSR:2018:9018200101.1.*
+
+**Zrušenie celého uznesenia o väzbe a vlastné rozhodnutie.** Po preskúmaní konkrétnych okolností Najvyšší súd spochybnil záver o dôvode väzby podľa § 71 ods. 1 písm. c). Podľa odseku 1 písm. a) zrušil uznesenie v celom rozsahu a priamo nariadil okamžité prepustenie. K nahradeniu väzby dohľadom preto nepristúpil.
+
+*NS SR, uznesenie zo dňa 22. 5. 2018, [5Tost/18/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=78459), ECLI:SK:NSSR:2018:9518100097.1.*
+
+**Zrušenie uznesenia pri zachovaní väzby.** Najvyšší súd považoval vzatie do predbežnej väzby za vecne správne. Písomné vyhotovenie však nezachytávalo celý vyhlásený výrok. Súd preto podľa odseku 1 písm. a) uznesenie zrušil a sám rozhodol o vzatí do väzby. Vo výroku výslovne určil začiatok väzby podľa skutočného obmedzenia osobnej slobody aj miesto výkonu.
+
+*NS SR, uznesenie zo dňa 13. 10. 2010, [3 Tost 28/2010](https://www.nsud.sk/ws/opendata.php?getDecision&id=1933).*
+
+**Čo musí súd po vrátení veci rešpektovať.** Najvyšší súd zrušil zamietnutie návrhu na obnovu a uložil prvostupňovému súdu, aby znova konal a rozhodol. Po ďalšom zamietnutí návrhu uznesením z 30. apríla 2014 zasiahol opäť. V uznesení 3 Tost 39/2014 z 25. marca 2015 vysvetlil viazanosť podľa odseku 5. Závery nadriadeného orgánu o výklade a použití procesného i hmotného práva musí orgán, ktorému sa vec vrátila, rešpektovať a nariadené úkony vykonať.
+
+*NS SR, uznesenie zo dňa 23. 10. 2013, [3 Tost 24/2013](https://www.nsud.sk/ws/opendata.php?getDecision&id=31274).*
+
+**Nové rozhodnutie po vylúčení kolúzneho dôvodu.** NS zrušil uznesenie 2Tp/4/2017 a sám rozhodol o vzatí obvineného do väzby podľa § 87 ods. 2 z dôvodov podľa § 71 ods. 1 písm. a) a c). Čiastočný úspech sťažnosti tak zmenil rozsah väzobných dôvodov bez prepustenia obvineného.
+
+*NS SR, uznesenie zo dňa 13. 3. 2017, [3Tost/8/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=63492).*
+
+**Viazanosť právnym názorom po zrušení uznesenia.** Najvyšší súd odlíšil nosné dôvody zrušenia v tej istej veci od názoru vysloveného v inom konaní. Viazanosť pri novom rozhodovaní spojil s nezmenenými skutkovými a právnymi okolnosťami, o ktoré sa právny názor opieral. Skorší pokyn vrátiť inú vec prokurátorovi preto sám neodôvodňoval rovnaký postup. Napadnuté uznesenie zrušil a uložil súdu znovu konať a rozhodnúť.
+
+*NS SR, uznesenie zo dňa 16. 5. 2018, [3Tost/1/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=78191), ECLI:SK:NSSR:2018:9517100070.1.*
+
+**Nové rozhodnutie o výške pokuty.** Sťažnostný súd potvrdil splnenie podmienok na uloženie poriadkovej pokuty, no jej výšku považoval za neprimeranú. Podľa odseku 1 písm. a) uznesenie zrušil a sám uložil pokutu 300 eur. Vec už nevracal predsedovi senátu na ďalšie rozhodnutie.
+
+*Krajský súd v Žiline, uznesenie zo dňa 25. 6. 2019, [2Tos/28/2019](https://obcan.justice.sk/content/public/item/8d93991d-d3f7-41d5-9905-3a36ce7ca37c), ECLI:SK:KSZA:2019:5614010187.8.*
 
 ### § 195 — Zákaz zmeny v neprospech sťažovateľa
 
@@ -681,6 +1309,8 @@ Odsek 2 upravuje fázu prípadného doplnenia trestného oznámenia predtým, ne
 
 Odseky 3 a 4 zavádzajú cezhraničný rozmer trestného oznámenia v rámci Európskej únie — osoba s trvalým bydliskom na Slovensku, poškodená trestným činom spáchaným v inom členskom štáte, môže za určitých podmienok (nemožnosť alebo pri zločine aj len nevôľa podať oznámenie v štáte spáchania činu) podať oznámenie na Slovensku. Ak slovenský orgán nie je príslušný vo veci konať, musí oznámenie bez meškania postúpiť príslušnému orgánu členského štátu, kde bol čin spáchaný — ide o prejav zásady vzájomnej spolupráce justičných orgánov v priestore slobody, bezpečnosti a spravodlivosti EÚ a súčasne o uľahčenie prístupu poškodeného k spravodlivosti bez ohľadu na miesto spáchania činu.
 
+**Rovnopis oznámenia u jeho pôvodcu.** NS SR, rozsudok 3Sžo/40/2015 z 19. októbra 2016 ([ECLI:SK:NSSR:2016:1013201991.1](https://obcan.justice.sk/content/public/item/c56f49c5-0055-4b2d-8f9f-d6c5cd2ecb07)). V spore o prístup k informáciám najvyšší súd vysvetlil význam podania trestného oznámenia podľa odseku 1. „Zo zásady oficiality vyplýva, že orgány činné v trestnom konaní sa ním vždy musia zaoberať a rozhodnúť o spôsobe jeho vybavenia.“ Obsah oznámenia tak súd spojil s rozhodovacou činnosťou týchto orgánov aj vtedy, keď rovnopis zostal v evidencii pôvodcu oznámenia. Potvrdil rozsudok krajského súdu vo veci obmedzenia prístupu podľa § 11 ods. 1 písm. d) zákona č. 211/2000 Z. z. Predmetom preskúmania bolo odmietnutie prístupu k informácii. Otázku, či sa má začať trestné stíhanie, súd v tomto spore neriešil.
+
 ### § 197 — Rozhodnutie o trestnom oznámení
 
 > **§ 197**
@@ -702,6 +1332,10 @@ Ustanovenie upravuje typový výpočet spôsobov, akými možno naložiť s veco
 Odsek 2 dopĺňa osobitný dôvod na odloženie veci ešte pred začatím trestného stíhania z dôvodov účelnosti, s odkazom na okolnosti podľa § 215 ods. 2 (fakultatívne dôvody zastavenia trestného stíhania z dôvodu neúčelnosti, napríklad nepatrná spoločenská škodlivosť v kombinácii s inými okolnosťami). Ide o prejav zásady oportunity, ktorá umožňuje orgánom činným v trestnom konaní sústrediť kapacity na závažnejšie veci namiesto formálneho, ale vecne neúčelného pokračovania v každom oznámenom prípade.
 
 Odsek 3 zabezpečuje procesnú kontrolu rozhodnutia — uznesenie sa doručuje tak oznamovateľovi, ako aj poškodenému (ak nejde o totožnú osobu), pričom obom je priznané právo podať sťažnosť. Ak uznesenie vydal policajt, musí ho v krátkej 48-hodinovej lehote doručiť aj prokurátorovi, ktorý tak môže bezodkladne vykonávať svoju dozorovú funkciu nad zákonnosťou postupu policajta v tejto skorej fáze konania.
+
+**Odmietnutie veci pred začatím trestného stíhania.** Obvinený hovoril o skoršom odložení veci. Najvyšší súd podľa podmienok jednotlivých postupov usúdil, že zrejme mal na mysli odmietnutie veci. Práve k odmietnutiu vysvetlil, že sa ešte nekonalo proti konkrétnej osobe ani sa právoplatne nerozhodlo o jej vine či nevine. Neskoršiemu začatiu trestného stíhania a vzneseniu obvinenia preto nebránila prekážka rozhodnutej veci.
+
+*NS SR, uznesenie zo dňa 25. 2. 2020, [4Tdo/53/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127147), ECLI:SK:NSSR:2020:1315010677.1.*
 
 ### § 198 — Postup prokurátora po prijatí trestného oznámenia
 

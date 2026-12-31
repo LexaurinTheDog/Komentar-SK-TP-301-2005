@@ -248,6 +248,10 @@ Odseky 2 a 3 riešia situácie odkladu alebo prerušenia výkonu trestu na dlhš
 
 Odsek 4 upravuje procesne odlišný, rýchlejší mechanizmus pre dohľad podľa § 76a Trestného zákona: nariadenie sa vydáva ihneď po právoplatnosti a bezodkladne sa zasiela probačnému a mediačnému úradníkovi, pričom samotný výkon sa začína ihneď – buď okamžite, ak je odsúdený na slobode, alebo ihneď po prepustení z ústavného ochranného liečenia či z výkonu trestu. Tento typ dohľadu je totiž typicky spätý s ochranným liečením (pozri aj § 459 druhá veta) a jeho účelom je zabezpečiť kontinuitu kontroly nad osobou bezprostredne po ukončení intenzívnejšej formy obmedzenia.
 
+**Medze opatrenia o nariadení výkonu.** Najvyšší súd vylúčil, aby súd lehoty osobného hlásenia prvý raz stanovil až v opatrení podľa ods. 1. Zdôraznil technickú a procesnú povahu opatrenia a neprípustnosť opravného prostriedku proti nemu. Povinnosť zasahujúcu do osobnej slobody preto musel súd konkretizovať už v rozsudku.
+
+*NS SR, rozsudok zo dňa 2. 12. 2015, [3To/11/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=160982), ECLI:SK:NSSR:2015:9515100124.3.*
+
 ### § 455 — Osoby zabezpečujúce výkon ochranného dohľadu
 
 > **§ 455**
@@ -257,6 +261,10 @@ Odsek 4 upravuje procesne odlišný, rýchlejší mechanizmus pre dohľad podľa
 **Výklad:**
 
 Praktický výkon ochranného dohľadu je zverený probačnému a mediačnému úradníkovi okresného súdu podľa miesta pobytu dohliadanej osoby, teda súdu blízkeho jej skutočnému životu, čo umožňuje efektívnejší kontakt a kontrolu. Zákon výslovne zakotvuje zásadu proporcionality – rozsah zásahov do práv odsúdeného sa musí obmedziť na mieru nevyhnutne potrebnú na dosiahnutie účelu dohľadu, čím sa zdôrazňuje, že ochranný dohľad nie je samoúčelný, ale slúži konkrétnemu preventívnemu cieľu vymedzenému v rozhodnutí súdu.
+
+**Rozdelenie úloh pri výkone dohľadu.** Probačný a mediačný úradník kontroluje plnenie povinností v rozsahu určenom súdom. Najvyšší súd z toho v spojení s § 77 ods. 1 písm. b) Trestného zákona vyvodil, že úradník nemôže podľa vlastného uváženia určovať lehoty osobného hlásenia. Chýbajúcu frekvenciu doplnil priamo vo výroku odvolacieho rozsudku.
+
+*NS SR, rozsudok zo dňa 2. 12. 2015, [3To/11/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=160982), ECLI:SK:NSSR:2015:9515100124.3.*
 
 ### § 456 — Prerušenie výkonu ochranného dohľadu
 

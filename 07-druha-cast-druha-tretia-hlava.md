@@ -34,6 +34,38 @@ Odsek 4 rieši situáciu, keď zaisťovací, neodkladný alebo neopakovateľný 
 
 ---
 
+**Totožnosť skutku pri neskoršom vznesení obvinenia.** Pri vznesení obvinenia 14. januára 2014 už pre tri dotknuté skutky prebiehalo trestné stíhanie od septembra 2013. Najvyšší súd rozlíšil voľnejší opis pri začatí stíhania vo veci a požiadavku vecnej, časovej a priestorovej nezameniteľnosti skutku pri vznesení obvinenia. Podkladom na identifikáciu obvineného boli informácie získané po začatí stíhania.
+
+*NS SR, uznesenie z 13. 1. 2021, [3Tdo/83/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123010), ECLI:SK:NSSR:2021:4114010930.1, odôvodnenie k § 199 a § 206 ods. 1.*
+
+**Prechod od operatívnych poznatkov k začatiu trestného stíhania.** Najvyšší súd pripustil použitie operatívne získaných informácií už pred začatím trestného stíhania. Po zistení trestnej činnosti však podľa neho treba začať stíhanie bez meškania. Z vyšetrovacieho spisu zistil, že 9. septembra 2014 sa stíhanie vo veci začalo vykonaním neodkladného a neopakovateľného úkonu, ktorým bolo vydanie veci.
+
+*NS SR, uznesenie zo dňa 26. 6. 2019, [4Tdo/26/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=130380), ECLI:SK:NSSR:2019:2315010074.1.*
+
+**Výsluch svedkov po začatí stíhania vo veci.** Obžalovaný namietal použitie dôkazov získaných pred vznesením obvinenia. Najvyšší súd poukázal na oprávnenie policajta podľa odseku 5 vypočúvať svedkov už po začatí trestného stíhania vo veci. Tieto úkony majú umožniť zistenie páchateľa a vznesenie obvinenia hneď, ako to dôkazná situácia odôvodňuje. Osobitne posudzoval možnosť obhajoby klásť otázky pri dôkaze rozhodujúcom pre vinu.
+
+*NS SR, uznesenie zo dňa 26. 7. 2017, [3To/3/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=145353), ECLI:SK:NSSR:2017:9516100169.3.*
+
+**Overenie okamihu začatia stíhania.** Obhajoba vychádzala z toho, že trestné stíhanie sa začalo domovou prehliadkou. Krajský súd zistil, že sa začalo už uznesením z 9. októbra 2014. Údaj o 3. decembri 2014 v neskoršom uznesení o vznesení obvinenia označil za nesprávny.
+
+*Krajský súd v Trnave, rozsudok zo dňa 4. 6. 2019, [6To/4/2019](https://obcan.justice.sk/content/public/item/cf6364d8-9144-4c0f-8561-e6e838a6d44c), ECLI:SK:KSTT:2019:2215010367.1.*
+
+**Začatie stíhania vydaním veci.** Pri hrozbe zmarenia dôkazu Najvyšší súd akceptoval začatie trestného stíhania vo veci už úkonom zo 4. novembra 2015. V následnom uznesení policajt výslovne označil vydanie veci za neodkladný a neopakovateľný úkon, ktorým sa stíhanie začalo. **Ďalší vývoj.** Ústavný súd SR nálezom III. ÚS 37/2022 zrušil uznesenie pre chybu pri preskúmaní trestu. V bode 25 však akceptoval vybavenie námietok o zákonnosti dôkazov.
+
+*NS SR, uznesenie zo dňa 17. 2. 2021, [3Tdo/13/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=122895), ECLI:SK:NSSR:2021:2316010302.1.*
+
+**Porovnanie opisu skutku v dvoch štádiách konania.** Obhajoba tvrdila, že časť obvinenia nemala podklad v začatí trestného stíhania. Najvyšší súd pri preskúmaní väzby vyhodnotil neskorší opis ako spresnenie na základe ďalších zistení. Podstata udalosti podľa súdu zostala zachovaná.
+
+*NS SR, uznesenie zo dňa 22. 4. 2015, [3 Tost 10/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=41633). Dátum podľa záhlavia a uznesenia 6 Tost 14/2015 z 14. mája 2015. Podpisová časť uvádza rok 2014.*
+
+**Uznesenie o začatí stíhania ako podklad personálneho rozhodnutia.** Najvyšší súd prihliadol na uznesenie vyšetrovateľa z 26. septembra 2007 spolu s policajným potvrdením zo 4. októbra 2007. Preskúmavaný rozkaz vychádzal z § 65 ods. 1 písm. a) vtedajšieho zákona č. 346/2005 Z. z. Súd preto skúmal dôvodnosť podozrenia a preventívny účel opatrenia. Z existencie uznesenia podľa § 199 ods. 1 nevyvodzoval konečný záver o spáchaní trestného činu.
+
+*NS SR, rozsudok zo dňa 31. 1. 2011, [5Sžo/44/2010](https://www.nsud.sk/ws/opendata.php?getDecision&id=858).*
+
+**Medze prieskumu pri oznámení colného dlhu.** Krajský súd zisťoval, či sa v súvislosti s colnými vyhláseniami začalo trestné stíhanie. Námietky proti dôvodnosti jeho začatia podľa súdu patrili pred orgány činné v trestnom konaní. V správnom konaní malo začatie stíhania význam pre posúdenie lehoty na oznámenie dlhu (body 13 a 18).
+
+*Krajský súd v Žiline, rozsudok zo dňa 16. 4. 2019, [30S/128/2018](https://obcan.justice.sk/content/public/item/64ec6ca8-8762-4746-b376-45b23ad362a7), ECLI:SK:KSZA:2019:5018200377.1.*
+
 ### Druhý diel — Vyšetrovanie a skrátené vyšetrovanie
 
 ### § 200 — Rozsah vyšetrovania
@@ -62,6 +94,14 @@ Základným kritériom rozlíšenia medzi vyšetrovaním a skráteným vyšetrov
 Odsek 3 zavádza zásadu jednotného konania: ak sa aspoň o jednom z viacerých súvisiacich trestných činov musí vykonávať vyšetrovanie, vykoná sa vyšetrovanie o všetkých trestných činoch dotknutých obvinených, aj keby niektoré z nich samostatne podliehali len skrátenému vyšetrovaniu. Cieľom je zabrániť štiepeniu súvisiacej trestnej veci medzi dva rozdielne procesné režimy.
 
 Vecná príslušnosť na vykonávanie vyšetrovania je vymedzená odkazom na § 10 ods. 7 písm. a) až c) — ide o okruh vyšetrovateľov s najvyššou kvalifikačnou úrovňou spomedzi orgánov Policajného zboru, prípadne colnej správy a Vojenskej polície. Odsek 5 zakotvuje kontinuitu príslušnosti — ak počas vyšetrovania pôvodné dôvody príslušnosti (napríklad väzba obvineného) odpadnú, vyšetrovateľ zostáva príslušný ďalej konať, čím sa predchádza zbytočným prieťahom spôsobeným zmenou príslušnosti uprostred konania.
+
+**Príslušnosť policajta po zmene kvalifikácie.** Obvinený namietal, že po zmene posúdenia skutku z prečinu na zločin úkony vykonávala nepríslušná osoba. Najvyšší súd poukázal na vtedajší odsek 5 a uzavrel, že príslušnosť policajta vykonávajúceho vyšetrovanie sa za daných okolností neskončila.
+
+*NS SR, uznesenie zo dňa 13. 1. 2021, [3Tdo/83/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123010), ECLI:SK:NSSR:2021:4114010930.1.*
+
+**Trvanie príslušnosti policajta.** Najvyšší súd pri námietke nepríslušnosti odkázal na odsek 5. Rozhodujúce bolo pravidlo o zachovaní príslušnosti policajta, ktorý až počas vyšetrovania zistí, že pôvodné dôvody jeho príslušnosti odpadli. **Ďalší vývoj.** Ústavný súd SR nálezom III. ÚS 37/2022 zrušil uznesenie pre chybu pri preskúmaní trestu. V bode 25 však akceptoval vybavenie námietok o zákonnosti dôkazov.
+
+*NS SR, uznesenie zo dňa 17. 2. 2021, [3Tdo/13/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=122895), ECLI:SK:NSSR:2021:2316010302.1.*
 
 ### § 201 — Spoločný postup vo vyšetrovaní a v skrátenom vyšetrovaní
 
@@ -130,6 +170,14 @@ Skrátené vyšetrovanie sa inak riadi ustanoveniami o vyšetrovaní, s tromi po
 
 Nedodržanie tejto lehoty nemá samo osebe za následok neúčinnosť úkonov, ale zakladá oznamovaciu povinnosť policajta voči prokurátorovi (odsek 2) — musí odôvodniť, prečo sa vec neskončila, a uviesť, čo ešte treba vykonať. Prokurátor má následne dve možnosti dozorovej intervencie: pokynom zmeniť (typicky zúžiť) rozsah zostávajúcich úkonov, alebo vo veci nariadiť plné vyšetrovanie namiesto skráteného, ak zistí, že vec svojou zložitosťou prekračuje rámec zjednodušeného konania.
 
+**Záznam o vysvetlení a vlastné pozorovanie policajta.** Najvyšší súd vylúčil, aby policajt, ktorý spísal záznam o vysvetlení, pri výsluchu reprodukoval obsah oznámenia dotazovanej osoby. Záznam slúži na jej prípadný neskorší výsluch ako svedka. Odlišnú povahu má úradný záznam dokumentujúci okolnosti vlastného služobného zákroku. O priebehu domovej prehliadky mohli prítomní policajti svedčiť z vlastnej skúsenosti.
+
+*NS SR, uznesenie zo dňa 20. 11. 2019, [3Tdo/37/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128585), ECLI:SK:NSSR:2019:4415010348.1.*
+
+**Obsah vysvetlenia a priebeh zákroku.** Výsluch policajta o tom, čo mu osoba uviedla do záznamu o vysvetlení, by podľa senátu obchádzal účel ods. 1 písm. a). Osobu možno následne vypočuť ako svedka. Úradný záznam o priebehu zásahu má odlišnú povahu. Policajt v tejto veci vypovedal o okolnostiach, ktoré sám vnímal.
+
+*NS SR, uznesenie zo dňa 15. 5. 2019, [3Tdo/69/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=131225), ECLI:SK:NSSR:2019:5917010200.1.*
+
 ### § 204 — Odovzdanie zadržanej osoby prokurátorovi a súdu
 
 > **§ 204**
@@ -145,6 +193,10 @@ Ustanovenie upravuje osobitný, zrýchlený procesný postup pri tzv. zjednoduš
 Odsek 2 rieši alternatívny postup pre prípad, že prokurátor obvineného na slobodu prepustí — vtedy môže buď vrátiť vec policajtovi s pokynom na doplnenie skráteného vyšetrovania (ak zistí, že podklady sú nedostatočné na podanie obžaloby), alebo — ak doplnenie nie je potrebné — priamo podať obžalobu. Táto konštrukcia umožňuje pružne reagovať na kvalitu už zhromaždených podkladov bez toho, aby prepustenie na slobodu automaticky znamenalo návrat k štandardnému, dlhšiemu konaniu.
 
 ---
+
+**Rýchly postup a príprava obhajoby.** Obžalobu podali deň po zadržaní podozrivého. Najvyšší súd aj v tomto procesnom režime označil neumožnenie preštudovať spis po skončení vyšetrovania za chybu. Pri skúmaní jej závažnosti zohľadnil, ako mohla obhajoba následne pracovať so spisom a s dôkazmi pred súdom.
+
+*NS SR, uznesenie zo dňa 14. 5. 2014, [6Tdo/56/2013](https://www.nsud.sk/ws/opendata.php?getDecision&id=168078), ECLI:SK:NSSR:2014:7111000444.1.*
 
 ### § 205 — Dočasné odloženie vznesenia obvinenia
 
@@ -204,6 +256,54 @@ Odseky 4 a 5 riešia procesný postup pri objavení ďalšej trestnej činnosti 
 
 Odsek 6 upravuje inštitút upozornenia na zmenu právnej kvalifikácie — ak vyjde najavo, že skutok je (aj) iným trestným činom, než ako bol pôvodne kvalifikovaný, musí byť obvinený o tejto možnosti písomne informovaný, čím sa mu dáva príležitosť prispôsobiť obhajobu zmenenému právnemu posúdeniu ešte pred podaním obžaloby. Odsek 7 zavádza osobitnú evidenčnú povinnosť pri obvinení štátneho príslušníka tretej krajiny — odobratie biometrických údajov a pridelenie identifikátora pre potreby registra trestov, čo súvisí s bezpečnostnou a migračnou agendou.
 
+**Ďalší čiastkový útok.** Najvyšší súd odlíšil vznesenie obvinenia pre už stíhané skutky od rozšírenia obvinenia podľa odseku 5. Ak už obvinená osoba pred oznámením uznesenia spáchala ďalší čiastkový útok pokračovacieho trestného činu, na ktorý sa uznesenie nevzťahovalo, rozšírenie obvinenia zahŕňa aj začatie trestného stíhania pre tento útok, pokiaľ sa nezačalo skôr. V posudzovanej veci súd uviedol, že aj pre ďalšie útoky sa už trestné stíhanie začalo.
+
+*NS SR, uznesenie z 13. 1. 2021, [3Tdo/83/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123010), ECLI:SK:NSSR:2021:4114010930.1, odôvodnenie k § 206 ods. 5.*
+
+**Dôkazy získané pred vznesením obvinenia.** Podľa Najvyššieho súdu sa obžaloba mohla opierať aj o dôkazy vykonané pred vydaním alebo oznámením uznesenia o vznesení obvinenia, ak k nim došlo po začatí trestného stíhania vo veci. Pri rozhodovaní o vine však súd osobitne skúmal, či mala obhajoba v priebehu konania aspoň raz možnosť zúčastniť sa na výsluchu, ak mala byť výpoveď jediným alebo v rozhodujúcej miere usvedčujúcim dôkazom.
+
+*NS SR, uznesenie zo dňa 26. 7. 2017, [3To/3/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=145353), ECLI:SK:NSSR:2017:9516100169.3.*
+
+**Dva odlišné procesné okamihy.** Pri hodnotení prepisov z inej veci Najvyšší súd rozlíšil začatie trestného stíhania vo veci 3. januára 2012 a vznesenie obvinenia konkrétnej osobe 22. augusta 2012. Pre vtedajšiu úvahu senátu o časovej súvislosti bol určujúci prvý dátum. Odlišný výklad podmienok použitia záznamu z inej veci podal neskôr Najvyšší súd pri § 115 ods. 7 vo veci 3Tdo/64/2020.
+
+*NS SR, uznesenie zo dňa 24. 7. 2019, [6To/6/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=130012), ECLI:SK:NSSR:2019:9513100084.1.*
+
+**Vznesenie obvinenia a neskoršie prekvalifikovanie skutku.** Po zmene právneho posúdenia sa ukázalo, že stíhanie bolo premlčané už pri vznesení obvinenia. Pri rozhodovaní o trovách obhajoby Najvyšší súd nepovažoval túto časovú následnosť za dôvod na odlišné posúdenie oproti prípadu, keď premlčanie nastalo až po právoplatnosti uznesenia o vznesení obvinenia.
+
+*NS SR, rozsudok zo dňa 23. 7. 2018, [1Cdo/167/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=136099), ECLI:SK:NSSR:2018:1312208747.1.*
+
+**Čas vznesenia obvinenia po zaistení látky.** Pri námietke, že polícia už poznala podozrivého, súd zohľadnil potrebu zistiť druh zaistenej látky, jej hmotnosť a koncentráciu účinnej zložky. V tejto veci akceptoval vznesenie obvinenia po získaní znaleckého posudku. Poukázal aj na rozsah úkonov vykonaných medzi začatím stíhania vo veci a vznesením obvinenia.
+
+*NS SR, uznesenie zo dňa 25. 10. 2017, [3Tdo/31/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=142869), ECLI:SK:NSSR:2017:2315010210.1.*
+
+**Spresnenie doby a okruhu osôb.** Najvyšší súd vychádzal z jedného skutku. Doplnenie skoršieho začiatku predaja podľa výpovedí preto nevyžadovalo rozšíriť obvinenie podľa odseku 5. Rovnako vysvetlil význam spresnenia okruhu odberateľov pri zachovanej podstate udalosti.
+
+*NS SR, uznesenie zo dňa 29. 10. 2019, [4Tdo/49/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128847), ECLI:SK:NSSR:2019:1616010510.1.*
+
+**Porovnanie uznesenia o vznesení obvinenia s ďalšími opismi.** Obhajoba poukazovala na rozšírenie opisu o miesto a počet opakovaní. Najvyšší súd porovnal uznesenie, obžalobu a rozsudok a zistil, že úpravy zodpovedali postupnému objasňovaniu tej istej udalosti.
+
+*NS SR, uznesenie zo dňa 20. 5. 2020, [3To/7/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126296), ECLI:SK:NSSR:2020:9519100005.1.*
+
+**Doručenie uznesenia ako časový medzník.** Najvyšší súd zo spisu overil, že obom obvineným bolo prvé uznesenie o vznesení obvinenia doručené 18. marca 2016. Pri použití § 122 ods. 13 Trestného zákona preto oddelil konanie od 19. marca ako nový skutok.
+
+*NS SR, rozsudok zo dňa 24. 7. 2019, [3Tdo/66/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=130016), ECLI:SK:NSSR:2019:8116011840.1.*
+
+**Identifikácia rozhodnutia, od ktorého sa odvodzuje škoda.** Podkladom nároku bolo uznesenie o vznesení obvinenia. Krajský súd preto preveroval využitie opravného prostriedku práve proti nemu. Neprávoplatnosť staršieho priestupkového rozhodnutia posudzoval v súvislosti s dôvodmi nepodania sťažnosti. Tieto dve rozhodnutia mali v spore odlišnú funkciu.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 19. 10. 2016, [17Co/827/2015](https://obcan.justice.sk/content/public/item/f005262e-0ab7-4f91-9c7d-844fca5c062e), ECLI:SK:KSBB:2016:6614213657.1.*
+
+**Rozšírenie obvinenia pre ďalší čiastkový útok.** Už pôvodný opis výslovne zachytával dvojnásobné konanie. Prokurátorka v obžalobe oba útoky rozlíšila a posúdila ich ako súčasť pokračovacieho trestného činu. Keďže druhý útok nevyšiel najavo dodatočne a už ho zahŕňalo pôvodné obvinenie, najvyšší súd nezistil dôvod na postup podľa ods. 5.
+
+*NS SR, uznesenie zo dňa 19. 6. 2019, [3Tdo/12/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=130493), ECLI:SK:NSSR:2019:3213010152.1.*
+
+**Spresnenie skutku pri vznesení obvinenia.** Najvyšší súd pri posúdení námietky rozdielneho opisu vychádzal zo zachovania totožnosti konania alebo následku. V konkrétnej veci pripísal podrobnejšie vymedzenie skutku vo vznesenom obvinení ďalším zisteniam. Námietke, že išlo o iný skutok, pri preskúmaní väzby nevyhovel.
+
+*NS SR, uznesenie zo dňa 22. 4. 2015, [3 Tost 10/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=41633). Dátum podľa záhlavia a uznesenia 6 Tost 14/2015 z 14. mája 2015. Podpisová časť uvádza rok 2014.*
+
+**Preskúmanie podkladu obvinenia počas vyšetrovania.** Pri sťažnosti proti upovedomeniu generálneho prokurátora ústavný súd odmietol v tomto štádiu vážiť jednotlivé argumenty o dôvodnosti podozrenia. Posúdenie ponechal orgánom činným v trestnom konaní a pri podaní obžaloby všeobecným súdom. Sťažnosť odmietol pre nedostatok právomoci (body 29 až 31 a 35).
+
+*Ústavný súd SR, uznesenie zo dňa 23. 10. 2025, [I. ÚS 593/2025](https://www.ustavnysud.sk/docDownload/fdd6543e-2cfa-4b48-844f-b1521e7665c1).*
+
 ### § 207 — Vznesenie obvinenia osobe s nezistenou totožnosťou
 
 > **§ 207**
@@ -252,6 +352,54 @@ Ustanovenie zakotvuje záverečné právo strán prípravného konania oboznámi
 
 Pri obvinenom a obhajcovi (mimo zrýchleného postupu podľa § 204 ods. 1, kde na také formality nie je časový priestor) platí navyše povinnosť upozorniť ich na tieto práva najmenej tri dni vopred, čo im má umožniť dostatočnú prípravu; táto lehota sa môže s ich súhlasom skrátiť. Návrh na doplnenie dokazovania nie je pre policajta záväzný — môže ho odmietnuť, ak ho nepovažuje za potrebný, čo však nevylučuje neskoršie prehodnotenie zo strany prokurátora či súdu. Odsek 2 vyžaduje, aby sa celý priebeh tohto úkonu (jeho vykonanie, využitie alebo odmietnutie práv) zaznamenal do spisu, čím sa zabezpečuje preskúmateľnosť postupu policajta v ďalších štádiách konania.
 
+**Doručenie a obsah upovedomenia.** Podpísaná doručenka preukazovala, že obvinený 16. marca 2012 prevzal upovedomenie o preštudovaní spisu určenom na 20. marca 2012.
+
+> „Nemožno sa preto stotožniť s námietkou obvineného, že upovedomenie o možnosti preštudovať vyšetrovací spis mu nebolo doručené.“
+
+Samotné upovedomenie však v spise chýbalo. Najvyšší súd preto nemohol overiť, či obsahovalo aj poučenie o možnosti navrhnúť doplnenie vyšetrovania. Obvinený sa na preštudovaní nezúčastnil a pre dotknuté skutky nemal obhajcu. Zásadné porušenie práva na obhajobu súd vyvodil zo súhrnu týchto okolností.
+
+*NS SR, rozsudok z 21. 3. 2018, [3Tdo/11/2017](https://obcan.justice.sk/content/public/item/20cf567c-531c-4ad3-8871-548078ff062b), ECLI:SK:NSSR:2018:6913010076.1, výrok a odôvodnenie k § 208 ods. 1.*
+
+**Reakcia na návrhy na doplnenie dokazovania.** Najvyšší súd uviedol § 208 spolu s § 274 ods. 1 pri vysvetlení povinnosti zaoberať sa dôkaznými návrhmi. Rozlíšil povinnosť na návrh reagovať od požiadavky, aby mu orgán vždy vyhovel. V konkrétnej veci sa spor o údajný návrh rekonštrukcie týkal výziev v súdnom konaní.
+
+*NS SR, uznesenie zo dňa 22. 5. 2018, [4Tdo/13/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=137683), ECLI:SK:NSSR:2018:4015898712.1.*
+
+**Preverenie možnosti preštudovať spis.** Tvrdenie o znemožnení štúdia spisu najvyšší súd porovnal so záznamom podpísaným obvineným a obhajkyňou. Obaja spis študovali pol hodiny a potvrdili dostatok času. Súd vychádzal z konkrétneho záznamu, všeobecnú dobu potrebnú na preštudovanie spisu neurčil.
+
+*NS SR, uznesenie zo dňa 11. 5. 2021, [4Tdo/4/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=124211), ECLI:SK:NSSR:2021:4218010645.1.*
+
+**Vlastný prístup obvineného k záznamu.** Vyšetrovateľ pre technickú prekážku neprehral obvinenému vyžiadaný záznam. Možnosť obhajcu pozrieť si ho nenahradila právo obvineného oboznámiť sa s výsledkami vyšetrovania v rovnakej kvalite. Najvyšší súd konštatoval porušenie odseku 1, ale po prehratí záznamu na hlavnom pojednávaní ho nepovažoval za zásadné porušenie práva na obhajobu.
+
+*NS SR, uznesenie zo dňa 27. 1. 2021, [3Tdo/82/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124738), ECLI:SK:NSSR:2021:3519010279.1.*
+
+**Nevyužitá možnosť preštudovať spis.** Dovolací súd zo záznamu z 12. decembra 2012 overil prevzatie vyrozumenia 6. decembra. Obvinený sa na štúdium spisu nedostavil a v tomto štádiu nenavrhol doplnenie dokazovania. Najvyšší súd napriek tomu samostatne preveril jeho neskoršie návrhy na hlavnom pojednávaní.
+
+*NS SR, uznesenie zo dňa 14. 1. 2020, [4Tdo/71/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=127920), ECLI:SK:NSSR:2020:6713010092.1.*
+
+**Skončenie vyšetrovania a jazyk upovedomenia.** Obvinený dostal v srbčine upovedomenie o možnosti preštudovať spis a navrhnúť doplnenie vyšetrovania. Najvyšší súd pri posúdení práva na obhajobu overil aj to, že pri samotnom úkone boli prítomní obhajca a tlmočník.
+
+*NS SR, uznesenie zo dňa 5. 10. 2020, [6Tdo/73/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=123539), ECLI:SK:NSSR:2020:1117010688.1.*
+
+**Upovedomenie o preštudovaní spisu.** Krajský súd vychádzal z doručenky na č. l. 310. Výpis z evidencie korešpondencie ústavu na výkon väzby, na ktorý sa obžalovaný odvolal, v tomto prípade nepovažoval za dostatočný na spochybnenie doručenia. Hodnotil aj ďalšie možnosti obhajoby v konaní pred súdom.
+
+*Krajský súd v Trnave, rozsudok zo dňa 20. 12. 2018, [5To/75/2018](https://obcan.justice.sk/content/public/item/c1e2ca46-0e4a-4ba1-94c8-9409e68e88f2), ECLI:SK:KSTT:2018:2317010125.2.*
+
+**Odopretie preštudovania spisu a jeho následky.** Súd potvrdil, že obvinený ani obhajca nemohli po skončení vyšetrovania preštudovať spis. Obhajoba však doň počas súdneho konania opakovane nahliadla a mohla navrhovať dôkazy aj vyjadriť sa k vykonaným dôkazom. V týchto okolnostiach súd nezistil vplyv chyby na rozhodnutie o vine ani zásadné porušenie práva na obhajobu.
+
+*NS SR, uznesenie zo dňa 14. 5. 2014, [6Tdo/56/2013](https://www.nsud.sk/ws/opendata.php?getDecision&id=168078), ECLI:SK:NSSR:2014:7111000444.1.*
+
+**Odpoveď na námietku v skoršom rozhodnutí.** Ústavný súd v bodoch 24 až 27 vytkol odvolaciemu súdu, že v druhom rozhodnutí neodpovedal na námietku odopretého prístupu k spisu. Zohľadnil však odpoveď v skoršom zrušujúcom uznesení, nezmenený skutkový stav aj možnosti obhajoby pred súdom. V bode 47 vyhodnotil aj odpoveď dovolacieho súdu ako ústavne udržateľnú.
+
+*Ústavný súd SR, uznesenie zo dňa 22. 1. 2015, [II. ÚS 48/2015](https://www.ustavnysud.sk/docDownload/287e1480-3c20-4cce-84fa-437e5b3b2b32).*
+
+**Návrhy pri skončení vyšetrovania.** Pri kontrole námietky k výsluchom súd prihliadol aj na zápisnicu zo záverečného preštudovania spisu. Obvinený v prítomnosti obhajcu výslovne netrval na skorších návrhoch a nežiadal zopakovať úkony. Väčšiu váhu však súd pripísal tomu, že obe osoby následne vypočuli na hlavnom pojednávaní za aktívnej účasti obhajoby.
+
+*NS SR, uznesenie zo dňa 10. 2. 2021, [1Tdo/6/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=122902), ECLI:SK:NSSR:2021:1518010647.1.*
+
+**Návrhy na doplnenie dokazovania.** Pri výklade práva na obhajobu súd odkázal na § 208 spolu s § 274 ods. 1. Vyžadoval vybavenie návrhov najneskôr pred rozhodnutím vo veci. V dovolaní odlíšil samotný nesúhlas s výsledkom vybavenia návrhu od zásadného zásahu do obhajoby.
+
+*NS SR, uznesenie zo dňa 30. 9. 2010, [1 Tdo V 18/2010](https://www.nsud.sk/ws/opendata.php?getDecision&id=3304).*
+
 ### § 209 — Predloženie spisu prokurátorovi a lehoty na skončenie vyšetrovania
 
 > **§ 209**
@@ -288,6 +436,10 @@ Odsek 2 upravuje symetrický mechanizmus pre prípad, že sa vytýkané prieťah
 
 ---
 
+**Námietky proti postupu vyšetrovania vo väzobnej sťažnosti.** NS odlíšil posúdenie dôvodnosti podozrenia a väzobných dôvodov od preskúmania taktiky či načasovania úkonov polície. Pri výhradách k postupu pri začatí stíhania a vznesení obvinenia poukázal na možnosť obrátiť sa na prokurátora podľa § 210.
+
+*NS SR, uznesenie zo dňa 23. 6. 2015, [2 Tost 20/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=45384).*
+
 ### Tretí diel — Súhlas poškodeného
 
 ### § 211 — Súhlas poškodeného s trestným stíhaním
@@ -305,6 +457,88 @@ Ustanovenie obsahuje taxatívny výpočet trestných činov (vymenovaných odkaz
 Ak je súhlas poškodeného potrebný, viaže sa tak na začatie, ako aj na pokračovanie v už začatom trestnom stíhaní — chýbajúci súhlas teda bráni nielen začatiu konania, ale je aj negatívnou procesnou podmienkou jeho ďalšieho priebehu. Pri pluralite poškodených tým istým skutkom postačuje súhlas čo len jedného z nich, čím zákon uprednostňuje záujem na trestnom stíhaní pred požiadavkou jednomyseľnosti všetkých poškodených.
 
 Odsek 2 stanovuje dve výnimky, pri ktorých sa požiadavka súhlasu neuplatní vôbec — ak bola činom spôsobená smrť (kde závažnosť následku prevažuje nad súkromnoprávnym záujmom) a ak je poškodeným subjekt verejného charakteru (štát, obec, vyšší územný celok, právnická osoba s majetkovou účasťou štátu alebo hospodáriaca s verejnými financiami), pri ktorom osobný vzťahový rozmer súhlasu logicky chýba a prevažuje verejný záujem na ochrane verejných prostriedkov.
+
+<a name="jud-sk-211-suhlas"></a>
+
+**Vydieranie a hranice výpočtu.** Najvyšší súd odmietol dovolanie obvineného. V jeho podaniach nenašiel námietku zodpovedajúcu dovolaciemu dôvodu podľa § 371 ods. 1 písm. f). K potrebe súhlasu navyše uviedol:
+
+> „Navyše obvinený sa dopustil trestného činu vydierania podľa § 189 Trestného zákona, ktorý sa nenachádza v ustanovení § 211 Trestného poriadku, a teda na trestné stíhanie obvineného pre uvedený trestný čin sa nevyžaduje súhlas poškodeného.“
+
+*NS SR, uznesenie z 11. 5. 2021, [4Tdo/4/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=124211), ECLI:SK:NSSR:2021:4218010645.1, výrok a časť k § 371 ods. 1 písm. f).*
+
+**Ústavná sťažnosť v tej istej veci.** Ústavný súd sťažnosť odmietol. Vyrovnanie sa s dovolacími dôvodmi považoval za dostatočné. V podaní zároveň chýbalo označenie dotknutých základných práv a konkrétne skutkové a právne dôvody ich porušenia.
+
+*ÚS SR, uznesenie z 14. 10. 2021, [III. ÚS 559/2021](https://www.ustavnysud.sk/docDownload/63df8b7d-ad50-413c-8be4-3895b922f274), ECLI:SK:USSR:2021:3.US.559.2021.1, výrok a body 3 až 8.*
+
+**Poškodená obchodná spoločnosť.** V konaní o porušovaní povinnosti pri správe cudzieho majetku mohli za spoločnosť konať iba obaja členovia štatutárneho orgánu spoločne. Najvyšší súd v tomto usporiadaní videl úzky vzťah významný pre posúdenie súhlasu. Poukázal aj na to, že odsek 2 výslovne vylučuje iba určité právnické osoby. Súhlas spoločnosti nebol daný. Najvyšší súd odmietol dovolanie generálneho prokurátora proti rozhodnutiu, ktorým krajský súd zamietol sťažnosť proti zastaveniu trestného stíhania.
+
+*NS SR, uznesenie z 9. 12. 2020, [3Tdo/16/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123230), ECLI:SK:NSSR:2020:6118010824.1, výrok a odôvodnenie k § 211 ods. 2 a § 212.*
+
+**Čo musí prokurátor vysvetliť.** V inej veci ústavný súd vytkol generálnemu prokurátorovi, že presvedčivo nevysvetlil, prečo súhlas poškodenej právnickej osoby nebol potrebný. Jeho prípis zrušil. V bode 63 výslovne ponechal priestor na doplnenie argumentácie a na posúdenie otázky všeobecnými súdmi.
+
+*ÚS SR, nález z 27. 8. 2020, [II. ÚS 185/2020](https://www.ustavnysud.sk/docDownload/0eb0a859-d626-452e-89fc-e35ccb906f35), ECLI:SK:USSR:2020:2.US.185.2020.2, výroky 1 a 2 a body 61 až 64, 73 a 74.*
+
+**Odlišný záver a medze ústavného prieskumu.** Podľa rekapitulácie v bode 3 uznesenia ústavného súdu najvyšší súd vo veci 4 Tost 13/2023 pri rozhodovaní o ustanovení opatrovníka nepoužil § 211 ods. 1 a 2. Vychádzal z toho, že samotná spoločnosť nemôže mať k obvinenému príbuzenský či obdobný osobný vzťah. Ústavný súd tento výklad vecne nepreskúmal. Vyšetrovanie pokračovalo a sťažovateľ mohol otázku súhlasu ďalej namietať v trestnom konaní. V časti týkajúcej sa tejto námietky ústavný súd sťažnosť odmietol pre neprípustnosť.
+
+*ÚS SR, uznesenie z 27. 8. 2024, [IV. ÚS 400/2024](https://www.ustavnysud.sk/docDownload/6d7ad1a0-3441-4d5d-a09f-755f2920ee53), ECLI:SK:USSR:2024:4.US.400.2024.1, bod 3 o priebehu konania a body 26 až 28.*
+
+[Porovnanie rozhodnutí](judikatura/Suhlas-poskodeneho.md)
+
+**Rozhodný čas a obsah súhlasu.** Pri námietke stíhania pre nebezpečné prenasledovanie bez súhlasu poškodenej Najvyšší súd vysvetlil, že vzťah zakladajúci právo odoprieť výpoveď sa skúma v čase, keď sa stíhanie má viesť alebo vedie. Ak taký vzťah vznikne počas stíhania, bez potrebného súhlasu nemožno pokračovať ani vtedy, keď oň poškodeného nikto nepožiadal. V tejto veci súd prihliadol na trestné oznámenie aj na vysvetlenie poškodenej, že chce potrestanie obvineného, ale uprednostňuje podmienečný trest.
+
+*NS SR, uznesenie zo dňa 7. 8. 2019, [6Tdo/60/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=129893), ECLI:SK:NSSR:2019:2218010216.1.*
+
+**Blízky vzťah sám nestačí.** Najvyšší súd skúmal vzťah zodpovedajúci právu odoprieť výpoveď, zaradenie činu do výpočtu v odseku 1 a výluky podľa odseku 2. Rozhodla druhá podmienka. Sexuálne násilie podľa § 200 TZ vo výpočte nebolo, preto sa súhlas so stíhaním nevyžadoval. V bodoch a) a b) rozboru je pri § 211 uvedený Trestný zákon, hoci úvod rozboru a jeho obsah odkazujú na Trestný poriadok.
+
+*Najvyšší súd SR, uznesenie zo dňa 11. 11. 2020, [1Tdo/27/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123334), ECLI:SK:NSSR:2020:4618010099.1.*
+
+**Kedy zisťovať rozhodný pomer.** Podľa okresného súdu sa vzťah posudzuje v čase, keď sa stíhanie má viesť alebo vedie. Ak sa zistí v priebehu stíhania, o súhlas treba požiadať bez meškania. Za prekážku ďalšieho postupu súd považoval aj situáciu, keď poškodeného o potrebný súhlas vôbec nepožiadali.
+
+*Okresný súd Banská Bystrica, uznesenie zo dňa 23. 1. 2019, [4T/64/2018](https://obcan.justice.sk/content/public/item/96d3f08c-52ef-49ce-9929-0cbee28215e1), ECLI:SK:OSBB:2019:6118010824.2.*
+
+**Súhlas so stíhaním a predstava o treste.** Krajský súd porovnal skoršie prejavy súhlasu s vysvetlením poškodenej na hlavnom pojednávaní. Želala si potrestanie, ale uprednostňovala podmienečný trest. Takto objasnené vyjadrenie preto súd nepovažoval za nesúhlas so stíhaním.
+
+*Krajský súd v Trnave, uznesenie zo dňa 28. 6. 2018, [5To/60/2018](https://obcan.justice.sk/content/public/item/4157d096-861b-45a2-9691-24c9eb4c026c), ECLI:SK:KSTT:2018:2218010216.2.*
+
+**Jeden skutok a poškodení s rôznym vzťahom k vodičovi.** Popri procesnom dôvode podľa § 371 ods. 4 súd vysvetlil, že synov nesúhlas nebránil postihu konania voči ďalším poškodeným, ktorí nemohli odoprieť výpoveď. Zranenia vznikli tým istým skutkom a kvalifikáciu určovala ťažká ujma inej poškodenej.
+
+*Najvyšší súd SR, uznesenie zo dňa 20. 4. 2017, [5Tdo/7/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=147171), ECLI:SK:NSSR:2017:3210010259.1.*
+
+**Zmena kvalifikácie a odvolanie prokurátora.** Okresný súd posúdil skutok ako krádež, pri ktorej by sa vzhľadom na vzťah k poškodenej vyžadoval jej súhlas. Prokurátor sa však v neprospech obvineného domáhal kvalifikácie ako lúpeže a krajský súd mu vyhovel. Podľa najvyššieho súdu by námietka chýbajúceho súhlasu obstála, ak by krajský súd odvolanie prokurátora zamietol.
+
+*Najvyšší súd SR, uznesenie zo dňa 23. 1. 2018, [2Tdo/13/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=140686), ECLI:SK:NSSR:2018:6615010114.1.*
+
+**Lúpež mimo výpočtu.** Trestné stíhanie sa začalo a obvinenie bolo vznesené pre obzvlášť závažný zločin lúpeže. Keďže lúpež v zozname nebola, súd odmietol námietku, že na stíhanie bol potrebný súhlas poškodeného.
+
+*Najvyšší súd SR, uznesenie zo dňa 28. 2. 2017, [4Tdo/6/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=148733), ECLI:SK:NSSR:2017:7515010432.1.*
+
+**Podvod a vzťah k poškodenému.** Samotné zaradenie podvodu do výpočtu nestačilo. Najvyšší súd skúmal aj to, či by poškodený mohol vzhľadom na vzťah k obvinenému odoprieť svedeckú výpoveď. V posudzovanej veci taký vzťah nezistil a dôvod podľa § 371 ods. 1 písm. f) vylúčil.
+
+*Najvyšší súd SR, uznesenie zo dňa 4. 10. 2017, [3Tdo/35/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=143297), ECLI:SK:NSSR:2017:7212011674.1.*
+
+**Poškodená právnická osoba a čas posúdenia vzťahu.** Pri prvom skutku súd skúmal vzťah v čase vedenia stíhania. Vypočul novú riaditeľku poškodenej organizácie, zohľadnil odopretie súhlasu a nezistil hospodárenie s verejnými financiami. Zastavenie pri tomto skutku obstálo v sťažnostnom konaní. Ako uvádza neskorší rozsudok 4Tk/3/2020, dovolanie bolo v tejto časti oneskorené, takže dovolací súd použitie odseku 2 vecne neposúdil.
+
+*Okresný súd Banská Bystrica, uznesenie zo dňa 21. 11. 2016, [4Tk/1/2016](https://obcan.justice.sk/content/public/item/d4ca311a-013e-4a91-8d93-471f1a8fd833), ECLI:SK:OSBB:2016:6116010268.1.*
+
+**Neplatenie výživného.** Najvyšší súd odmietol výhradu chýbajúceho súhlasu, pretože zanedbanie povinnej výživy nebolo vo výpočte. Chybu pri určení obdobia neplatenia posúdil samostatne z hľadiska skoršieho právoplatného odsúdenia.
+
+*Najvyšší súd SR, rozsudok zo dňa 27. 7. 2017, [5Tdo/32/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=145115), ECLI:SK:NSSR:2017:3813010711.1.*
+
+**Rozdielny účinok vo vzťahu k jednotlivým obvineným.** Hoci súd videl v skutku aj pokus podvodu, pri jednom z obvinených zohľadnil späťvzatie súhlasu s jeho stíhaním pre tento čin. Vo vzťahu k nemu preto nevyslovil rovnaký dôvod dovolania podľa § 371 ods. 1 písm. i) ako pri ďalšom obvinenom.
+
+*Najvyšší súd SR, rozsudok zo dňa 30. 9. 2019, [4Tdo/75/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=129327), ECLI:SK:NSSR:2019:4110010020.1.*
+
+**Dve chýbajúce podmienky.** Súd nezistil ani stíhanie pre niektorý z vymenovaných trestných činov, ani vzťah umožňujúci poškodeným odoprieť svedeckú výpoveď. Preto nepovažoval za účelné žiadať dodatočné zdôvodnenie formálne uplatneného dôvodu podľa § 371 ods. 1 písm. f).
+
+*Najvyšší súd SR, uznesenie zo dňa 26. 11. 2015, [6Tdo/56/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=162422), ECLI:SK:NSSR:2015:3712010248.1.*
+
+**Jediný konateľ poškodenej spoločnosti.** Nad rámec dovolacieho prieskumu súd uviedol, že neoprávnené používanie cudzieho motorového vozidla síce bolo vo výpočte, ale jediný konateľ a spoločník poškodenej spoločnosti nemal k obvinenému vzťah zakladajúci právo odoprieť výpoveď. Súhlas spoločnosti preto v tejto veci nepovažoval za potrebný.
+
+*Najvyšší súd SR, uznesenie zo dňa 11. 5. 2016, [4Tdo/72/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=156573), ECLI:SK:NSSR:2016:4410010152.1.*
+
+**Rozsah záveru o súhlase.** Pri preskúmaní námietky podľa § 371 ods. 1 písm. f) najvyšší súd odkázal na odsek 1 a uzavrel, že súhlas poškodenej sa v tejto veci nevyžadoval. Jednotlivé podmienky súhlasu pritom osobitne nerozobral.
+
+*Najvyšší súd SR, uznesenie zo dňa 24. 7. 2019, [6Tdo/17/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=130076), ECLI:SK:NSSR:2019:3115011166.1.*
 
 ### § 212 — Prejav vôle, jeho odvolanie a opätovné udelenie súhlasu
 
@@ -329,6 +563,22 @@ Odseky 3 a 4 riešia citlivú otázku ochrany poškodeného pred zneužitím jeh
 Odsek 5 zveruje posúdenie prípustnosti znovuudelenia súhlasu, ako aj posúdenie okolností podľa odseku 4, orgánu činnému v trestnom konaní alebo súdu, ktorý vo veci práve koná — ide teda o otázku posudzovanú priebežne, podľa štádia, v ktorom sa konanie nachádza.
 
 ---
+
+<a name="jud-sk-212-suhlas"></a>
+
+**Prejav vôle poškodenej spoločnosti.** Vyjadrenie vypočutej osoby, že nie je s obvineným v príbuzenskom ani obdobnom pomere, najvyšší súd nepovažoval za súhlas s trestným stíhaním. Rozlíšil všeobecné poučenie svedka a výslovný prejav vôle poškodeného. V tejto veci si orgány činné v trestnom konaní súhlas vôbec nevyžiadali.
+
+*NS SR, uznesenie z 9. 12. 2020, [3Tdo/16/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123230), ECLI:SK:NSSR:2020:6118010824.1, odôvodnenie k § 212 ods. 1 a 2.*
+
+[Porovnanie rozhodnutí](judikatura/Suhlas-poskodeneho.md)
+
+**Objasnenie rozporných prejavov poškodenej.** Poškodená sa v prípravnom konaní vyjadrila aj proti stíhaniu za prenasledovanie. Na hlavnom pojednávaní vysvetlila, že si želá potrestanie, ale nechce, aby obvinený išiel do väzenia. Najvyšší súd považoval rozpor za odstránený a aj s prihliadnutím na trestné oznámenie nevyvodil nesúhlas so stíhaním. Rozhodnutie nerieši podmienky nového udelenia súhlasu po účinnom späťvzatí.
+
+*NS SR, uznesenie zo dňa 7. 8. 2019, [6Tdo/60/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=129893), ECLI:SK:NSSR:2019:2218010216.1.*
+
+**Zachytenie prejavu vôle.** Okresný súd pri posúdení súhlasu so stíhaním pre nebezpečné prenasledovanie vychádzal okrem oznámenia aj zo zápisníc. Na č. l. 79 sa poškodená pripojila k stíhaniu a na č. l. 101 uviedla, že oznámenie nechce vziať späť. Význam rozporného vyjadrenia súd overil na pojednávaní.
+
+*Okresný súd Dunajská Streda, rozsudok zo dňa 14. 3. 2018, [18T/2/2018](https://obcan.justice.sk/content/public/item/4c778627-188b-4967-a78a-88490faa601d), ECLI:SK:OSDS:2018:2218010216.1.*
 
 ### Štvrtý diel — Účasť obvineného a obhajcu na úkonoch vo vyšetrovaní a v skrátenom vyšetrovaní
 
@@ -355,6 +605,18 @@ Naproti tomu obhajca má od vznesenia obvinenia právo (nie len možnosť z uvá
 Odsek 3 stanovuje procesnú povinnosť policajta včas informovať obhajcu, ktorý oznámil záujem zúčastniť sa úkonu, o čase, mieste a druhu úkonu (s rovnakou výnimkou neodkladnosti), pričom o celom postupe sa vyhotoví záznam do spisu — ide o dokladovanie, že právo obhajcu na účasť nebolo obídené. Odsek 4 rieši dôsledky nedostavenia sa obhajcu na nariadený úkon — spravidla sa úkon vykoná aj bez jeho účasti, s výnimkou výsluchu obvineného, ktorý trvá na prítomnosti obhajcu (kde ide o nutnú obhajobu v širšom zmysle rešpektovania vôle obvineného). Odsek 5 napokon rieši kolíziu medzi právom obhajcu zúčastniť sa výsluchu utajeného svedka podľa § 136 ods. 3 a ochranou totožnosti tohto svedka — policajt musí prijať také opatrenia (napríklad technické prostriedky utajenia), aby ani prítomný obhajca skutočnú totožnosť svedka nezistil.
 
 ---
+
+**Upovedomenie o výsluchu konkrétneho svedka.** Obhajca si vyhradil účasť na všetkých vyšetrovacích úkonoch. Podľa Najvyššieho súdu všeobecné poučenie nenahradilo včasné oznámenie dňa, času, miesta a mena vypočúvanej osoby. V spise chýbal aj záznam o upovedomení obhajcov o výsluchoch z 21. marca 2006. Závažnosť porušenia práva na obhajobu súd spojil s tým, že práve tieto úkony priamo viedli k rozhodnutiu vo veci.
+
+*NS SR, rozsudok zo dňa 19. 6. 2012, [1 Tdo V 16/2011](https://www.nsud.sk/ws/opendata.php?getDecision&id=23207).*
+
+**Účasť obvineného na výsluchoch.** Najvyšší súd pri odseku 1 poukázal na možnosť policajta povoliť účasť obvineného a na poučenie pri prvom výsluchu 17. apríla 2012. Pri posúdení dopadu na obhajobu vzal do úvahy aj neskoršiu možnosť priamo klásť otázky svedkom na hlavnom pojednávaní.
+
+*NS SR, uznesenie zo dňa 14. 1. 2020, [4Tdo/71/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=127920), ECLI:SK:NSSR:2020:6713010092.1.*
+
+**Neúčasť riadne upovedomeného obhajcu.** Najvyšší súd pri posudzovaní vyšetrovacích úkonov odlíšil nevyužitie možnosti účasti od prípadu, keď obvinený pri vlastnom výsluchu trvá na prítomnosti obhajcu. V takom prípade podľa súdu policajt nemôže obvineného bez obhajcu vypočuť.
+
+*NS SR, uznesenie zo dňa 7. 10. 2020, [3Tdo/83/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=123523), ECLI:SK:NSSR:2020:6914010679.3.*
 
 ### Piaty diel — Rozhodnutia v prípravnom konaní
 
@@ -421,6 +683,42 @@ Osobitný, kvalifikovaný dôvod zastavenia obsahuje odsek 3 — ide o zastaveni
 Zastaviť trestné stíhanie z dôvodov podľa odseku 1 je oprávnený aj policajt, ale iba dovtedy, kým nebolo vznesené obvinenie (odsek 4) — po vznesení obvinenia je táto právomoc vyhradená prokurátorovi (§ 231 písm. e)). Proti uzneseniu o zastavení trestného stíhania majú dotknuté osoby právo sťažnosti s odkladným účinkom, avšak zákon vylučuje sťažnosť proti zastaveniu z dôvodu schváleného zmieru (kde k zastaveniu dochádza so súhlasom oboch strán) a obmedzuje okruh oprávnených osôb pri zastavení podľa odseku 3. Osobitný procesný mechanizmus platí pri zastavení pre neexistenciu skutku (odsek 7), keď sa v konaní pokračuje na výslovnú žiadosť obvineného podanú do troch dní, čím sa mu umožňuje dosiahnuť meritórne oslobodzujúce rozhodnutie namiesto procesného zastavenia, ako aj pri zastavení pre nepríčetnosť spojenej s nebezpečným pobytom na slobode (odsek 8), kde sa súčasne rieši umiestnenie obvineného do zdravotníckeho zariadenia prostredníctvom návrhu na ochranné liečenie a predbežný príkaz.
 
 ---
+
+**Poučenie o možnosti zastavenia stíhania.** V daňovej veci najvyšší súd zdôraznil, že obvinený má včas poznať aj podmienky zastavenia stíhania pre zánik trestnosti činu podľa § 215 ods. 1 písm. h), aby mohol zvážiť postup počas vyšetrovania. Samotné zanedbanie poučenia neviedlo v tejto veci k záveru, že trestnosť činu zanikla.
+
+*NS SR, uznesenie zo dňa 13. 1. 2021, [3Tdo/49/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=172574), ECLI:SK:NSSR:2021:7218010254.1.*
+
+**Dôvod zastavenia pri následnom uplatnení náhrady škody.** Prokurátor zastavil stíhanie podľa odseku 1 písm. d) v spojení s § 9 ods. 1 písm. a) pre premlčanie. Civilný súd pri posúdení nároku na trovy obhajoby skúmal práve dôvod zastavenia. Odlíšil procesnú prekážku od prípadov, v ktorých sa nepotvrdil predpoklad spáchania trestného činu obvineným.
+
+*NS SR, rozsudok zo dňa 23. 7. 2018, [1Cdo/167/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=136099), ECLI:SK:NSSR:2018:1312208747.1.*
+
+**Právoplatnosť zastavenia stíhania a vyznačenie doložky.** Pri námietke predčasnosti návrhu na zhabanie najvyšší súd podľa doložky rozlíšil právoplatnosť uznesenia o zastavení stíhania 15. októbra 2015 od vyznačenia doložky 27. októbra. Návrh podaný 16. októbra preto vyhodnotil ako podaný po právoplatnosti.
+
+*NS SR, uznesenie zo dňa 17. 12. 2018, [2TdoV/8/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=133182), ECLI:SK:NSSR:2018:9515100213.1.*
+
+**Posúdenie dôvodu na postúpenie.** Po vrátení veci okresný súd dospel k záveru, že skutok za zostávajúce obdobie nebol trestným činom. Možnosť priestupku skúmal osobitne. Keďže podľa jeho posúdenia už uplynula lehota na prejednanie, nezistil dôvod na postúpenie a stíhanie zastavil.
+
+*Okresný súd Prešov, uznesenie zo dňa 28. 8. 2019, [4T/103/2016](https://obcan.justice.sk/content/public/item/efddb1c1-dbf7-41a2-a1d2-dfab33b66a8a), ECLI:SK:OSPO:2019:8116011840.4.*
+
+**Záujem na priaznivejšom dôvode zastavenia.** Plénum v časti III.B nálezu upozornilo, že samotné premlčanie nevypovedá o tom, či sa skutok stal. Obvinený preto môže po zastavení stíhania pre premlčanie trvať na prejednaní veci podľa § 9 ods. 3. Môže tým sledovať napríklad zastavenie z dôvodu, že sa skutok nepochybne nestal alebo ho nepochybne nespáchal obvinený.
+
+*Ústavný súd SR, nález zo dňa 10. 9. 2014, [PL. ÚS 9/2013](https://www.ustavnysud.sk/docDownload/5d61667e-1700-40e6-a146-3515c41c322c).*
+
+**Význam dôvodu zastavenia podľa odseku 1 písm. b).** V konaní o prepustení policajta mal význam aj obsah odôvodnenia uznesenia prokurátora z 18. júna 2010. Podľa rozsudku prokurátor vychádzal z toho, že skutok sa stal a dopustil sa ho žalobca. Stíhanie zastavil preto, že skutok nebol trestným činom. Najvyšší súd pri preskúmaní prepustenia prihliadol aj na úradné záznamy a uznesenie prokurátora hodnotil ako verejnú listinu zachytávajúcu dôkazný stav.
+
+*NS SR, rozsudok zo dňa 5. 2. 2013, [3Sžo/39/2012](https://www.nsud.sk/ws/opendata.php?getDecision&id=171627), ECLI:SK:NSSR:2013:1011201665.1.*
+
+**Posúdenie výsledkov vyšetrovania prokurátorom.** Pri vysvetlení hraníc predbežného prejednania obžaloby najvyšší súd priradil úvahu o dostatočnosti výsledkov vyšetrovania prokurátorovi. Ako alternatívu postavenia obvineného pred súd z hľadiska skutkových zistení uviedol zastavenie podľa ods. 1 písm. a) alebo c). V posudzovanej veci sám stíhanie nezastavil.
+
+*NS SR, uznesenie zo dňa 16. 5. 2018, [3Tost/1/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=78191), ECLI:SK:NSSR:2018:9517100070.1.*
+
+**Spolupráca svedkov a čas zastavenia stíhania.** Podľa bodu 18 dovolací súd preveril aj osud samostatného konania proti pôvodným spoluobvineným. Ich stíhanie sa skončilo podľa odseku 3 až po právoplatnom skončení veci sťažovateľa. Súdy vedeli o možnosti takého výsledku už pri rozhodovaní. Výpovede mali rozhodujúci význam, no odsúdenie podporovali aj ďalšie dôkazy.
+
+*Ústavný súd SR, uznesenie zo dňa 28. 5. 2024, [II. ÚS 273/2024](https://www.ustavnysud.sk/docDownload/fa921dcd-ac0f-4798-b687-9a58e7673d5a).*
+
+**Použitie dôvodu zastavenia po podaní obžaloby.** Samosudca uplatnil odsek 1 písm. b) prostredníctvom § 241 ods. 1 písm. c). Pri preskúmaní obžaloby dospel k záveru, že skutok nevykazuje objektívne znaky ohovárania a chýba aj dôvod na postúpenie veci.
+
+*Okresný súd Bratislava I, uznesenie zo dňa 23. 2. 2018, [3T/41/2017](https://obcan.justice.sk/content/public/item/2d16b142-9f22-4859-848d-8137a021e9dd), ECLI:SK:OSBA1:2018:1117010667.1.*
 
 ### Podmienečné zastavenie trestného stíhania
 
@@ -634,6 +932,10 @@ Odsek 3 upravuje osobitný, fakultatívny dôvod prerušenia vo vzťahu k spolup
 
 Po odpadnutí prekážky sa v konaní pokračuje uznesením (odsek 5), pričom uznesenia o prerušení aj o pokračovaní podliehajú doručovacej povinnosti a právu sťažnosti (odsek 6, bez výslovného uvedenia odkladného účinku na rozdiel od iných uznesení v tejto hlave). Odsek 7 napokon ukladá procesnú povinnosť vykonať pred samotným prerušením všetky úkony potrebné na zabezpečenie ďalšieho vykonania trestného stíhania a dosiahnutia jeho účelu — teda nezanedbať dôkazy alebo zaisťovacie úkony len preto, že sa konanie dočasne prerušuje.
 
+**Medze analógie s prerušením stíhania.** Dovolací súd pri návrhu na pozastavenie platobnej povinnosti spomenul odsek 2 písm. e) len na porovnanie. Keďže stíhanie už právoplatne skončilo, použitie tohto postupu v dovolacom konaní vylúčil.
+
+*NS SR, uznesenie zo dňa 4. 11. 2020, [3Tdo/42/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123361), ECLI:SK:NSSR:2020:8316010274.1.*
+
 ### § 229 — Úkony počas prerušenia trestného stíhania
 
 > **§ 229**
@@ -682,6 +984,10 @@ Odsek 2 vymenúva konkrétne dozorové oprávnenia. Najintenzívnejšie sú opr�
 Dôležitou procesnou zárukou je, že proti substitučnému rozhodnutiu prokurátora (písm. c)) a proti rozhodnutiu, ktorým prokurátor nahradil rozhodnutie policajta z vlastnej iniciatívy (nie na podklade sťažnosti — písm. e)), je prípustná sťažnosť rovnako, ako keby rozhodnutie vydal policajt — dozorová právomoc prokurátora teda nesmie viesť k obmedzeniu opravných prostriedkov dotknutých osôb. Odsek 3 rozlišuje formu rozhodovania prokurátora — vo väčšine prípadov ide o opatrenie, zatiaľ čo pri rušení a nahradzovaní rozhodnutí policajta (písm. e)) ide o uznesenie s doručovacou povinnosťou voči obvinenému, poškodenému a oznamovateľovi.
 
 ---
+
+**Hranica dozoru prokurátora a rozhodovania o väzbe.** Súd pri preskúmaní väzby overil, či opis skutku a získané dôkazy podporujú podozrenie voči konkrétnej osobe. Všeobecnú kontrolu postupu polície v prípravnom konaní ponechal prokurátorovi. Tento rozdiel vysvetlil pri odpovedi na prvé dve námietky obvinenej.
+
+*NS SR, uznesenie zo dňa 23. 6. 2015, [2 Tost 20/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=45384).*
 
 ### Druhý diel — Úkony prokurátora
 
@@ -757,6 +1063,14 @@ Odseky 4 až 7 riešia rôzne varianty výsledku vyjednávania. Ak sa dosiahne �
 
 Odsek 8 stanovuje obsahové náležitosti samotnej dohody — okrem identifikačných údajov a opisu skutku s dôrazom na zachovanie zásady prezumpcie neviny vo vzťahu k osobám mimo dohody (§ 2 ods. 4) ide najmä o druh, výmeru a spôsob výkonu trestu, rozsah náhrady škody a prípadné ochranné opatrenie. Dohodu na znak súhlasu podpisujú prokurátor, obvinený, obhajca a poškodený (ak sa zúčastnil a úspešne si uplatnil nárok), čím sa formálne potvrdzuje konsenzus všetkých zainteresovaných strán. Ak k dohode nedôjde vôbec, prokurátor o tom vykoná len záznam do spisu (odsek 10) a vec pokračuje štandardným postupom smerujúcim k podaniu obžaloby.
 
+**Ďalší termín rokovania o dohode.** Po ospravedlneniach obvineného alebo obhajcu z dvoch termínov prokurátorka podala obžalobu. Najvyšší súd pripomenul, že dohoda vyžadovala aj súhlas prokurátorky. Pri neskoršej možnosti rokovať na hlavnom pojednávaní obžalovaný aj jeho obhajca zhodne vyjadrili nezáujem.
+
+*NS SR, uznesenie zo dňa 18. 2. 2021, [5Tdo/71/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=122889), ECLI:SK:NSSR:2021:5416010171.1.*
+
+**Obsah súhlasu pri rokovaní.** V konaní z 22. decembra 2015 sa obvinený priznal k skutku a na návrh prokurátora súhlasil aj s právnou kvalifikáciou pozmenenia verejnej listiny a s navrhovaným trestom. Prokuratúra v ten deň podala návrh na schválenie dohody. Dobrovoľnosť priznania súd opätovne preveroval na verejnom zasadnutí.
+
+*Okresný súd Martin, rozsudok zo dňa 29. 2. 2016, [3T/167/2015](https://obcan.justice.sk/content/public/item/fda6572c-9a0a-4683-94e4-52667c115709), ECLI:SK:OSMT:2016:5715011593.1.*
+
 ### § 233 — Návrh na schválenie dohody o vine a treste
 
 > **§ 233**
@@ -793,6 +1107,32 @@ Odsek 2 vyjadruje zásadu totožnosti skutku vo vzťahu k obžalobe — obžalov
 
 Odsek 3 vymedzuje minimálny obsah spisu predkladaného s obžalobou — rozhodnutia orgánov prípravného konania, zápisnice o výsluchoch a všetky relevantné dôkazy, čo má súdu umožniť komplexné oboznámenie sa s vecou. Odsek 4 napokon priznáva prokurátorovi právomoc aj po podaní obžaloby uložiť policajtovi zabezpečenie dôkazu potrebného pre konanie pred súdom — dozorová a riadiaca funkcia prokurátora vo vzťahu k policajtovi teda plynulo pokračuje aj po formálnom skončení prípravného konania, pokiaľ ide o zabezpečenie dôkazov pre nasledujúce súdne konanie.
 
+**Bol každý žalovaný skutok aj predmetom obvinenia?** Pri jednotlivých útokoch pokračovacieho trestného činu nestačí zhodná právna kvalifikácia. V prvom bode obžaloby išlo podľa najvyššieho súdu o skutok, pre ktorý nebolo vznesené ani rozšírené obvinenie. Prvostupňový súd mal túto chybu zistiť pri predbežnom prejednaní obžaloby. Keď namiesto toho rozhodol o vine, najvyšší súd zrušil celý rozsudok a vec vrátil.
+
+Pri porovnaní uznesenia o vznesení obvinenia s obžalobou je preto rozhodujúce, či sa zachovala totožnosť skutku. K následkom zistenia chyby v rôznych štádiách pozri [§ 244](08-tretia-cast-prva-druha-hlava.md#judex-244) a [§ 285](09-tretia-cast-tretia-hlava-hlavne-pojednavanie.md#judex-285).
+
+*NS SR, uznesenie zo 17. júla 2012, [4To/4/2012](https://www.nsud.sk/ws/opendata.php?getDecision&id=171731), ECLI:SK:NSSR:2012:9512100002.1.*
+
+**Hranice rozhodovania o účasti ďalšej osoby.** Obhajoba tvrdila, že na čine mal účasť aj svedok. Krajský súd poukázal na právomoc prokurátora podať obžalobu. Keďže proti svedkovi v tejto veci obžaloba podaná nebola, prvostupňový súd nemohol rozhodnúť o jeho vine.
+
+*Krajský súd v Trnave, uznesenie zo dňa 19. 10. 2018, [5To/50/2018](https://obcan.justice.sk/content/public/item/6f80c5ad-bfe5-43b7-8eeb-b607385e53a5), ECLI:SK:KSTT:2018:2117000424.11.*
+
+**Rozsah obžaloby pri spresnení okolností.** Súd odmietol námietku, že prokurátor musel doslovne prevziať opis z uznesenia o vznesení obvinenia. Pri hodnotení doplnených údajov o opakovaní požiadavky a mieste skúmal, či obžaloba naďalej zachytáva skutok, pre ktorý bolo vznesené obvinenie.
+
+*NS SR, uznesenie zo dňa 20. 5. 2020, [3To/7/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126296), ECLI:SK:NSSR:2020:9519100005.1.*
+
+**Spresnenie skutku v obžalobe.** Prokurátorka samostatne opísala opakovanie konania, ktoré už bolo obsiahnuté v uznesení o vznesení obvinenia. Podľa najvyššieho súdu zostali konanie aj následok zachované. Obvinený od začiatku vedel, že sa má brániť proti tvrdeniu o dvoch útokoch. Ani zmena právneho posúdenia na pokračovací trestný čin preto v tejto veci nezasiahla do obhajoby.
+
+*NS SR, uznesenie zo dňa 19. 6. 2019, [3Tdo/12/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=130493), ECLI:SK:NSSR:2019:3213010152.1.*
+
+**Zabezpečenie svedeckých výpovedí po podaní obžaloby.** Pri námietke nezákonnosti výpovedí štyroch policajtov súd skúmal dva kroky. Ich zabezpečenie po podaní obžaloby považoval za súladné s vtedajším ods. 4 a overil aj zákonnosť následného vykonania dôkazov na hlavnom pojednávaní pri rešpektovaní práv obhajoby. Dôvod podľa § 371 ods. 1 písm. g) nezistil.
+
+*NS SR, uznesenie zo dňa 14. 5. 2014, [6Tdo/56/2013](https://www.nsud.sk/ws/opendata.php?getDecision&id=168078), ECLI:SK:NSSR:2014:7111000444.1.*
+
+**Možnosť reagovať na zmenu právnej kvalifikácie.** Najvyšší súd pripustil, že postup podľa odseku 2 nebol v plnom rozsahu dodržaný. Skúmal, či to ovplyvnilo postavenie obvineného. Obvinenému doručili obžalobu aj upozornenie na zmenu právnej kvalifikácie. Počas súdneho konania tak vedel, proti čomu sa má brániť, a mohol tomu prispôsobiť obhajobu. Preto súd jeho námietke nevyhovel.
+
+*NS SR, uznesenie zo dňa 14. 8. 2019, [4Tdo/53/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=129857), ECLI:SK:NSSR:2019:7713010445.1.*
+
 ### Náležitosti obžaloby
 
 ### § 235 — Obligatórne náležitosti obžaloby
@@ -812,6 +1152,22 @@ Odsek 3 vymedzuje minimálny obsah spisu predkladaného s obžalobou — rozhodn
 Ustanovenie taxatívne vymenúva obligatórne náležitosti obžaloby, ktorá je kľúčovou procesnou listinou zakladajúcou predmet a rozsah súdneho konania. Popri identifikačných údajoch (prokurátor, obvinený) je jadrom obžaloby obžalobný návrh (písm. c)) — presné vymedzenie stíhaného skutku (miesto, čas, spôsob spáchania a ďalšie individualizujúce okolnosti) a jeho právna kvalifikácia s uvedením zákonného pomenovania trestného činu, príslušného ustanovenia Trestného zákona a všetkých zákonných znakov, vrátane tých, ktoré odôvodňujú konkrétnu trestnú sadzbu — táto časť je pre súd záväzná z hľadiska zásady totožnosti skutku.
 
 Odsek uvedený pod písmenom d) vyžaduje pri veciach, v ktorých sa konalo (plné) vyšetrovanie, podrobnejšie odôvodnenie obžalobného návrhu zahŕňajúce opis skutkového deja, dôkazy odôvodňujúce podanie obžaloby, ale aj obhajobu obvineného a stanovisko prokurátora k nej, ako aj právne úvahy prokurátora — táto požiadavka sa neuplatňuje pri skrátenom vyšetrovaní, čo zodpovedá zjednodušenej povahe tejto formy prípravného konania. Ďalšími náležitosťami sú zoznam dôkazov navrhovaných na vykonanie na hlavnom pojednávaní a zoznam vecných dôkazov (vrátane záznamov o spolupráci podľa § 33a, majú-li súvis so skutkom) a prípadný návrh na uloženie ochranného opatrenia, ak sú naň splnené zákonné podmienky. Komplexnosť náležitostí obžaloby zabezpečuje, že súd má už pri jej podaní dostatočný podklad na prípravu hlavného pojednávania a na posúdenie, či obžaloba netrpí vadami brániacimi jej prejednaniu.
+
+**Opis útokov podľa písmena c).** Pri pokračovacom trestnom čine musí byť z obžalobného návrhu zrejmé, ktoré jednotlivé útoky sa obvinenému kladú za vinu. Minister spravodlivosti namietal, že informácie o nich boli v spise. Najvyšší súd dovolanie odmietol. Bez vymedzenia každého útoku v návrhu sa obvinený nemohol v plnom rozsahu ku každému vyjadriť, navrhovať dôkazy ani uplatniť opravné prostriedky. Súd preto videl v nedostatku opisu aj závažné porušenie práva na obhajobu.
+
+*NS SR, uznesenie z 2. júla 2020, [6Tdo/49/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=125518), ECLI:SK:NSSR:2020:4616010039.1.*
+
+**Stanovisko k obhajobe podľa písmena d).** Ak obžaloba neobsahuje podstatnú časť odôvodnenia, napríklad dôkazy, o ktoré sa opiera, môže to viesť k jej odmietnutiu. V posudzovanej veci prokurátor vysvetlil, prečo považoval skoršie priznania za vierohodné. Dôkazy podrobne rozobral už v predchádzajúcej časti obžaloby. Pri reakcii na obhajobu ich nemusel znovu vypísať. Najvyšší súd považoval rámcové vysvetlenie za dostatočné, zrušil uznesenie o odmietnutí obžaloby a vec vrátil na nové konanie.
+
+*NS SR, uznesenie z 12. júla 2018, [5Tost/20/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=79737), ECLI:SK:NSSR:2018:9518100084.1.*
+
+**Rozdiel medzi obžalobným návrhom a výrokom.** Najvyšší súd porovnal opis skutku podľa písm. c) s rozsudkom. Obžaloba obsahovala súvislosť s vekom poškodenej. Po jej vypustení zo skutkovej vety nebolo možné bez ďalšieho ponechať právnu kvalifikáciu založenú na tejto súvislosti.
+
+*NS SR, rozsudok zo dňa 6. 11. 2019, [3Tdo/30/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128719), ECLI:SK:NSSR:2019:8518010066.1.*
+
+**Kontrola obžaloby pred hlavným pojednávaním.** Súd po preskúmaní obsahu obžaloby a zákonnosti dôkazového materiálu zohľadnil návrhy obžaloby aj obhajoby a určil rozsah dokazovania. Splnenie náležitostí obžaloby odlíšil od dokazovania oboch skutkov, pri ktorom následne porovnával protichodné výpovede.
+
+*Okresný súd Nitra, rozsudok zo dňa 21. 6. 2017, [21T/97/2014](https://obcan.justice.sk/content/public/item/fc2b50e4-b148-4473-8241-8b6c2ca9d252), ECLI:SK:OSNR:2017:4114011078.14.*
 
 ### § 236 — Samostatný návrh na uloženie ochranného opatrenia
 

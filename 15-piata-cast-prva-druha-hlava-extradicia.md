@@ -456,6 +456,14 @@ Prvým procesným krokom po prijatí (alebo aj pred prijatím) žiadosti o vydan
 
 Konanie o vydaní do cudziny je typom konania s povinnou obhajobou (odsek 3) — vyžiadaná osoba musí mať obhajcu bez ohľadu na inak platné dôvody povinnej obhajoby. Prokurátor má povinnosť osobu vypočuť a oboznámiť ju s obsahom žiadosti vrátane doručenia kópií podkladových dokumentov (odsek 4), čo zabezpečuje jej informovanú účasť na konaní už v tomto štádiu. Odsek 5 rozširuje predpisy o výkone väzby (styk s obhajcom, korešpondencia, návštevy) primerane aj na osoby v predbežnej alebo vydávacej väzbe, hoci nejde o klasickú väzbu v trestnom konaní vedenom voči nim na Slovensku.
 
+**Rozsah prieskumu pri sťažnosti proti predbežnej väzbe.** Zadržaný vytýkal prokurátorovi nedostatočné vyšetrovanie a namietal politický charakter stíhania. Najvyšší súd vysvetlil, že pri rozhodovaní o predbežnej väzbe neskúma splnenie podmienok predbežného vyšetrovania ani prípustnosť vydania. Námietky týkajúce sa prípustnosti vydania odkázal na prípadné konanie o návrhu prokurátora v tejto otázke.
+
+*NS SR, uznesenie zo dňa 2. 11. 2009, [1 Tost 22/2009](https://www.nsud.sk/ws/opendata.php?getDecision&id=5974).*
+
+**Povinná obhajoba a porozumenie konaniu.** Pri námietke chýbajúcich prekladov Ústavný súd skúmal, či sa vyžiadaná osoba mohla oboznámiť s dôvodmi obmedzenia slobody a účinne reagovať. Prihliadol na účasť tlmočníka a na to, že sťažovateľ prostredníctvom zvolenej obhajkyne odpovedal aj na sťažnosť prokuratúry, ktorej písomný preklad nemal. Za týchto okolností nevyžadoval preklad všetkých listín.
+
+*Ústavný súd SR, uznesenie zo dňa 7. 7. 2010, [I. ÚS 257/2010](https://www.ustavnysud.sk/docDownload/39b0f9bd-ae51-488b-82cd-ca50f5e99043).*
+
 ### § 503 — Zjednodušené vydávacie konanie
 
 > **§ 503**
@@ -518,6 +526,14 @@ Predbežná väzba nadväzuje na zadržanie a slúži výlučne na preklenutie o
 
 Maximálna dĺžka trvania predbežnej väzby je 40 dní od zadržania (odsek 4) — po jej uplynutí bez podania žiadosti o vydanie musí byť osoba prepustená, ak k tomu nedošlo už skôr na návrh prokurátora. Ak žiadosť o vydanie medzičasom príde, predbežná väzba môže plynulo prejsť do vydávacej väzby podľa § 506 (odsek 5), pričom prepustenie z predbežnej väzby nebráni opätovnému väzobnému zásahu neskôr (odsek 6), čo zdôrazňuje procesnú flexibilitu tohto štádia konania.
 
+**Účel predbežnej väzby a hranice rozhodovania.** Najvyšší súd pri zamietnutí sťažnosti vychádzal z potreby zabezpečiť prítomnosť zadržaného na Slovensku. Overil aj príslušnosť krajského súdu a dodržanie lehoty 48 hodín. Pri výklade ods. 1 ju viazal na dodanie zadržanej osoby. V tomto konaní nerozhodoval o prípustnosti jej vydania do cudziny.
+
+*NS SR, uznesenie zo dňa 2. 11. 2009, [1 Tost 22/2009](https://www.nsud.sk/ws/opendata.php?getDecision&id=5974).*
+
+**Po doručení žiadosti o vydanie.** Ústavný súd odlíšil skoršie rozhodnutie o predbežnej väzbe od preskúmavaného rozhodnutia o vydávacej väzbe. Pri prechode medzi nimi poukázal na návrh prokurátora a podmienky § 506 ods. 1. V posudzovanej veci skúmal dôvody, pre ktoré bolo potrebné zabezpečiť prítomnosť vyžiadanej osoby aj v ďalšom konaní.
+
+*Ústavný súd SR, uznesenie zo dňa 28. 4. 2010, [I. ÚS 157/2010](https://www.ustavnysud.sk/docDownload/f9ebee66-69f2-475a-9b0a-9b9501384910).*
+
 ## Vydávacia väzba
 
 ### § 506
@@ -535,6 +551,10 @@ Maximálna dĺžka trvania predbežnej väzby je 40 dní od zadržania (odsek 4)
 Vydávacia väzba je hlavným väzobným inštitútom celého konania o vydaní do cudziny, ktorý — na rozdiel od predbežnej väzby — pokrýva obdobie od podania žiadosti o vydanie (resp. jej očakávania) až po samotnú realizáciu vydania. Účelovo smeruje k zabezpečeniu prítomnosti vyžiadanej osoby a zabráneniu zmareniu konania (odsek 1); nariaďuje ju predseda senátu krajského súdu na návrh prokurátora.
 
 Odsek 2 zakotvuje "automatické" vzatie do vydávacej väzby v prípade súhlasu osoby s vydaním (zjednodušené konanie podľa § 503) alebo po vyslovení prípustnosti vydania súdom, ak k tomu ešte nedošlo skôr. Odsek 3 stanovuje maximálnu dĺžku vydávacej väzby — spravidla 60 dní od rozhodnutia ministra o povolení vydania (s osobitným pravidlom pri súbehu s vnútroštátnou väzbou podľa § 507) — a demonštratívne vymenúva ďalšie dôvody prepustenia (odvolanie žiadosti, vyslovenie neprípustnosti vydania, nepovolenie vydania ministrom, alebo iný zánik dôvodov väzby či realizácie vydania).
+
+**Konkrétne dôvody na zabezpečenie prítomnosti.** Ústavný súd preskúmal aj dôvody krajského súdu, na ktoré odkázal Najvyšší súd. Slovensko bolo pre sťažovateľa iba tranzitnou krajinou a nemal tu väzby. V týchto okolnostiach Ústavný súd nepovažoval odôvodnenie potreby vydávacej väzby za svojvoľné. Rozhodovanie o väzbe oddelil od rozhodovania o prípustnosti vydania aj od posudzovania viny.
+
+*Ústavný súd SR, uznesenie zo dňa 28. 4. 2010, [I. ÚS 157/2010](https://www.ustavnysud.sk/docDownload/f9ebee66-69f2-475a-9b0a-9b9501384910).*
 
 ### § 507
 
