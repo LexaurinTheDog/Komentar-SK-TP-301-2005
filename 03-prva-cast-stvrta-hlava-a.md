@@ -36,6 +36,162 @@ Odsek 3 upravuje tzv. opakovanú väzbu, teda vzatie do väzby obvineného, ktor
 
 ---
 
+**Konkrétna obava pri ďalšom trvaní väzby (ods. 1 písm. b) a c)).** Pri preskúmaní zamietnutia žiadosti o prepustenie ústavný súd rozlíšil podozrenie zo spáchania skutku a dôvody, pre ktoré má väzba pokračovať. Ak by pri kolúznej väzbe postačovalo samotné obvinenie z určitého druhu trestnej činnosti, rovnaké odôvodnenie by bolo možné použiť aj po vypočutí všetkých dotknutých svedkov. Ani zvýšené riziko pri organizovanej skupine nezbavuje súd povinnosti skúmať konkrétne okolnosti. Pri preventívnej väzbe zase treba vysvetliť, z čoho vyplýva obava z pokračovania v trestnej činnosti. V posudzovanej veci ústavný súd zrušil uznesenie najvyššieho súdu a prikázal mu sťažovateľa bezodkladne prepustiť.
+
+*ÚS SR, nález z 13. mája 2021 [III. ÚS 33/2021-80](https://www.ustavnysud.sk/docDownload/73f62980-6411-45c1-b0aa-17fc353162ac), ECLI:SK:USSR:2021:3.US.33.2021.2, výroky 1 až 3 a body 42, 47, 62, 63 a 67.*
+
+**Viacerí obvinení a dosiaľ neurčení svedkovia.** Pri rozhodovaní o kolúznej väzbe nestačila všeobecná možnosť, že v budúcnosti vyvstane potreba vypočuť ďalších, bližšie neurčených svedkov. Pri spoločnom stíhaní viacerých osôb treba osobitne u každého obvineného vyhodnotiť dôkazný podklad podozrenia aj okolnosti, z ktorých má vyplývať konkrétna obava. Ústavný súd zrušil uznesenie najvyššieho súdu a vec mu vrátil, hoci sťažovateľ v čase nálezu už nebol vo väzbe. V bode 41 vysvetlil význam vyslovenia porušenia práva pre prípadné ďalšie nároky.
+
+*ÚS SR, nález z 10. mája 2022 [I. ÚS 20/2022-44](https://www.ustavnysud.sk/docDownload/5d37a0c7-a751-4707-b29f-2df1206998e3), ECLI:SK:USSR:2022:1.US.20.2022.2, výroky 1 a 2 a body 34 až 41.*
+
+**Konkrétne okolnosti pri hodnotení rizika úteku a ovplyvňovania svedkov.** Pri obave z úteku Najvyšší súd popri neprávoplatne uloženom devätnásťročnom treste zohľadnil komunikáciu o možnom odchode zo Slovenska, doprave a cieli cesty. Na námietku týkajúcu sa nepoužitia diplomatického pasu odpovedal, že hodnotenie budúceho rizika nevyžaduje už uskutočnený pokus o útek. Obavu z ovplyvňovania svedkov osobitne oprel o výpoveď o správach z väzby, ktoré mali obsahovať pokyny k výpovedi svedka.
+
+*NS SR, uznesenie zo dňa 10. 6. 2020, [4To/7/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=126002), ECLI:SK:NSSR:2020:9519100068.2.*
+
+**Individuálne posúdenie kolúznej a útekovej obavy.** Pri jednom obvinenom súd prihliadol na výpovede svedkov a povahu stíhaného konania súvisiaceho s výkonom služby. Odchod z polície podľa súdu neodstránil faktickú možnosť pôsobiť na svedkov. Pri druhom obvinenom samotná možnosť skorého prístupu k informáciám kolúznu obavu neodôvodňovala. Pri skúmaní útekovej väzby súd zohľadnil jeho osobnú účasť na skoršom zasadnutí aj väzby na miesto bydliska. Úvahu o úteku založenú na hotovosti približne 1 600 eur pri zadržaní považoval v daných pomeroch za špekulatívnu.
+
+*NS SR, uznesenie zo dňa 12. 4. 2017, [3Tost/13/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=64510).*
+
+**Obava z dokonania činu po zrušení rozsudku.** Pri rozhodovaní o väzbe podľa odseku 1 písm. c) Najvyšší súd vychádzal aj z výpovedí o predchádzajúcom provokatívnom správaní a z pripravenosti zbrane na použitie. Išlo o hodnotenie obavy pri prepustení. O vine po zrušení rozsudku mal znova rozhodovať krajský súd.
+
+*NS SR, rozsudok zo dňa 4. 7. 2018, [3Tdo/29/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=136375), ECLI:SK:NSSR:2018:8114011056.1.*
+
+**Obava z pokračovania v trestnej činnosti po zrušení rozsudku.** Najvyšší súd pri rozhodovaní podľa § 380 ods. 2 prihliadol na trestnú minulosť obvineného a výslovne zaznamenal aj zahladenie viacerých odsúdení. Poukázal najmä na skoršie podmienečné odsúdenie za drogovú trestnú činnosť a na časovú súvislosť stíhaného skutku so skúšobnou dobou.
+
+*NS SR, uznesenie zo dňa 2. 10. 2018, [4Tdo/4/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=134789), ECLI:SK:NSSR:2018:6114010841.2.*
+
+**Aktuálnosť väzobných dôvodov po zrušení rozsudku.** Najvyšší súd prihliadol na vyjadrenie obvineného, správu ústavu a stanovisko prokuratúry. Význam prikladal aj tomu, že obvinený vykonal viac ako štyri roky trestu a v pôvodnom konaní nebol vo väzbe. V danom štádiu dôvody väzby nezistil.
+
+*NS SR, rozsudok zo dňa 8. 6. 2021, [4Tdo/8/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=172472), ECLI:SK:NSSR:2021:6116010595.1.*
+
+**Konkrétna obava z pokračovania v trestnej činnosti.** Pri posudzovaní preventívnej väzby pre prečin súd spojil skoršiu majetkovú a drogovú trestnú činnosť s absenciou legálneho príjmu, závislosťou a podozrením zo skutku počas skúšobnej doby podmienečného prepustenia. Tieto okolnosti posudzoval z hľadiska rizika ďalšej činnosti bez rozhodovania o vine.
+
+*Krajský súd v Bratislave, uznesenie zo dňa 17. 4. 2019, [1Tos/33/2019](https://obcan.justice.sk/content/public/item/14bada8c-4d77-42fa-8f81-7f6779aa3a38), ECLI:SK:KSBA:2019:1119010210.1.*
+
+**Rozlíšenie väzobných dôvodov po podaní obžaloby.** Pri troch obvinených súd ponechal kolúznu a preventívnu väzbu, pri štvrtom aj útekovú. Obavu z ovplyvňovania svedkov spojil s predchádzajúcimi konkrétnymi prejavmi snahy zasiahnuť do dokazovania a s možnosťou zmeny obhajoby po oboznámení sa s výpoveďami.
+
+*Špecializovaný trestný súd, uznesenie zo dňa 18. 4. 2012, [3T/12/2012](https://obcan.justice.sk/content/public/item/9ffeb2ae-47b7-40a2-a746-4fe542cc2755), ECLI:SK:SSPK:2012:9512100044.8.*
+
+**Opätovné posúdenie rizík po zrušení odsúdenia.** Pri obave z úteku najvyšší súd prihliadol aj na to, že obvinený už časť vysokého trestu vykonal, väčšia časť však zostala nevykonaná. Pri obave z pokračovania v trestnej činnosti zvažoval charakter stíhaného skutku a podporne predchádzajúce násilné konanie. Výsledky pôvodného dokazovania hodnotil na úrovni dôvodného podozrenia.
+
+*NS SR, uznesenie zo dňa 22. 8. 2018, [1TdoV/4/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=135507), ECLI:SK:NSSR:2018:9512100044.2.*
+
+**Väzobný dôvod po zrušení rozsudku.** V samostatnom druhom výroku Najvyšší súd odkázal na odsek 1 písm. c) v spojení s § 380 ods. 2 a vzal obvineného do väzby. Začiatok plynutia väzby spojil s okamihom vyhlásenia rozsudku. Podrobnejšiu úvahu o konkrétnom riziku v odôvodnení nerozviedol.
+
+*NS SR, rozsudok zo dňa 12. 10. 2016, [6Tdo/53/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=153621), ECLI:SK:NSSR:2016:2215010520.2.*
+
+**Hranice posúdenia dôvodnosti podozrenia.** Krajský súd pri preventívnej väzbe podľa odseku 1 písm. c) rozlíšil pretrvávanie podozrenia a obavy z ďalšieho konania od rozhodovania o vine. Súkromný list predložený obžalovaným sám osebe podľa súdu nevyvrátil väzobné dôvody.
+
+*Krajský súd v Nitre, uznesenie zo dňa 10. 10. 2013, [1Tos/118/2013](https://obcan.justice.sk/content/public/item/dae88f22-d559-4eed-b6fb-d168af3e7144), ECLI:SK:KSNR:2013:4413010100.2.*
+
+**Bezprostredný výkon ďalšieho trestu.** Najvyšší súd overil, že po zrušení odvolacieho uznesenia obvinený automaticky nastúpi výkon trestu v inej veci. Za tejto konkrétnej situácie považoval dôvody väzby podľa odseku 1 za vylúčené.
+
+*NS SR, rozsudok zo dňa 6. 11. 2019, [3Tdo/30/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128719), ECLI:SK:NSSR:2019:8518010066.1.*
+
+**Posúdenie pokračovania v trestnej činnosti po podaní obžaloby.** Pri rozhodovaní o ďalšom trvaní väzby krajský súd odlíšil podozrenie opreté o výpovede a vyšetrovací pokus od konkrétnej obavy z pokračovania v trestnej činnosti. Pri tejto obave zohľadnil, že podľa obžaloby mali byť skutky spáchané v skúšobnej dobe skoršieho odsúdenia.
+
+*Krajský súd v Košiciach, uznesenie zo dňa 22. 12. 2011, [4Tos/98/2011](https://obcan.justice.sk/content/public/item/4e8ae716-e497-4f6d-83b0-1d51d400d391), ECLI:SK:KSKE:2011:7611010972.1.*
+
+**Útek počas eskorty a pokračovanie v trestnej činnosti.** Pri neskoršom preskúmaní väzby krajský súd spojil obavu z úteku s absenciou stáleho bydliska, pobytom na rôznych miestach a predchádzajúcim útekom pri úkonoch súvisiacich s eskortou. Obavu z pokračovania v trestnej činnosti odôvodnil osobitne poukazom na skúšobnú dobu.
+
+*Krajský súd v Košiciach, uznesenie zo dňa 14. 11. 2012, [4Tos/96/2012](https://obcan.justice.sk/content/public/item/efcb7989-35a4-4fee-8420-bf89e10ec90d), ECLI:SK:KSKE:2012:7611010972.1.*
+
+**Preventívna väzba počas odvolacieho konania.** Súd oddelil podozrenie podložené dôkazmi z prvostupňového konania od konkrétnej obavy z pokračovania v trestnej činnosti. Tú odvodil z časovej a vecnej súvislosti skoršieho právoplatného odsúdenia s dlhodobými zárobkovými aktivitami kladenými obžalovanému za vinu a z vyhliadky na návrat do pôvodného prostredia. Samotná výška neprávoplatne uloženého trestu tu nestačila na útekovú väzbu. Stav dokazovania podľa súdu nepodporoval ani kolúznu väzbu.
+
+*NS SR, uznesenie zo dňa 22. 7. 2014, [2To/9/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=168988), ECLI:SK:NSSR:2014:9513100066.5.*
+
+**Obava zo skrývania sa pri žiadosti o prepustenie.** Pri inom obžalovanom v tej istej veci súd rozlíšil útek a skrývanie sa. Hrozbu vysokého trestu hodnotil spolu s výpoveďou o utajovaní pobytu členov skupiny v prípade stíhania. Obavu z pokračovania v trestnej činnosti oprel o viaceré stíhania pre závažné delikty a obdobie, počas ktorého sa mal obžalovaný dopúšťať drogovej trestnej činnosti. Tvrdenie o ziskovom podnikaní túto obavu nerozptýlilo.
+
+*NS SR, uznesenie zo dňa 22. 7. 2014, [2To/9/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=169020), ECLI:SK:NSSR:2014:9513100066.6.*
+
+**Opakovaná väzba počas odvolacieho konania.** Najvyšší súd SR pri zachovaní prezumpcie neviny najprv preveril, či vykonané dôkazy naďalej podporujú trestné stíhanie. Pri odseku 3 písm. a) vychádzal z preberania upovedomení, opakovaných prekážok uskutočnenia verejného zasadnutia a znaleckého preverenia spôsobilosti obžalovaného zúčastniť sa na konaní. V ich súhrne videl dôvodné podozrenie z cieleného vyhýbania sa stíhaniu alebo trestu. Uznesením z 8. marca 2018 rozhodol o väzbe, otázka viny zostala predmetom odvolacieho konania.
+
+*NS SR, uznesenie zo dňa 8. 3. 2018, [3To/10/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=139139), ECLI:SK:NSSR:2018:9512100097.3.*
+
+**Odlišné podklady pre dva dôvody väzby.** Obavu z úteku súd oprel o hroziaci trest v spojení s nestálym pobytom a neoverenou novou adresou. Pri obave z pokračovania v trestnej činnosti vychádzal z násilnej povahy skorších činov a krátkeho odstupu medzi prepustením a stíhaným skutkom. Dôvodnosť podozrenia skúmal oddelene od rozhodovania o vine.
+
+*Krajský súd Bratislava, uznesenie zo dňa 8. 11. 2018, [2Tos/119/2018](https://obcan.justice.sk/content/public/item/8c6d8747-b22a-41fd-8cca-7acc1acdb173), ECLI:SK:KSBA:2018:1518010647.2.*
+
+**Preventívna väzba po povolení obnovy.** Pri obave z pokračovania v trestnej činnosti súd zohľadnil dve skoršie odsúdenia za majetkovú trestnú činnosť a osobné pomery pred vzatím do väzby. Za podstatné považoval aj to, že počas väzby a výkonu trestu sa podľa jeho zistení pomery nezmenili natoľko, aby obava pominula.
+
+*Okresný súd Trnava, uznesenie zo dňa 6. 3. 2014, [30Nt/95/2013](https://obcan.justice.sk/content/public/item/54b43a3e-58da-4a48-96e4-878e23899e1b), ECLI:SK:OSTT:2014:2113010972.1.*
+
+**Predbežná väzba v konaní o vydaní do cudziny.** Zadržaný namietal, že krajský súd nevysvetlil obavu z jeho odchodu zo Slovenska. Najvyšší súd poukázal na osobitnú úpravu v § 505 ods. 1, ktorá súd neviazala dôvodmi podľa § 71. V tomto štádiu považoval za potrebné zabezpečiť prítomnosť zadržaného na území Slovenskej republiky.
+
+*NS SR, uznesenie zo dňa 2. 11. 2009, [1 Tost 22/2009](https://www.nsud.sk/ws/opendata.php?getDecision&id=5974).*
+
+**Odlišný účel vydávacej väzby.** Ústavný súd rozlíšil väzbu pre podozrenie zo spáchania trestného činu a pozbavenie slobody v konaní o vydaní. Pri vydávacej väzbe akceptoval, že súdy skúmali potrebu zabezpečiť účasť vyžiadanej osoby na konaní. Z rozhodnutí o náhrade väzby v trestnom stíhaní nevyvodil povinnosť rozhodnúť v tomto prípade o ponúknutom sľube alebo peňažnej záruke.
+
+*Ústavný súd SR, uznesenie zo dňa 28. 4. 2010, [I. ÚS 157/2010](https://www.ustavnysud.sk/docDownload/f9ebee66-69f2-475a-9b0a-9b9501384910).*
+
+**Dôvodné podozrenie a obava z pokračovania v trestnej činnosti.** Najvyšší súd akceptoval podozrenie aj predbežnú právnu kvalifikáciu skutku. Osobitne však hodnotil okolnosti skutku, prejavenú ľútosť, osobné pomery obvineného, povahu skoršieho odsúdenia a doterajšie obmedzenie slobody. Prihliadol tiež na to, že dôkazy nepotvrdili členstvo v hnutí alebo skupine. V ich súhrne nepovažoval obavu podľa odseku 1 písm. c) za dostatočne podloženú. Zmienka o členstve v tejto úvahe sa týkala rizika ďalšieho konania.
+
+*NS SR, uznesenie zo dňa 22. 5. 2018, [5Tost/18/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=78459), ECLI:SK:NSSR:2018:9518100097.1.*
+
+**Trvanie obavy pri rozhodovaní o prepustení.** V daňovej trestnej veci obhajoba namietala, že po ďalšom vyšetrovaní sa situácia oproti začiatku väzby zmenila. Najvyšší súd poukázal na to, že sudca pre prípravné konanie posúdil stav dôkazov aj konkrétne okolnosti zakladajúce obavu z pokračovania v činnosti v čase rozhodovania o žiadosti. Záver o trvaní dôvodu podľa odseku 1 písm. c) prevzal z jeho odôvodnenia. Uznesenie samo tieto okolnosti podrobne nerozvádza.
+
+*NS SR, uznesenie zo dňa 9. 1. 2019, [6Tost/1/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=83329), ECLI:SK:NSSR:2019:9518100079.1.*
+
+**Odkaz na skoršie dôvody preventívnej väzby.** Ústavný súd si vyžiadal aj skoršie uznesenie, na ktoré krajský súd odkázal pri rozhodovaní o ďalšom trvaní väzby. Zohľadnil, že krajský súd vychádzal z nezmenených okolností a že sťažovateľ poznal dôvody zo skorších rozhodnutí v tej istej veci. Za týchto okolností nepovažoval odkaz za svojvoľný.
+
+*Ústavný súd SR, uznesenie zo dňa 18. 10. 2011, [III. ÚS 447/2011](https://www.ustavnysud.sk/docDownload/1af03c6c-a1eb-4b42-bd37-ef425df85a38).*
+
+**Podozrenie zo skutku a obava z úteku.** Pri hodnotení podozrenia súd porovnal napadnutú výpoveď s ďalšími výpoveďami aj s nálezom pozostatkov na základe informácií svedka. Pri útekovej väzbe skúmal osobitne správanie obvineného. Zohľadnil, že sa skrýval a mal prístup k falošným dokladom. V tejto súvislosti prihliadol aj na hroziaci vysoký trest.
+
+*NS SR, uznesenie zo dňa 6. 9. 2016, [2 Tost 28/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=56984).*
+
+**Sporná vierohodnosť svedkov pri predĺžení väzby.** Obhajoba poukazovala na rozpory vo výpovediach a na znalecké hodnotenie jedného zo svedkov v inej veci. Najvyšší súd ponechal konečné posúdenie vierohodnosti na konanie vo veci samej. Overil však, čo svedčí o možnej účasti obvineného na skutkoch a aké ďalšie dôkazy od vzatia do väzby pribudli. Námietku, že podozrenie zoslablo, odmietol.
+
+*NS SR, uznesenie zo dňa 2. 3. 2017, [5 Tost 7/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=64195).*
+
+**Samostatné hodnotenie rizika úteku a pokračovania v činnosti.** Najvyšší súd rozlíšil dôvodné podozrenie od konkrétnych dôvodov väzby. Pri obave z úteku posudzoval hrozbu vysokého trestu spolu s pobytom, cestami alebo zahraničnými kontaktmi jednotlivých obvinených. Obavu z pokračovania odôvodnil plánovitosťou, očakávaným ziskom, sieťou spolupracujúcich osôb a konkrétnou úlohou každého z obvinených.
+
+*NS SR, uznesenie zo dňa 22. 4. 2015, [3 Tost 10/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=41633). Dátum podľa záhlavia a uznesenia 6 Tost 14/2015 z 14. mája 2015. Podpisová časť uvádza rok 2014.*
+
+**Konkrétny podklad obavy z pokračovania v trestnej činnosti.** Pri preventívnej väzbe podľa odseku 1 písm. c) nestačil všeobecný odkaz na predchádzajúci spôsob života a závažnosť činu. Z uznesenia malo byť zrejmé, aké okolnosti zakladajú riziko ďalšej konkrétnej trestnej činnosti. Dodatočné vysvetlenie predsedu senátu vo vyjadrení k sťažnosti Ústavný súd neprijal ako súčasť dôvodov uznesenia (body 10.1 až 10.4).
+
+*Ústavný súd SR, nález zo dňa 22. 5. 2013, [II. ÚS 597/2012](https://www.ustavnysud.sk/docDownload/59fc7496-efe5-44e6-8ce3-a7ca1890a7e9).*
+
+**Zoslabenie kolúzneho dôvodu počas odvolacieho konania.** V septembrovom rozhodnutí súd pripustil, že obava z marenia dokazovania zoslabla. Pri zamietnutí žiadosti o prepustenie však prihliadol aj na možnosť opakovania úkonov, ktoré navrhovala samotná obhajoba, a na vyjadrenia spoluobžalovaných o pokusoch ovplyvňovať ich a zastrašovať. Tým odôvodnil pretrvávanie obavy aj po neprávoplatnom rozsudku.
+
+*NS SR, uznesenie zo dňa 18. 9. 2012, [6To/4/2012](https://www.nsud.sk/ws/opendata.php?getDecision&id=171834), ECLI:SK:NSSR:2012:9511100083.4.*
+
+**Význam času pri posudzovaní dôvodov väzby.** ÚS pripomenul, že po určitom čase samotné dôvodné podozrenie nepostačuje. Pri väzbe po zrušení odsúdenia skúmal, ako NS odôvodnil obavu z úteku aj pokračovania v trestnej činnosti. V konkrétnom odôvodnení nezistil svojvôľu.
+
+*Ústavný súd SR, uznesenie zo dňa 10. 1. 2019, [IV. ÚS 7/2019](https://www.ustavnysud.sk/docDownload/cb1adebe-4920-4339-b496-7387c2144868).*
+
+**Samostatné hodnotenie troch dôvodov väzby.** NS prijal útekový aj preventívny dôvod. Pri prvom poukázal na útek na chatu, pri druhom na rozsah a trvanie údajnej činnosti. Pre kolúznu väzbu však v spise nezistil konanie smerujúce k ovplyvňovaniu dokazovania ani konkrétne okolnosti nasvedčujúce takej obave do budúcnosti.
+
+*NS SR, uznesenie zo dňa 13. 3. 2017, [3Tost/8/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=63492).*
+
+**Ústavná kontrola konkrétnych obáv.** ÚS pri kontrole uznesenia 3Tost/8/2017 vyzdvihol označenie svedeckých výpovedí, zachytenie ich obsahu a spojenie s obavou podľa ods. 1 písm. a) a c). Námietku proti rozhodnutiu NS odmietol ako zjavne neopodstatnenú. Kolúzny dôvod už vo výroku NS nebol.
+
+*Ústavný súd SR, uznesenie zo dňa 15. 11. 2017, [I. ÚS 582/2017](https://www.ustavnysud.sk/docDownload/8f481296-eb14-4cb6-b8b1-564c9608f3ac).*
+
+**Konkrétne okolnosti obavy z pokračovania v trestnej činnosti.** Po zrušení výroku o treste NS samostatne posúdil dôvod preventívnej väzby. Poukázal na opakovanie rovnakých druhov trestnej činnosti a na spáchanie oboch posudzovaných činov v skúšobnej dobe podmienečného odsúdenia. Z týchto okolností v súhrne vyvodil obavu podľa odseku 1 písm. c).
+
+*NS SR, uznesenie zo dňa 29. 11. 2011, [2 Tdo 52/2011](https://www.nsud.sk/ws/opendata.php?getDecision&id=19017).*
+
+**Odlišné riziká pri rovnakom skutkovom základe.** NS pri skúmaní kolúznej obavy rozlíšil predpokladanú úlohu sprostredkovateľky informácií a úlohu osoby, ktorá mala činnosť riadiť a poznať ďalšie zapojené osoby. Pri druhej z nich videl aj možnosť ovplyvňovať vyšetrovanie cez spoluobvinenú. Preventívnu obavu posúdil osobitne s prihliadnutím na skoršie konanie a predpokladaný finančný motív.
+
+*NS SR, uznesenie zo dňa 23. 6. 2015, [2 Tost 20/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=45384).*
+
+**Konkrétna obava z pokračovania v trestnej činnosti.** Najvyšší súd hodnotil pravdepodobnosť ďalšieho konania na slobode. Zohľadnil skoršie odsúdenia a predovšetkým to, že konanie voči poškodenej malo pokračovať a stupňovať sa. Priebežne vykonané dôkazy túto obavu posilňovali. Sťažnosť proti ďalšiemu trvaniu väzby zamietol.
+
+*Najvyšší súd SR, uznesenie zo dňa 10. 9. 2018, [4Tost/36/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=81162), ECLI:SK:NSSR:2018:9518100181.1.*
+
+**Podozrenie a konkrétna obava.** Najvyšší súd vyžadoval dôvodné podozrenie voči konkrétnej osobe aj samostatný väzobný dôvod. U dvoch obvinených spojil riziko úteku s výpoveďami o skoršom ukrývaní sa v zahraničí, tamojšími kontaktmi a možnosťou využiť úkryty. Pri obave z ovplyvňovania svedkov vychádzal aj z prístupu k vyšetrovacím listinám a spôsobu komunikácie.
+
+*Najvyšší súd SR, uznesenie zo dňa 8. 2. 2018, [3Tost/5/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=75453), ECLI:SK:NSSR:2018:9518100008.2.*
+
+**Kolúzna obava po výsluchoch.** Na námietku, že svedkovia už vypovedali a o dôkazoch informovali médiá, najvyšší súd reagoval posúdením konkrétnych možností ovplyvňovania. Zohľadnil podozrenie zo zastrašovania svedkov v rámci skupiny, používanie osobitných telefónov, kontakt obžalovaného s príslušníkom polície i zaistené listiny z vyšetrovacích spisov.
+
+*Najvyšší súd SR, uznesenie zo dňa 7. 8. 2018, [4Tost/30/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=80557), ECLI:SK:NSSR:2018:9518100008.3.*
+
+**Hrozba trestu po zrušení odsúdenia.** Pri rozhodovaní o útekovej väzbe v roku 2020 dovolací súd považoval za významnú vtedajšiu sadzbu desať až pätnásť rokov. Pripomenul aj pôvodne uložených desať rokov a rozsah dokazovania po vrátení veci. Hrozbu vysokého trestu označil za postačujúcu s výhradou, že musí byť reálna pre konkrétneho obvineného vzhľadom na okolnosti skutku a veci.
+
+*Najvyšší súd SR, uznesenie zo dňa 21. 5. 2020, [5Tdo/14/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=126333), ECLI:SK:NSSR:2020:5819010093.2.*
+
 ### § 72 — Rozhodnutie o väzbe
 
 > **§ 72**
@@ -72,6 +228,42 @@ Odseky 4 až 7 upravujú technicko-procesné aspekty — formu zamietavého rozh
 
 ---
 
+**Vypočutie obvineného pred rozhodnutím o väzbe.** Najvyšší súd v samostatnom uznesení o väzbe uviedol, že obvineného na verejnom zasadnutí oboznámil s možnými väzobnými dôvodmi, skutkovými okolnosťami a dôkazmi a vypočul ho. O väzbe po zrušení odsudzujúceho rozsudku rozhodol na neverejnom zasadnutí.
+
+*NS SR, uznesenie zo dňa 2. 10. 2018, [4Tdo/4/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=134789), ECLI:SK:NSSR:2018:6114010841.2.*
+
+**Výsluch pri rozhodovaní dovolacieho súdu o väzbe.** Najvyšší súd výslovne použil postup podľa odseku 2 aj pri rozhodovaní po zrušení výroku o vykonávanom treste. Obvinený sa pri výsluchu vyjadril k možným dôvodom väzby aj k osobným, rodinným a majetkovým pomerom.
+
+*NS SR, rozsudok zo dňa 8. 6. 2021, [4Tdo/8/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=172472), ECLI:SK:NSSR:2021:6116010595.1.*
+
+**Výsluch pred rozhodnutím dovolacieho súdu o väzbe.** Po zrušení rozhodnutia, na základe ktorého sa trest vykonával, najvyšší súd postupoval podľa vtedajšieho odseku 2. Obvineného vypočul za prítomnosti obhajcu. Obvinený sa vyjadril ku konkrétnym dôvodom väzby aj k osobným, rodinným a majetkovým pomerom.
+
+*NS SR, uznesenie zo dňa 22. 8. 2018, [1TdoV/4/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=135507), ECLI:SK:NSSR:2018:9512100044.2.*
+
+**Začiatok väzby viazaný na podmienečné prepustenie v inej veci.** Najvyšší súd počas odvolacieho konania po výsluchu obžalovaného rozhodol o väzbe z úradnej povinnosti. Keďže výkon trestu v inej veci mal prednosť, začiatok väzby spojil s právoplatnosťou rozhodnutia o podmienečnom prepustení z tohto trestu. Pri späťvzatí žiadosti alebo jej právoplatnom zamietnutí by sa podľa súdu rozhodnutie o väzbe stalo bezpredmetným.
+
+*NS SR, uznesenie zo dňa 22. 7. 2014, [2To/9/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=168988), ECLI:SK:NSSR:2014:9513100066.5.*
+
+**Určitosť väzobného rozhodnutia.** Krajský súd vytkol, že vo výroku chýbali konkrétne zákonné dôvody ďalšej väzby a v odôvodnení opis skutku. Dôvody väzby vedel bezpečne zistiť z úvah okresného súdu. Skutkové okolnosti sám uviedol podľa obžaloby, aby bolo aj neskôr zrejmé, na ktorý skutok sa väzba vzťahovala.
+
+*Krajský súd Bratislava, uznesenie zo dňa 8. 11. 2018, [2Tos/119/2018](https://obcan.justice.sk/content/public/item/8c6d8747-b22a-41fd-8cca-7acc1acdb173), ECLI:SK:KSBA:2018:1518010647.2.*
+
+**Rozhodnutie po zrušení uznesenia o vzatí do väzby.** Keď Najvyšší súd nepovažoval obavu z pokračovania v trestnej činnosti za dostatočne podloženú, sám rozhodol podľa odseku 3 o nevzatí obvineného do väzby a jeho okamžitom prepustení. Dôvodné podozrenie zo spáchania skutku pritom akceptoval. Otázku viny tým nevyriešil.
+
+*NS SR, uznesenie zo dňa 22. 5. 2018, [5Tost/18/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=78459), ECLI:SK:NSSR:2018:9518100097.1.*
+
+**Záverečný návrh nenahrádza vypočutie o väzbe.** Zo zápisnice nevyplývalo, že obvinený poznal uvažované dôvody väzby a ich skutkový základ. Strany dostali iba priestor na záverečné návrhy. Ústavný súd odlíšil nedostatočné odôvodnenie, ktoré samo osebe v tejto veci porušilo čl. 5 ods. 3 dohovoru, od chýbajúceho vypočutia, ktoré spôsobilo nezákonnosť väzby aj podľa čl. 5 ods. 1 (body 10.4 a 12.3 až 13).
+
+*Ústavný súd SR, nález zo dňa 22. 5. 2013, [II. ÚS 597/2012](https://www.ustavnysud.sk/docDownload/59fc7496-efe5-44e6-8ce3-a7ca1890a7e9).*
+
+**Odkaz na skoršie dôvody väzby.** Najvyšší súd pripustil odkaz na už riadne vysvetlené a nezmenené dôvody v tej istej veci. Zároveň odporučil pre právnu istotu a prehľadnosť zopakovať rozhodujúce argumenty aj v novom rozhodnutí. V preskúmavanej veci zisťoval aj to, ako ďalšie dokazovanie ovplyvnilo pôvodnú obavu.
+
+*Najvyšší súd SR, uznesenie zo dňa 10. 9. 2018, [4Tost/36/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=81162), ECLI:SK:NSSR:2018:9518100181.1.*
+
+**Výsluch pred rozhodnutím dovolacieho súdu.** Najvyšší súd použil postup podľa odseku 2 aj pri rozhodovaní o väzbe po zrušení vykonávaného trestu. Za podstatné považoval, že pred rozhodnutím vypočul obvineného v prítomnosti obhajcu a obvinený sa vyjadril k dôvodom väzby aj k osobným, rodinným a majetkovým pomerom.
+
+*Najvyšší súd SR, uznesenie zo dňa 21. 5. 2020, [5Tdo/14/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=126333), ECLI:SK:NSSR:2020:5819010093.2.*
+
 ### § 73 — Príkaz na zatknutie
 
 > **§ 73**
@@ -99,6 +291,14 @@ Zákon kladie dôraz na presnú identifikáciu obvineného (aby nedošlo k záme
 Časové lehoty sú kogentné a ich nedodržanie má za následok povinné prepustenie: do 24 hodín od zatknutia musí byť obvinený dodaný súdu, následne do 48, resp. pri obzvlášť závažných zločinoch do 72 hodín od prevzatia musí byť vypočutý a musí byť rozhodnuté o väzbe alebo prepustení. Tieto lehoty realizujú ústavnú požiadavku bezodkladného súdneho prieskumu zbavenia osobnej slobody (čl. 17 ods. 3 Ústavy SR, čl. 5 ods. 3 Dohovoru).
 
 ---
+
+**Od zatknutia po rozhodnutie o väzbe.** Po vydaní príkazu 5. marca 2018 bol obžalovaný zatknutý 7. marca o 13.30 h a súdu bol odovzdaný 8. marca o 10.00 h. Najvyšší súd SR rozhodoval v deň odovzdania. Za začiatok plynutia opakovanej väzby určil už okamih zatknutia.
+
+*NS SR, uznesenie zo dňa 8. 3. 2018, [3To/10/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=139139), ECLI:SK:NSSR:2018:9512100097.3.*
+
+**Dva príkazy na zatknutie.** Ak sa pôvodne samostatné veci spojili pred zatknutím, podľa najvyššieho súdu rozhoduje o väzbe sudca súdu príslušného na spoločné konanie. Súd rozlíšil aj začiatky lehôt podľa vtedajšej úpravy. Dodanie zatknutého súdu posudzoval od zatknutia, rozhodnutie sudcu od prevzatia obvineného.
+
+*NS SR, uznesenie zo dňa 6. 9. 2016, [2 Tost 28/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=56984).*
 
 ### § 74 — Upovedomenie o vzatí do väzby, prepustení z väzby alebo o úteku z väzby
 
@@ -190,6 +390,34 @@ Text ustanovenia obsahuje odkazy na § 296 a § 297 Trestného zákona (trestné
 
 ---
 
+**Námietky proti predĺženiu lehoty väzby.** Obhajoba tvrdila, že orgány štyri mesiace nekonali a že namiesto uvádzaného množstva výsluchov v zahraničí išlo iba o dva. Ústavný súd zdôraznil, že ak by sa tieto námietky potvrdili, mohli by ovplyvniť rozhodnutie o väzbe. Krajský súd ich preto nemohol ponechať bez odpovede. Nález neustanovuje pevnú dobu nečinnosti, po ktorej by väzba automaticky stratila opodstatnenie. Ústavný súd uznesenie zrušil a vzhľadom na medzičasom uskutočnené prepustenie sťažovateľa vec nevrátil na ďalšie konanie.
+
+*ÚS SR, nález z 26. októbra 2021 [I. ÚS 107/2021-26](https://www.ustavnysud.sk/docDownload/feb0a616-fbc6-455b-9bc9-e62852994939), ECLI:SK:USSR:2021:1.US.107.2021.2, výroky 1 a 2 a body 28 až 32.*
+
+**Zmena právnej kvalifikácie pred uplynutím lehoty.** Ústavný súd akceptoval záver, že pri riadne vykonanej zmene kvalifikácie toho istého skutku z prečinu na zločin sa už touto zmenou zmenila celková lehota väzby. Preto nepovažoval za rozhodujúci čas neskoršieho osobitného uznesenia o ďalšom trvaní väzby. Sťažnosť v tejto časti odmietol ako zjavne neopodstatnenú.
+
+*Ústavný súd SR, uznesenie zo dňa 21. 2. 2013, [II. ÚS 150/2013](https://www.ustavnysud.sk/docDownload/92d4c80d-5c86-434c-8005-a1460760a88c).*
+
+**Časová kontrola pri podaní obžaloby.** Pri začiatku väzby 9. mája 2018 súd určil koniec základnej lehoty na 9. decembra 2018. Obžalobu podanú 12. októbra vyhodnotil ako včasnú aj vzhľadom na požadovaný predstih najmenej dvadsiatich pracovných dní. Následne preveril aj rýchlosť ďalšieho postupu súdu.
+
+*Krajský súd Bratislava, uznesenie zo dňa 8. 11. 2018, [2Tos/119/2018](https://obcan.justice.sk/content/public/item/8c6d8747-b22a-41fd-8cca-7acc1acdb173), ECLI:SK:KSBA:2018:1518010647.2.*
+
+**Kontrola lehôt pri prvom predĺžení.** Väzba začala plynúť 15. augusta 2016. Najvyšší súd porovnal deň podania návrhu prokurátora (14. februára 2017), deň rozhodnutia sudcu (23. februára) a deň predloženia spisu nadriadenému súdu (24. februára). Lehoty podľa vtedajších odsekov 2 a 3 považoval za zachované. Osobitne posúdil, prečo náročnosť veci bránila ukončeniu stíhania v základnej lehote. Sťažnosť proti predĺženiu do 15. septembra 2017 zamietol.
+
+*NS SR, uznesenie zo dňa 2. 3. 2017, [5 Tost 7/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=64195).*
+
+**Ďalšie predĺženie a ohrozenie účelu konania.** Súd rozlíšil, čo ešte treba vyšetriť, a aké riziko by prinieslo prepustenie. Zostávali výsluchy, znalecké posudky a preverenie nových zistení. Primeranosť lehoty do 15. februára 2018 posúdil aj podľa náročnosti veci. Riziko pre objasnenie skutkov spojil s pretrvávajúcou kolúznou obavou. Uznesenie používa formuláciu „minimálne sťaženie“. Vtedajší odsek 3 vyžadoval hrozbu zmarenia alebo podstatného sťaženia dosiahnutia účelu konania.
+
+*NS SR, uznesenie zo dňa 23. 8. 2017, [3Tost/27/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=69095), ECLI:SK:NSSR:2017:9516100076.2.*
+
+**Nevyhnutnosť ďalšieho trvania väzby.** Aj v rámci zákonnej lehoty súd skúmal, či je väzba naďalej potrebná. Pri posúdení žiadostí o prepustenie porovnal aktuálne zistenia so stavom pri vzatí do väzby. V okolnostiach zakladajúcich obavu z úteku a pokračovania v trestnej činnosti nezistil podstatné zmeny.
+
+*NS SR, uznesenie zo dňa 22. 4. 2015, [3 Tost 10/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=41633). Dátum podľa záhlavia a uznesenia 6 Tost 14/2015 z 14. mája 2015. Podpisová časť uvádza rok 2014.*
+
+**Spätné počítanie lehoty pri predĺženej väzbe.** Pri predĺžení väzby do 15. septembra 2018 najvyšší súd počítal dvadsať pracovných dní spätne a za posledný deň na podanie obžaloby označil 17. august. Prokurátor ju podal už 10. augusta. Súd preto pri kontrole ďalšieho trvania väzby považoval lehotu za zachovanú.
+
+*Najvyšší súd SR, uznesenie zo dňa 10. 9. 2018, [4Tost/36/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=81162), ECLI:SK:NSSR:2018:9518100181.1.*
+
 ### § 76a — Predĺženie celkovej lehoty väzby pri obzvlášť závažných zločinoch
 
 > **§ 76a**
@@ -255,6 +483,58 @@ Odsek 3 konkretizuje právo obvineného kedykoľvek žiadať o prepustenie — v
 
 ---
 
+**Trvanie dôvodov väzby po prvostupňovom rozsudku.** Obhajoba tvrdila, že postup dokazovania odstránil obavu z ovplyvňovania svedkov. Najvyšší súd prihliadol na možnosť opakovania či doplnenia dôkazov v neskončenom konaní aj na konkrétne informácie o pokynoch, ktoré mal obžalovaný posielať z väzby. Za trvajúce považoval aj riziká úteku a pokračovania v trestnej činnosti. Žiadosť o prepustenie zamietol.
+
+*NS SR, uznesenie zo dňa 10. 6. 2020, [4To/7/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=126002), ECLI:SK:NSSR:2020:9519100068.2.*
+
+**Prepustenie aj pri trvajúcom dôvodnom podozrení.** Pri preskúmaní zamietnutia žiadosti o prepustenie najvyšší súd rozlíšil podozrenie zo spáchania činu a existenciu konkrétneho väzobného dôvodu. Hoci u jedného obvineného podozrenie trvalo, súd nezistil dôvody na jeho ďalšiu kolúznu ani útekovú väzbu. Podľa odseku 1 ho ihneď prepustil bez posudzovania ponúknutých náhrad väzby.
+
+*NS SR, uznesenie zo dňa 12. 4. 2017, [3Tost/13/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=64510).*
+
+**Opätovné posúdenie väzby.** Na žiadosť o prepustenie okresný súd preskúmal formálne aj materiálne podmienky ďalšieho trvania väzby. Krajský súd potvrdil, že v danom štádiu naďalej trvala obava podľa § 71 ods. 1 písm. c), a preveril aj primeranosť doterajšej dĺžky väzby.
+
+*Krajský súd v Nitre, uznesenie zo dňa 10. 10. 2013, [1Tos/118/2013](https://obcan.justice.sk/content/public/item/dae88f22-d559-4eed-b6fb-d168af3e7144), ECLI:SK:KSNR:2013:4413010100.2.*
+
+**Preskúmanie žiadosti o prepustenie.** Pri preskúmaní zamietnutej žiadosti krajský súd preveril ďalšie trvanie oboch dôvodov väzby aj možnosť jej nahradenia. Po zohľadnení skoršieho úteku a okolností predchádzajúceho odsúdenia sa stotožnil s ponechaním obžalovaného vo väzbe.
+
+*Krajský súd v Košiciach, uznesenie zo dňa 14. 11. 2012, [4Tos/96/2012](https://obcan.justice.sk/content/public/item/efcb7989-35a4-4fee-8420-bf89e10ec90d), ECLI:SK:KSKE:2012:7611010972.1.*
+
+**Žiadosť o prepustenie pred rozhodnutím o odvolaniach.** Najvyšší súd hodnotil aktuálny podklad pre ďalšie trvanie väzby. Neprávoplatné odsúdenie posilnilo podozrenie a súd zistil aj pretrvávanie konkrétnych väzobných dôvodov. Oslobodenie inej osoby v súvisiacej veci ho pri hodnotení dôkazov neviazalo. Zamietnutím žiadosti nerozhodol o správnosti napadnutého rozsudku.
+
+*NS SR, uznesenie zo dňa 22. 7. 2014, [2To/9/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=169020), ECLI:SK:NSSR:2014:9513100066.6.*
+
+**Dve žiadosti o prepustenie z väzby.** Dovolací súd odlíšil uznesenia o väzbe od januárových oznámení súdu. Samotné vybavenie žiadostí posúdil už skôr Ústavný súd SR v náleze II. ÚS 204/2016 z 11. augusta 2016 (časť II, body 1 a 2). Pri žiadosti z 19. decembra 2014 považoval celkových 32 dní do doručenia oznámenia obhajcovi za hraničných, no vzhľadom na rýchly postup súdu ešte prijateľných. Žiadosť z 3. februára 2015 spísal všeobecne splnomocnený obhajca v tretej osobe. Zo záveru podania jasne vyplývala vôľa obvineného. Generálna prokuratúra ho vybavila iba ako podnet podľa ods. 2. Tým, že o žiadosti nerozhodla a nepredložila ju súdu, porušila práva obvineného. Ústavný súd mu priznal 4 000 € (výroky 1 a 2).
+
+*NS SR, uznesenie zo dňa 20. 6. 2018, [3Tdo/36/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=136545), ECLI:SK:NSSR:2018:6114000185.1.*
+
+**Stav vyšetrovania pri žiadosti o prepustenie.** Pri preskúmaní zamietnutej žiadosti súd popri ďalšom trvaní väzobného dôvodu zohľadnil aj postup vyšetrovania. Vec označil za skutkovo a dôkazne náročnú, pričom v dovtedajšom postupe nezistil neodôvodnené prieťahy. Sťažnosť proti zamietnutiu žiadosti preto ani v tomto smere nebola úspešná.
+
+*NS SR, uznesenie zo dňa 9. 1. 2019, [6Tost/1/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=83329), ECLI:SK:NSSR:2019:9518100079.1.*
+
+**Odpoveď na žiadosť o prepustenie.** Sťažovateľ poukazoval na odročovanie pojednávaní a vytýkal krajskému súdu, že iba odkázal na skoršie rozhodnutie. Ústavný súd preskúmal obsah odôvodnenia aj s prihliadnutím na skoršie rozhodnutia. Zistil, že krajský súd sa sústredil na okolnosti podstatné pre ďalšie trvanie preventívnej väzby. Námietku nedostatočného odôvodnenia odmietol ako zjavne neopodstatnenú.
+
+*Ústavný súd SR, uznesenie zo dňa 18. 10. 2011, [III. ÚS 447/2011](https://www.ustavnysud.sk/docDownload/1af03c6c-a1eb-4b42-bd37-ef425df85a38).*
+
+**Žiadosť o prepustenie a pretrvávanie kolúznej obavy.** Obvinený popieral, že by bol v kontakte so svedkami s cieľom ovplyvniť ich. Najvyšší súd pri preskúmaní zamietavej odpovede na žiadosť poukázal na zistenia o stretnutí, na ktorom sa mali preberať možné postoje pri vyšetrovaní a ich dôsledky pre výpovede. Zohľadnil aj rozsah dokazovania, ktoré ešte bolo potrebné vykonať.
+
+*NS SR, uznesenie zo dňa 19. 12. 2016, [4 Tost 47/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=60360).*
+
+**Nové skutočnosti pri preskúmaní dôvodov väzby.** Pri rozhodovaní o predĺžení súd porovnal stav dokazovania so stavom pri vzatí do väzby. Pri kolúznej obave zohľadnil aj neskoršie obvinenie, podľa ktorého sa obvinený mal nekontrolovanou korešpondenciou pokúšať ovplyvniť vyšetrovanie. Išlo o posúdenie rizika v prebiehajúcom konaní.
+
+*NS SR, uznesenie zo dňa 2. 3. 2017, [5 Tost 7/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=64195).*
+
+**Preskúmanie žiadosti o prepustenie.** Najvyšší súd spojil právo obvineného žiadať o prepustenie s povinnosťou preveriť ďalšie trvanie dôvodov väzby. Pri rozhodovaní o sťažnostiach vyhodnotil aktuálne dôkazy o podozrení aj o oboch väzobných dôvodoch. Záver o ich trvaní vychádzal aj z porovnania so skorším rozhodnutím o väzbe.
+
+*NS SR, uznesenie zo dňa 22. 4. 2015, [3 Tost 10/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=41633). Dátum podľa záhlavia a uznesenia 6 Tost 14/2015 z 14. mája 2015. Podpisová časť uvádza rok 2014.*
+
+**Žiadosť o prepustenie a vývoj dôkaznej situácie.** Obvinený namietal, že nepribudla nová skutočnosť zakladajúca dôvod väzby. Najvyšší súd zistil, že pôvodné objektívne okolnosti pretrvávali a ďalšie dôkazy ich podporili. Za týchto okolností potvrdil správnosť zamietnutia žiadosti o prepustenie.
+
+*Najvyšší súd SR, uznesenie zo dňa 10. 9. 2018, [4Tost/36/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=81162), ECLI:SK:NSSR:2018:9518100181.1.*
+
+**Aktuálnosť dôvodov pri žiadosti o prepustenie.** Najvyšší súd porovnal skoršie dôvody väzby so stavom konania po výsluchoch a zaoberal sa aj jeho dĺžkou. Vzhľadom na obťažnosť veci a plynulý postup súdu nezistil prieťahy, pre ktoré by bola dovtedajšia väzba neúmerná. Sťažnosť proti zamietnutiu žiadosti zamietol.
+
+*Najvyšší súd SR, uznesenie zo dňa 7. 8. 2018, [4Tost/30/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=80557), ECLI:SK:NSSR:2018:9518100008.3.*
+
 ## Druhý diel — Nahradenie väzby
 
 ### § 80 — Nahradenie väzby zárukou, sľubom alebo dohľadom
@@ -281,6 +561,98 @@ Pri najzávažnejšej kriminalite (obzvlášť závažný zločin s dôvodom vä
 Odsek 3 upravuje mechanizmus „návratu" do väzby pri zlyhaní nahradenia — ak záruka odpadne, sľub sa poruší alebo dohľad neplní svoj účel (vrátane marenia technickej kontroly, napr. elektronického monitoringu), súd môže obvineného opätovne vziať do väzby za predpokladu, že väzobný dôvod podľa § 71 naďalej trvá; procesne sa postupuje buď cestou príkazu na zatknutie (§ 73), alebo v prípravnom konaní postupom podľa § 86 a § 87. Ak ide o opakované vzatie do väzby po predchádzajúcom prepustení, uplatní sa osobitný režim lehôt podľa § 78.
 
 ---
+
+**Posúdenie dohľadu pri stíhaní pre obzvlášť závažný zločin.** Najvyšší súd v rámci úvah o náhrade väzby dohľadom probačného a mediačného úradníka nezistil výnimočné okolnosti podľa odseku 2. Pri posúdení účinnosti dohľadu prihliadol aj na rozsah, spôsob a zištný motív činnosti, z ktorej bol obžalovaný podozrivý. Väzbu dohľadom nenahradil. V tej istej veci samostatne konštatoval aj pretrvávanie kolúzneho dôvodu väzby.
+
+*NS SR, uznesenie zo dňa 10. 6. 2020, [4To/7/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=126002), ECLI:SK:NSSR:2020:9519100068.2.*
+
+**Poradie skúmania dôvodov väzby a jej náhrady.** Pri obvinenom, u ktorého nezistil väzobné dôvody, sa najvyšší súd náhradou väzby už nezaoberal. Pri druhom obvinenom pretrvávala obava z ovplyvňovania svedkov. Súd nezistil okolnosti odôvodňujúce vyhovenie návrhu na písomný sľub a dohľad. Túto úvahu treba čítať s prihliadnutím na dobové znenie odseku 1, ktoré výslovne odkazovalo na dôvody podľa § 71 ods. 1 písm. a) alebo c). V uznesení súd náhradu kolúznej väzby nepovolil.
+
+*NS SR, uznesenie zo dňa 12. 4. 2017, [3Tost/13/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=64510).*
+
+**Posúdenie dohľadu pri rozhodovaní dovolacieho súdu.** Najvyšší súd skúmal, či dohľad probačného a mediačného úradníka dostatočne vylúči konkrétnu obavu z dokonania činu. Vzhľadom na osobu obvineného a okolnosti prípadu takú záruku nezistil a väzbu dohľadom nenahradil.
+
+*NS SR, rozsudok zo dňa 4. 7. 2018, [3Tdo/29/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=136375), ECLI:SK:NSSR:2018:8114011056.1.*
+
+**Nahradenie preventívnej väzby dohľadom.** Krajský súd skúmal, či by dohľad probačného a mediačného úradníka mohol účinne obmedziť riziko pokračovania v trestnej činnosti. Vzhľadom na závislosť obžalovaného, neúčinnosť doterajšej liečby a chýbajúci zdroj príjmu nepovažoval dohľad za dostatočný.
+
+*Krajský súd v Bratislave, uznesenie zo dňa 17. 4. 2019, [1Tos/33/2019](https://obcan.justice.sk/content/public/item/14bada8c-4d77-42fa-8f81-7f6779aa3a38), ECLI:SK:KSBA:2019:1119010210.1.*
+
+**Posúdenie sľubu podľa obsahu žiadosti.** V uznesení z apríla 2012 súd vyhodnotil časť žiadosti o prepustenie ako písomný sľub. Pri existencii kolúzneho dôvodu ho posúdil analogicky s odkazom na dohovor. Nezistil konkrétne výnimočné okolnosti a sľub nepovažoval za dostatočný na ochranu dokazovania ani na odstránenie rizika pokračovania v trestnej činnosti.
+
+*Špecializovaný trestný súd, uznesenie zo dňa 18. 4. 2012, [3T/12/2012](https://obcan.justice.sk/content/public/item/9ffeb2ae-47b7-40a2-a746-4fe542cc2755), ECLI:SK:SSPK:2012:9512100044.8.*
+
+**Záruka a dohľad po vrátení veci.** Najvyšší súd posúdil ponúknutú záruku aj možnosť dohľadu, ktorú skúmal z úradnej povinnosti. Pri stíhaní pre obzvlášť závažný zločin nezistil výnimočné okolnosti. Samotné zrušenie odsúdenia na objasnenie potreby nového dôkazu za takú okolnosť nepovažoval, keďže vplyv dôkazu na výsledok ešte nebol známy.
+
+*NS SR, uznesenie zo dňa 22. 8. 2018, [1TdoV/4/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=135507), ECLI:SK:NSSR:2018:9512100044.2.*
+
+**Sľub a následný návrh dohľadu.** Okresný súd neprijal písomný sľub. V sťažnosti obžalovaný navrhol aj dohľad probačného a mediačného úradníka. Krajský súd o tejto možnosti rozhodol samostatným výrokom. Dohľad vzhľadom na okolnosti prípadu nepovažoval za dostatočný na odvrátenie rizika podľa § 71 ods. 1 písm. c).
+
+*Krajský súd v Nitre, uznesenie zo dňa 10. 10. 2013, [1Tos/118/2013](https://obcan.justice.sk/content/public/item/dae88f22-d559-4eed-b6fb-d168af3e7144), ECLI:SK:KSNR:2013:4413010100.2.*
+
+**Dostatočnosť písomného sľubu.** Krajský súd posudzoval, či sľub dokáže preklenúť konkrétnu obavu z pokračovania v obdobnej trestnej činnosti. Vzhľadom na charakter veci a podozrenie zo spáchania skutkov počas skúšobnej doby nepovažoval sľub za dostatočný.
+
+*Krajský súd v Košiciach, uznesenie zo dňa 14. 11. 2012, [4Tos/96/2012](https://obcan.justice.sk/content/public/item/efcb7989-35a4-4fee-8420-bf89e10ec90d), ECLI:SK:KSKE:2012:7611010972.1.*
+
+**Dohľad pri pretrvávajúcej možnosti prísnejšej kvalifikácie.** Prokurátor podal odvolanie aj v neprospech obžalovaného. Napriek miernejšiemu prvostupňovému posúdeniu preto súd nevylúčil odsúdenie za obzvlášť závažný zločin podľa obžaloby. Pri rozhodovaní o náhrade väzby dohľadom probačného a mediačného úradníka vyžadoval výnimočné okolnosti podľa ods. 2. V tejto veci ich nezistil a návrh neprijal.
+
+*NS SR, uznesenie zo dňa 22. 7. 2014, [2To/9/2014](https://www.nsud.sk/ws/opendata.php?getDecision&id=169020), ECLI:SK:NSSR:2014:9513100066.6.*
+
+**Dohľad pri opakovanom marení zasadnutia.** Najvyšší súd SR nevidel v dohľade probačného a mediačného úradníka dostatočnú záruku účasti obžalovaného na ďalšom konaní. Posudzoval jeho doterajšie správanie, v ktorom videl úmyselné znemožňovanie verejného zasadnutia. Samostatne skúmal aj výnimočné okolnosti podľa odseku 2 a v prejednávanej veci ich nezistil.
+
+*NS SR, uznesenie zo dňa 8. 3. 2018, [3To/10/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=139139), ECLI:SK:NSSR:2018:9512100097.3.*
+
+**Účinnosť dohľadu v konkrétnej veci.** Pri posúdení náhrady väzby krajský súd nadviazal na zistenia o nestálom pobyte, predchádzajúcej násilnej trestnej činnosti a krátkom odstupe od výkonu trestu. Vysvetlil, prečo za týchto okolností nepredpokladal, že dohľad dokáže účinne usmerniť správanie obžalovaného.
+
+*Krajský súd Bratislava, uznesenie zo dňa 8. 11. 2018, [2Tos/119/2018](https://obcan.justice.sk/content/public/item/8c6d8747-b22a-41fd-8cca-7acc1acdb173), ECLI:SK:KSBA:2018:1518010647.2.*
+
+**Rozsah preskúmania ponúknutých náhrad.** Sťažnosť smerovala proti všetkým výrokom vrátane neprijatia písomného sľubu a nenahradenia väzby dohľadom probačného a mediačného úradníka. Najvyšší súd oba závery prijal s odkazom na odôvodnenie prvostupňového uznesenia. Vlastné dôvody nedostatočnosti každého opatrenia osobitne nerozviedol. Z rozhodnutia preto nemožno odvodiť všeobecné vylúčenie týchto náhrad pri daňovej trestnej činnosti.
+
+*NS SR, uznesenie zo dňa 9. 1. 2019, [6Tost/1/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=83329), ECLI:SK:NSSR:2019:9518100079.1.*
+
+**Dôvody neprijatia náhrad väzby.** Krajský súd považoval sľub, záruku manželky aj dohľad za nedostatočné vzhľadom na osobu obžalovaného a povahu veci. Ústavný súd pri kontrole odôvodnenia prihliadol aj na skoršie uznesenie, v ktorom krajský súd vysvetlil neprijatie písomného sľubu opakovanými odsúdeniami sťažovateľa. Tento postup posúdil v kontexte nezmenených okolností veci.
+
+*Ústavný súd SR, uznesenie zo dňa 18. 10. 2011, [III. ÚS 447/2011](https://www.ustavnysud.sk/docDownload/1af03c6c-a1eb-4b42-bd37-ef425df85a38).*
+
+**Sľub predložený v sťažnosti.** Sudca pre prípravné konanie odmietol nahradiť väzbu dohľadom. Obvinený v sťažnosti ponúkol aj písomný sľub. Najvyšší súd o jeho neprijatí rozhodol samostatným výrokom. Obe opatrenia považoval vzhľadom na povahu a závažnosť stíhanej činnosti za nedostatočné a pripomenul požiadavku výnimočných okolností pri obzvlášť závažnom zločine.
+
+*NS SR, uznesenie zo dňa 19. 12. 2016, [4 Tost 47/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=60360).*
+
+**Odôvodnenie návrhu na náhradu väzby.** Najvyšší súd sám nezistil výnimočné okolnosti, ktoré by pri stíhaní pre obzvlášť závažný zločin odôvodnili prijatie sľubu alebo uloženie dohľadu. Dodal, že ani obvinený pri návrhu na použitie týchto opatrení žiadnu takú okolnosť nekonkretizoval.
+
+*NS SR, uznesenie zo dňa 2. 3. 2017, [5 Tost 7/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=64195).*
+
+**Posúdenie dohľadu aj pri kolúznej obave.** Vtedajší odsek 1 uvádzal dôvody podľa § 71 ods. 1 písm. a) alebo c). V tejto veci trval aj dôvod podľa písm. b). Najvyšší súd s odkazom na čl. 5 ods. 3 dohovoru a čl. 154c ústavy napriek tomu preskúmal možnosť dohľadu. Pri stíhaní pre obzvlášť závažný zločin zdôraznil význam výnimočných okolností. Vzhľadom na osobu obvineného a povahu prípadu dohľad nepovažoval za spôsobilý zabezpečiť účel väzby.
+
+*NS SR, uznesenie zo dňa 23. 8. 2017, [3Tost/27/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=69095), ECLI:SK:NSSR:2017:9516100076.2.*
+
+**Dostatočnosť dohľadu a sľubu.** Súd hodnotil možnosť dohľadu u oboch obvinených a písomný sľub len u jedného z nich. Pri posudzovaní, či by tieto opatrenia odstránili obavu z úteku alebo pokračovania v činnosti, prihliadol na rozsah a povahu stíhanej činnosti. V konkrétnej veci ich nepovažoval za dostatočné.
+
+*NS SR, uznesenie zo dňa 22. 4. 2015, [3 Tost 10/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=41633). Dátum podľa záhlavia a uznesenia 6 Tost 14/2015 z 14. mája 2015. Podpisová časť uvádza rok 2014.*
+
+**Sľub a dohľad pri žiadostiach dvoch obžalovaných.** Pri rozhodovaní o júlovom preskúmaní väzby súd prihliadol na charakter stíhanej činnosti a osoby oboch obžalovaných. Nezistil výnimočné okolnosti podľa vtedajšieho odseku 2, ktoré by umožnili nahradiť väzbu. Neprijal písomný sľub jedného obžalovaného ani sľub druhého zaznamenaný v zápisnici a nevyhovel ani návrhom na dohľad.
+
+*NS SR, uznesenie zo dňa 19. 7. 2012, [6To/4/2012](https://www.nsud.sk/ws/opendata.php?getDecision&id=171809), ECLI:SK:NSSR:2012:9511100083.3.*
+
+**Písomný sľub a dohľad pri obzvlášť závažnom zločine.** NS rozlišoval osobné a rodinné pomery existujúce v čase rozhodovania a okolnosti určujúce povahu a závažnosť stíhaného skutku. V spise nenašiel výnimočné okolnosti podľa vtedajšieho ods. 2. Žiadosť o nahradenie väzby sľubom zamietol a väzbu nenahradil ani dohľadom.
+
+*NS SR, uznesenie zo dňa 13. 3. 2017, [3Tost/8/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=63492).*
+
+**Prísľub a reálna vykonateľnosť dohľadu.** Hoci návetie odseku 1 v júni 2015 uvádzalo písmená a) a c) § 71 ods. 1, senát v bode 5 svojej odpovede na námietky pripustil s odkazom na ústavu a dohovor úvahu o náhrade aj pri písmene b). Sľub v tejto veci nepovažoval za dostatočný pre rozpory vo výpovedi s ostatnými podkladmi. Pri dohľade prihliadol aj na ťažkosti polície pri sledovaní a zadržaní obvinenej.
+
+*NS SR, uznesenie zo dňa 23. 6. 2015, [2 Tost 20/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=45384).*
+
+**Dohľad spojený s monitorovaním.** Najvyšší súd skúmal, či by dohľad aj s monitorovacím zariadením dokázal odstrániť konkrétnu obavu z pokračovania v trestnej činnosti. Vzhľadom na spôsob, akým mal obvinený konať, a stupňovanie konania voči poškodenej považoval ponúkanú ochranu v tomto štádiu za nedostatočnú.
+
+*Najvyšší súd SR, uznesenie zo dňa 10. 9. 2018, [4Tost/36/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=81162), ECLI:SK:NSSR:2018:9518100181.1.*
+
+**Výnimočné okolnosti pri návrhu na dohľad.** Pri stíhaní pre obzvlášť závažný zločin najvyšší súd rozlíšil osobné a rodinné pomery obvinených a okolnosti určujúce povahu a závažnosť činu. V spise nezistil výnimočné okolnosti podľa vtedajšieho ods. 2. Pri posúdení náhrady väzby vyžadoval aj schopnosť miernejšieho opatrenia zabezpečiť jej účel.
+
+*Najvyšší súd SR, uznesenie zo dňa 8. 2. 2018, [3Tost/5/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=75453), ECLI:SK:NSSR:2018:9518100008.2.*
+
+**Preskúmanie možnosti dohľadu z úradnej povinnosti.** Dovolací súd skúmal, či by dohľad probačného a mediačného úradníka mohol nahradiť útekovú väzbu. V spise ani pri výsluchu nezistil okolnosti, ktoré by taký postup podporovali. Pri hodnotení osoby obvineného prihliadol aj na závery znaleckého dokazovania.
+
+*Najvyšší súd SR, uznesenie zo dňa 21. 5. 2020, [5Tdo/14/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=126333), ECLI:SK:NSSR:2020:5819010093.2.*
 
 ### § 81 — Peňažná záruka
 
@@ -317,6 +689,14 @@ Rovnako ako pri záruke podľa § 80, aj tu je pri obzvlášť závažnej krimin
 
 ---
 
+**Neprijatie ponuky peňažnej záruky.** Sudca pre prípravné konanie neprijal ponuku obvineného zložiť 50 000 eur a neurčil inú sumu ani spôsob zloženia. Najvyšší súd pri zamietnutí sťažnosti akceptoval aj tento výrok. V odôvodnení neurčil sumu, pri ktorej by bolo možné záruku prijať, ani nepripísal neprijatie ponuky iba jej výške.
+
+*NS SR, uznesenie zo dňa 9. 1. 2019, [6Tost/1/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=83329), ECLI:SK:NSSR:2019:9518100079.1.*
+
+**Ponuka rodičov prostredníctvom obhajcu.** Najvyšší súd potvrdil neprijatie záruky. Chýbala konkrétna suma aj preukázanie majetkových pomerov ponúkajúcich osôb. Súd poukázal tiež na chýbajúce oboznámenie s podstatou obvinenia, so skutočnosťami zakladajúcimi dôvod väzby a s dôvodmi možného pripadnutia záruky štátu.
+
+*Najvyšší súd SR, uznesenie zo dňa 8. 2. 2018, [3Tost/5/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=75453), ECLI:SK:NSSR:2018:9518100008.2.*
+
 ### § 82 — Primerané povinnosti a obmedzenia
 
 > **§ 82**
@@ -352,6 +732,10 @@ Dohľad nad plnením patrí probačnému a mediačnému úradníkovi, pričom pr
 
 ---
 
+**Povinnosti a obmedzenia navrhnuté spolu s dohľadom a sľubom.** Obvinený navrhoval aj uloženie primeraných povinností a obmedzení. Najvyšší súd sa pri posudzovaní návrhu sústredil na predpoklady náhrady väzby podľa § 80 ods. 1 písm. b) a c). Keďže v daných okolnostiach nezistil podklad na vyhovenie tomuto návrhu, k uloženiu doplňujúcich povinností a obmedzení nepristúpil.
+
+*NS SR, uznesenie zo dňa 12. 4. 2017, [3Tost/13/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=64510).*
+
 ### § 83 — Sťažnosť proti rozhodnutiu o väzbe
 
 > **§ 83**
@@ -369,6 +753,10 @@ Zásada prípustnosti opravného prostriedku voči rozhodnutiu o väzbe je všeo
 Odkladný účinok sťažnosti prokurátora je obmedzený len na rozhodnutia smerujúce k prepusteniu obvineného alebo nepredĺženiu väzby — ide o logický mechanizmus, ktorý bráni okamžitému prepusteniu obvineného skôr, než sa o sťažnosti právoplatne rozhodne, avšak len za predpokladu, že prokurátor sťažnosť podal ihneď pri vyhlásení rozhodnutia, ak bol jeho vyhláseniu prítomný — v opačnom prípade by odkladný účinok umožňoval neprimerané predlžovanie väzby bez promptnej reakcie prokurátora.
 
 ---
+
+**Nesprávne poučenie bez následku pre včasnosť.** Pri rozhodnutí podľa § 238 ods. 3 v spojení s § 76 ods. 3 súd vyžadoval podanie sťažnosti ihneď po vyhlásení. Poučenie o troch pracovných dňoch bolo chybné. Prítomný obžalovaný však podal sťažnosť hneď do zápisnice. Súd preto v tejto veci nezistil ujmu na obhajobe.
+
+*Krajský súd Bratislava, uznesenie zo dňa 8. 11. 2018, [2Tos/119/2018](https://obcan.justice.sk/content/public/item/8c6d8747-b22a-41fd-8cca-7acc1acdb173), ECLI:SK:KSBA:2018:1518010647.2.*
 
 ### § 84 — Obmedzenie obvineného vo výkone trestu odňatia slobody
 
@@ -418,6 +806,22 @@ Odsek 7 rieši osobitnú situáciu zadržanej osoby s duševnou poruchou vyžadu
 
 ---
 
+**Predvedenie na zistenie totožnosti.** Polícia podľa zistení súdu nevyužila možnosť zadržať podozrivého podľa odseku 1. Keďže odmietol preukázať totožnosť, predviedla ho na jej zistenie podľa zákona o Policajnom zbore. Súd pri posúdení námietky nútenia k priznaniu prihliadol aj na to, že pri následnom výsluchu v postavení svedka poprel, že by drogy boli jeho.
+
+*NS SR, uznesenie zo dňa 25. 10. 2017, [3Tdo/31/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=142869), ECLI:SK:NSSR:2017:2315010210.1.*
+
+**Voľba obhajcu pri zadržaní.** Pri preverovaní neskoršej námietky porušenia práva na obhajobu vychádzal súd aj zo zápisnice o výsluchu zadržaného podozrivého. Ten po vysvetlení práv uviedol, že im rozumie a v danom okamihu si obhajcu nevolí. Súd potom osobitne overil poučenie a vyjadrenie obvineného po vznesení obvinenia.
+
+*NS SR, uznesenie zo dňa 11. 2. 2020, [4To/11/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127486), ECLI:SK:NSSR:2020:9519100096.1.*
+
+**Kedy došlo k zadržaniu.** Námietku, že jedného z figurantov odlíšil mobilný telefón, súd považoval za nepreukázanú. Navyše porovnal zápisnice o oboch úkonoch. K zadržaniu podľa odseku 1 došlo až po skončení rekognície, takže aj opoznávaná osoba mohla v jej priebehu disponovať telefónom. Súd tým vysvetlil význam časovej následnosti pre konkrétnu námietku.
+
+*NS SR, uznesenie zo dňa 4. 11. 2020, [3Tdo/55/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123370), ECLI:SK:NSSR:2020:3718010068.1.*
+
+**Predvedenie a následné zadržanie.** V časovom slede opísanom Najvyšším súdom policajti najprv vyzvali osobu, aby nastúpila do vozidla na účely podania vysvetlenia k priestupku. Po aktívnom odpore, násilí voči hliadke a použití donucovacích prostriedkov nasledovalo zadržanie podľa § 85 ods. 1. Súd odlíšil výsluch v trestnej veci od podania vysvetlenia k priestupku. Nevykonanie výsluchu k priestupku podľa neho v tomto prípade nespochybnilo trestné konanie.
+
+*NS SR, uznesenie zo dňa 17. 5. 2017, [3Tdo/2/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=146531), ECLI:SK:NSSR:2017:3714010234.1.*
+
 ### § 86 — Zadržanie obvineného policajtom
 
 > **§ 86**
@@ -433,6 +837,10 @@ Odsek 7 rieši osobitnú situáciu zadržanej osoby s duševnou poruchou vyžadu
 Na rozdiel od § 85, ktorý sa týka osoby ešte bez formálneho obvinenia, § 86 upravuje zadržanie osoby, ktorej už bolo vznesené obvinenie, ak orgány pre neodkladnosť veci nemôžu vopred zabezpečiť súdne rozhodnutie o väzbe. Ide teda o rýchlu, dočasnú reakciu na akútne riziko naplnenia niektorého z väzobných dôvodov, spojenú s rovnakými prísnymi lehotami (48/96 hodín) ako pri § 85 a s rovnakou sankciou za ich nedodržanie — povinným prepustením. Policajt má tiež právomoc obvineného prepustiť sám (so súhlasom prokurátora), ak zistí, že väzobný dôvod odpadol, čo je prejavom zásady rýchlosti a hospodárnosti konania — nie je nutné čakať na rozhodnutie súdu, ak je zjavné, že zadržanie stratilo opodstatnenie.
 
 ---
+
+**Zadržanie obvineného a právo na obhajcu.** Najvyšší súd pri skúmaní námietky porušenia práva na obhajobu rozlíšil zadržanie obvineného od vzatia do väzby. Upozornil na možnosť zvoliť si obhajcu a žiadať jeho prítomnosť pri výsluchu. Povinnú obhajobu z dôvodu väzby viazal až na vykonateľnosť rozhodnutia o vzatí do väzby.
+
+*NS SR, uznesenie zo dňa 24. 10. 2018, [6Tdo/61/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=134270), ECLI:SK:NSSR:2018:2116010166.1.*
 
 ### § 87 — Rozhodnutie o zadržanej osobe
 
@@ -472,6 +880,14 @@ Zaujímavosťou je odsek 4, ktorý umožňuje v prípade opätovného nedostaven
 
 ---
 
+**Sťažnosť proti zabezpečeniu svedka.** Uznesenie o obmedzení osobnej slobody a predvedení svedka napadol obvinený. Najvyšší súd rozlíšil prípustnosť sťažnosti podľa odseku 6 od oprávnenia konkrétnej osoby podať ju. Obvineného v tejto veci za oprávnenú osobu nepovažoval.
+
+*NS SR, uznesenie zo dňa 24. 11. 2020, [4Tdo/44/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124944), ECLI:SK:NSSR:2020:2117000424.2.*
+
+**Výsluch zabezpečeného svedka mimo pojednávania.** Dvoch svedkov obmedzených na osobnej slobode podľa odseku 1 vypočuli mimo hlavného pojednávania aj verejného zasadnutia. Neúčasť obvineného na týchto výsluchoch preto podľa najvyššieho súdu nespadala pod § 371 ods. 1 písm. d). Posúdeniu z hľadiska práva na obhajobu a zákonnosti dôkazu bránilo oneskorené uplatnenie námietky.
+
+*NS SR, uznesenie zo dňa 23. 3. 2021, [2Tdo/12/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=124394), ECLI:SK:NSSR:2021:1218010214.1.*
+
 ## Štvrtý diel — Zaistenie vecí dôležitých pre trestné konanie
 
 ### Prvý oddiel — Vec dôležitá pre trestné konanie
@@ -493,6 +909,14 @@ Zaujímavosťou je odsek 4, ktorý umožňuje v prípade opätovného nedostaven
 
 Odsek 2 zakotvuje prioritu dokazovacieho účelu zaistenia pred ostatnými dôvodmi — logika spočíva v tom, že kým sa nezaistí dostatok dôkazov, nemožno spoľahlivo posúdiť, či vec skutočne je nástrojom alebo výnosom trestnej činnosti. Zmena dôvodu zaistenia (napríklad z dokazovania na zaistenie pre budúce prepadnutie majetku) sa vykoná uznesením podliehajúcim sťažnosti, avšak ak sú už splnené podmienky na uloženie trestu prepadnutia či ochranného opatrenia zhabania a vec je stále zaistená na dokazovanie, netreba o zmene dôvodu osobitne rozhodovať — ide o procesné zjednodušenie, ktoré predchádza zbytočnému formalizmu tam, kde je výsledný právny stav rovnaký.
 
+**Vydanie veci podľa § 89 ods. 1 v znení z 9. septembra 2014.** Najvyšší súd porovnal zápisnicu o vydaní veci s podpísanou zápisnicou o výsluchu zadržaného podozrivého. Dobrovoľnosť vydania oboch predmetov potvrdzoval aj záznam o tom, že podozrivý porozumel poučeniu o riziku vlastného trestného stíhania. Osobitne súd preskúmal, či upozornenie na možnú pokutu toto rozhodnutie nevynútilo.
+
+*NS SR, uznesenie zo dňa 26. 6. 2019, [4Tdo/26/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=130380), ECLI:SK:NSSR:2019:2315010074.1.*
+
+**Vydanie záznamu notárkou.** Podľa vtedajšieho odseku 1 notárka na výzvu dobrovoľne vydala zvukový záznam z rokovania, na ktorom bola prítomná. Súd pri námietke obhajoby osobitne preskúmal aj okolnosti vzniku záznamu. Zohľadnil obchodný obsah prejavov a to, že notárka zaznamenávala priebeh rokovania otvorene na účely požadovaného osvedčenia.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 17. 2. 2015, [2T/23/2012](https://obcan.justice.sk/content/public/item/b2bbc902-45d9-4683-9e07-3ab46d83bdda), ECLI:SK:SSPK:2015:9512100097.2.*
+
 ### Druhý oddiel — Zaistenie veci na účely dokazovania
 
 ### § 89a — Povinnosť na predloženie a vydanie veci
@@ -512,6 +936,22 @@ Odsek 2 zakotvuje prioritu dokazovacieho účelu zaistenia pred ostatnými dôvo
 Ustanovenie zakotvuje všeobecnú povinnosť predložiť alebo vydať vec dôležitú pre dokazovanie na výzvu orgánu činného v trestnom konaní alebo súdu — ide o primárny, dobrovoľný spôsob získania dôkazu, ktorý predchádza donucovaciemu odňatiu podľa § 90. Nevyhovenie výzve má následky (predovšetkým možnosť odňatia veci, prípadne aj poriadkovú pokutu podľa všeobecných ustanovení), o ktorých musí byť vyzvaná osoba vopred poučená.
 
 Odsek 2 chráni dôvernosť informácií podliehajúcich zákazu výsluchu (napríklad advokátske tajomstvo, spovedné tajomstvo) — povinnosť vydať vec sa na tieto prípady nevzťahuje, pokiaľ nedošlo k zákonom predpokladanému oslobodeniu od mlčanlivosti. Odsek 4 zavádza dôležitú väzbu na osobitnú úpravu digitálnych dôkazov (§ 91) — zákon uprednostňuje menej invazívny prístup k počítačovému údaju (sprístupnenie alebo kópia) pred fyzickým zaistením celého nosiča alebo systému, čo je prejavom zásady primeranosti pri zásahoch do informačných technológií, ktoré môžu obsahovať rozsiahle množstvo dát nesúvisiacich s trestným konaním.
+
+**Zápisnica o vydaní veci podľa vtedajšieho § 89 ods. 1.** V neskôr zrušenom rozsudku okresný súd opísal zápisnicu zo 4. novembra 2015. Zachytávala aj poučenie o možnosti odmietnuť vydanie pre nebezpečenstvo trestného stíhania, podpis vyzvanej osoby a prevzatie rovnopisu.
+
+*Okresný súd Galanta, rozsudok zo dňa 28. 6. 2017, [2T/78/2016](https://obcan.justice.sk/content/public/item/2e3b6904-dcd5-4364-be48-480cd284c8fa), ECLI:SK:OSGA:2017:2316010302.4.*
+
+**Okolnosti výzvy podľa § 89 v znení z roku 2015.** Krajský súd preskúmal námietku sledovania osoby. Z výpovedí policajtov a ďalších dôkazov také sledovanie nezistil. Pri posúdení vydania veci vychádzal zo zápisnice, podľa ktorej obžalovaný vec vydal po poučení o možnosti odmietnuť. Nález III. ÚS 37/2022 zrušil následné dovolacie uznesenie. Sťažnosť proti tomuto rozsudku Ústavný súd SR odmietol pre nedostatok právomoci (bod 28).
+
+*Krajský súd v Trnave, rozsudok zo dňa 2. 11. 2017, [5To/87/2017](https://obcan.justice.sk/content/public/item/ff285e87-30a3-45d8-b27b-37a8ff6893e5), ECLI:SK:KSTT:2017:2316010302.2.*
+
+**Ústna výzva podľa vtedajšieho § 89 ods. 1.** Najvyšší súd označil výzvu zo 4. novembra 2015 za ústne opatrenie, ktoré nevyžadovalo uznesenie. Pri závere o dobrovoľnosti porovnal zápisnice o zadržaní a vydaní veci. V druhej obvinený podpisom potvrdil poučenie o možnosti odmietnuť vydanie. **Ďalší vývoj.** Ústavný súd SR nálezom III. ÚS 37/2022 zrušil uznesenie pre chybu pri preskúmaní trestu. V bode 25 však akceptoval vybavenie námietok o zákonnosti dôkazov.
+
+*NS SR, uznesenie zo dňa 17. 2. 2021, [3Tdo/13/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=122895), ECLI:SK:NSSR:2021:2316010302.1.*
+
+**Dobrovoľné vydanie veci podľa vtedajšieho § 89 ods. 1.** Pri úkone zo 4. januára 2017 krajský súd odlíšil zisťovanie totožnosti od následnej výzvy na vydanie veci. Z podpísanej zápisnice zistil, že osoba bola poučená o zákaze nútenia aj o možnosti odmietnuť vydanie, ak by si ním mohla privodiť trestné stíhanie. Až po poučení veci dobrovoľne vydala. Ide o rozhodnutie podľa skoršieho číslovania ustanovenia.
+
+*Krajský súd v Bratislave, uznesenie zo dňa 15. 5. 2018, [4To/33/2018](https://obcan.justice.sk/content/public/item/1e078ece-2ebf-4b37-8807-5abbab5d1602), ECLI:SK:KSBA:2018:1517010244.1.*
 
 ### § 90 — Odňatie veci
 
@@ -562,6 +1002,10 @@ Odňatie veci je donucovacím nástrojom nastupujúcim pri nesplnení povinnosti
 Pri už zaistenom nosiči alebo systéme rozlišuje zákon dvojstupňový režim prístupu k uloženým dátam: primárne sa vyžaduje súhlas držiteľa alebo osoby s kontrolou nad zariadením (odsek 3, s vyvrátiteľnou domnienkou oprávnenosti tejto osoby udeliť súhlas), subsidiárne, ak súhlas nie je udelený, príkaz sudcu pre prípravné konanie na návrh prokurátora (odsek 4) — ide teda o systém analogický domovej prehliadke, kde dobrovoľný súhlas nahrádza potrebu súdneho príkazu, ale v prípade jeho absencie nastupuje súdna kontrola. Zaujímavá je poistka v odsekoch 6 a 7 — ak prístup neodhalí nič významné pre konanie, získaný údaj sa musí bez meškania zničiť a dotknutá osoba o tom musí byť informovaná, čo je konkrétny prejav zásady minimalizácie zásahu do súkromia a ochrany osobných údajov.
 
 Odsek 8 zjednodušuje postup, ak už samotný pôvodný príkaz na zaistenie nosiča výslovne pokrýva aj prístup k dátam na ňom uloženým — v takom prípade netreba osobitný súhlas ani nový príkaz. Odsek 9 napokon rieši situáciu, keď je pre samotný prístup potrebná súčinnosť tretej osoby s technickými znalosťami (napr. o šifrovaní alebo iných ochranných opatreniach) — táto povinnosť súčinnosti môže byť vyžiadaná, resp. pri súdnom príkaze priamo prikázaná.
+
+**Historická úprava vydania počítačových údajov.** Pri zázname z obecnej kamery z apríla 2013 Najvyšší súd rozlíšil verejný spôsob monitorovania a získanie záznamu pre trestné konanie. Za podklad jeho použitia označil príkaz okresnej prokuratúry na vydanie počítačových údajov podľa vtedajšieho § 90 ods. 1 písm. e).
+
+*NS SR, uznesenie zo dňa 7. 4. 2020, [4Tdo/81/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126907), ECLI:SK:NSSR:2020:8713010614.1.*
 
 ### § 91a — Uchovanie a odstránenie počítačového údaja alebo znemožnenie prístupu k počítačovému údaju
 

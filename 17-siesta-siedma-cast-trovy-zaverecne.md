@@ -32,6 +32,14 @@ Odseky 2 a 3 upravujú nárok ustanoveného obhajcu na odmenu a náhradu hotový
 
 Odseky 4 až 6 rozširujú analogický nárok na odmenu aj na zástupcu poškodeného z radov advokátov ustanoveného podľa § 47 ods. 6, avšak podľa civilnej advokátskej tarify, keďže ide o zastupovanie majetkového nároku poškodeného, nie obhajobu. Rozhodovacia právomoc je rozdelená medzi orgán činný v trestnom konaní, ktorého rozhodnutím sa vec právoplatne skončila (vrátane možnosti poverenia asistenta prokurátora), a v konaní pred súdom predsedu senátu alebo povereného vyššieho súdneho úradníka; proti rozhodnutiu je prípustná sťažnosť s odkladným účinkom, čo chráni oprávneného pred okamžitou vykonateľnosťou sporného výroku o odmene.
 
+**Úkony obhajcu a výhrady ku kvalite obhajoby.** Ústavný súd porovnal substitučné splnomocnenie so zápisnicami o účasti na úkonoch. Zohľadnil, že neskoršie výhrady súd riešil. Otázku úrovne obhajoby oddelil od rozhodovania o priznaní odmeny a náhrady ustanovenému obhajcovi podľa odsekov 2 a 3 (body 35 až 41).
+
+*Ústavný súd SR, uznesenie zo dňa 18. 12. 2025, [I. ÚS 613/2024](https://www.ustavnysud.sk/docDownload/d179ed61-b22d-4ea4-84a4-e7857f89326b).*
+
+**Predmet kontroly vyúčtovania.** Pri preskúmaní následnej povinnosti nahradiť štátu výdavky ústavný súd vysvetlil aj rozsah skoršieho rozhodovania o odmene. Súd pri ňom kontroluje správnosť účtovania jednotlivých položiek. Výhrady ku kvalite poskytnutých právnych služieb do tejto kontroly podľa odsekov 2 a 3 nepatria (body 12 až 14).
+
+*Ústavný súd SR, uznesenie zo dňa 27. 2. 2025, [III. ÚS 118/2025](https://www.ustavnysud.sk/docDownload/126dc0a2-1d88-483d-a296-f69da0b113fa).*
+
 ### § 554
 
 > **§ 554**
@@ -76,6 +84,10 @@ Toto ustanovenie zakotvuje obrátenie pravidla zo znášania trov štátom — p
 
 Odsek 4 rieši opačnú situáciu na strane poškodeného: ak sa v konaní ukáže, že ustanovenie zástupcu poškodeného z radov advokátov podľa § 47 ods. 6 nebolo odôvodnené (napr. poškodený mal dostatočné prostriedky, alebo zastúpenie nebolo potrebné vzhľadom na povahu veci), poškodený je povinný nahradiť štátu trovy spojené s uplatňovaním svojho nároku. Ide o poistku proti zneužívaniu bezplatného zastúpenia.
 
+**Povinnosť nahradiť trovy a určenie sumy.** Súd uložil právoplatne odsúdenému povinnosť nahradiť štátu trovy výkonu väzby za presne vymedzené obdobie. O ich výške mal následne rozhodnúť riaditeľ ústavu. V ďalšom výroku súd sám vyčíslil paušálnu sumu trov trestného konania na 320 eur.
+
+*Špecializovaný trestný súd, uznesenie zo dňa 8. 4. 2013, [3T/12/2012](https://obcan.justice.sk/content/public/item/f78f440e-b45f-4044-bbee-492dc5d2d266), ECLI:SK:SSPK:2013:9512100044.9.*
+
 ### § 556
 
 > **§ 556**
@@ -104,6 +116,10 @@ Toto ustanovenie chráni majetkové postavenie poškodeného, ktorý sa v adhéz
 
 Odsek 2 dáva súdu diskrečnú právomoc priznať poškodenému náhradu trov aj vtedy, keď jeho nárok na náhradu škody nebol priznaný vôbec, ak to odôvodňujú okolnosti prípadu (napríklad keď poškodený musel aktívne prispieť k objasneniu veci alebo bol nárok odkázaný na civilné konanie z procesných, nie vecných dôvodov). Ide o výnimku zo zásady úspechu, ktorá zohľadňuje špecifickú pozíciu poškodeného v trestnom konaní.
 
+**Trovy uplatnené ako škoda.** V bode 10 ústavný súd zachytil dôvod nevyhovenia odvolaniu poškodeného. Odvolací súd odlíšil trovy konania od škody priamo spôsobenej trestným činom. Náhrada procesných nákladov mala vlastný postup po právoplatnosti rozsudku.
+
+*Ústavný súd SR, uznesenie zo dňa 26. 5. 2022, [III. ÚS 302/2022](https://www.ustavnysud.sk/docDownload/881d9061-cce1-428d-94b8-6eefddd3c1cc).*
+
 ### § 558 — Rozhodovanie o povinnosti na náhradu trov trestného konania a o ich výške
 
 > **§ 558**
@@ -120,6 +136,14 @@ Ustanovenie centralizuje rozhodovaciu právomoc o výške a povinnosti náhrady 
 
 Odsek 2 ukladá procesnú povinnosť pred rozhodnutím o náhrade trov obhajoby (§ 555 ods. 1 písm. c) preskúmať, či obvinený nemá nárok na bezplatnú alebo zníženú obhajobu — táto kontrola chráni majetkovo slabšie osoby pred neprimeraným zaťažením povinnosťou hradiť trovy štátom ustanovenej obhajoby. Sťažnosť proti rozhodnutiu má odkladný účinok, čo je konzistentné s ostatnými ustanoveniami tejto hlavy.
 
+**Čas rozhodovania o trovách poškodeného.** Podľa rekapitulácie v bode 10 odvolací súd vychádzal z toho, že o povinnosti nahradiť poškodenému trovy aj o ich výške rozhoduje predseda senátu prvostupňového súdu po právoplatnosti rozsudku. Poškodený ich žiadal v rámci náhrady škody.
+
+*Ústavný súd SR, uznesenie zo dňa 26. 5. 2022, [III. ÚS 302/2022](https://www.ustavnysud.sk/docDownload/881d9061-cce1-428d-94b8-6eefddd3c1cc).*
+
+**Zisťovanie pomerov pri náhrade štátu.** Po vyplatení odmeny obhajcovi mal súd zistiť, či sú splnené podmienky bezplatnej obhajoby alebo obhajoby za zníženú odmenu. Hoci odsúdený neposkytol súčinnosť, súd preveril viaceré evidencie. Ústavný súd prijal takýto postup a odlíšil ho od hodnotenia kvality obhajoby (body 12 až 16).
+
+*Ústavný súd SR, uznesenie zo dňa 27. 2. 2025, [III. ÚS 118/2025](https://www.ustavnysud.sk/docDownload/126dc0a2-1d88-483d-a296-f69da0b113fa).*
+
 ### § 559
 
 > **§ 559**
@@ -131,6 +155,10 @@ Odsek 2 ukladá procesnú povinnosť pred rozhodnutím o náhrade trov obhajoby 
 Doplnkové ustanovenie rieši technickú otázku spôsobu úhrady paušálnych trov — pôvodne bola úhrada predpokladaná formou kolkových známok priamo pri úkone. Ak k takejto úhrade nedošlo, o povinnosti na náhradu paušálnej sumy rozhodne samostatným rozhodnutím predseda senátu súdu prvého stupňa alebo ním poverený vyšší súdny úradník, opäť až po právoplatnosti rozsudku. Ide o procesnú poistku zabezpečujúcu, že aj pri absencii bezhotovostnej platby kolkovými známkami zostáva vymožiteľnosť paušálnej náhrady trov zachovaná formálnym rozhodnutím.
 
 ---
+
+**Nezaplatená paušálna suma v roku 2013.** Súd vysvetlil, že o náhrade paušálnych trov rozhodol preto, lebo suma nebola zaplatená kolkovými známkami. Určil lehotu pätnásť dní a v poučení odlíšil neprípustnosť sťažnosti proti tomuto výroku od možnosti napadnúť výrok o trovách väzby.
+
+*Špecializovaný trestný súd, uznesenie zo dňa 8. 4. 2013, [3T/12/2012](https://obcan.justice.sk/content/public/item/f78f440e-b45f-4044-bbee-492dc5d2d266), ECLI:SK:SSPK:2013:9512100044.9.*
 
 ## Siedma časť — Spoločné, prechodné a záverečné ustanovenia
 
@@ -232,6 +260,14 @@ Odseky 3 a 4 zavádzajú tzv. perpetuatio fori pre už podané obžaloby — ak 
 
 Odsek 7 je najkomplexnejší: rieši plynutie lehôt väzby začatej pred účinnosťou zákona, vrátane osobitného prechodového pravidla, že lehota väzby v prípadoch, keď bola predĺžená nad rámec nových lehôt podľa § 76 ods. 6 alebo 7, sa skončí najneskôr do troch mesiacov od účinnosti zákona. Text tu odkazuje aj na „Trestný zákon“ (hmotnoprávny kódex, zákon č. 300/2005 Z. z.) ako kritérium určenia trestnej sadzby rozhodujúcej pre dĺžku väzby — ide o odkaz na iný zákon, nie o nadpis ani chybu v číslovaní.
 
+**Odvolanie proti rozsudku krajského súdu vydanému v roku 2005.** Najvyšší súd v apríli 2009 výslovne vychádzal z § 564 ods. 4. Odvolanie obžalovaného proti rozsudku krajského súdu ako súdu prvého stupňa prejednal podľa skoršieho Trestného poriadku. Zrušil iba výrok o treste odňatia slobody a spôsobe jeho výkonu a sám uložil trest na tri roky a šesť mesiacov. Výroky o vine a zákaze činnosti zostali nezmenené. Ustanovenie § 88, ktoré súd použil pri určení trestnej sadzby, patrilo do zákona č. 140/1961 Zb.
+
+*NS SR, rozsudok zo dňa 8. 4. 2009, [3 To 5/2007](https://www.nsud.sk/ws/opendata.php?getDecision&id=10269).*
+
+**Sťažnosť proti vráteniu veci na došetrenie v staršej veci.** Krajský súd konal v prvom stupni a vec vrátil prokurátorovi. Najvyšší súd s odkazom na odsek 4 preskúmal jeho uznesenie aj predchádzajúce konanie podľa skoršieho Trestného poriadku. Za rozhodujúcu považoval potrebu zistiť, kedy sa skončila obhajoba zvoleným obhajcom, a napraviť nedostatky obhajoby už v prípravnom konaní. Hoci prokurátorovi čiastočne prisvedčil v otázke možnosti upraviť opis skutku pri zachovaní jeho totožnosti, sťažnosť zamietol.
+
+*NS SR, uznesenie zo dňa 8. 7. 2009, [3 Tost 3/2008](https://www.nsud.sk/ws/opendata.php?getDecision&id=5857).*
+
 ### § 565
 
 > **§ 565**
@@ -257,6 +293,14 @@ Prechodné ustanovenie časovo ohraničuje pôsobnosť novej oznamovacej (notifi
 Ustanovenie rieši nahradenie starého mimoriadneho opravného prostriedku — sťažnosti pre porušenie zákona — novým dovolaním, ktoré nový Trestný poriadok zaviedol. Sťažnosti podané pred účinnosťou zákona sa dokončia podľa doterajšieho zákona (odsek 1). Odsek 2 poskytuje ešte trojmesačné prechodné okno (do 31. marca 2006) na podanie sťažnosti pre porušenie zákona vo veciach právoplatných do konca roka 2005, aby sa zachovala možnosť mimoriadneho zásahu aj krátko po výmene právnej úpravy, avšak vždy najneskôr do uplynutia pôvodnej zákonnej lehoty.
 
 Odsek 3 naopak vymedzuje časovú pôsobnosť nového dovolania — možno ho podať len proti rozhodnutiam, ktoré nadobudli právoplatnosť už po účinnosti nového zákona, čím sa vylučuje súbeh oboch mimoriadnych opravných prostriedkov nad tou istou vecou.
+
+**Rozhodnutie odvolacieho súdu v staršej trestnej veci.** Hoci odvolací súd postupoval podľa skoršieho Trestného poriadku č. 141/1961 Zb., Najvyšší súd pri posúdení prípustnosti dovolania proti právoplatnému rozsudku krajského súdu z 10. marca 2011 výslovne odkázal aj na odsek 3. Predmetom dovolania bol rozsudok, ktorým krajský súd vo vzťahu k obvinenému zmenil výrok o treste a zamietol jeho odvolanie.
+
+*NS SR, uznesenie zo dňa 8. 1. 2019, [4Tdo/13/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=133136), ECLI:SK:NSSR:2019:9015897685.1.*
+
+**Dovolanie po odvolacom konaní podľa skoršieho predpisu.** Krajský súd v roku 2019 zamietol odvolania podľa § 256 zákona č. 141/1961 Zb. Najvyšší súd pri rozhodovaní o dovolaní v roku 2020 vychádzal z § 377 v spojení s § 566 ods. 3. Pre použitie úpravy dovolania je podľa ods. 3 rozhodujúce, kedy napadnuté rozhodnutie nadobudlo právoplatnosť. Skutok pochádzal z roku 2002.
+
+*NS SR, uznesenie zo dňa 25. 8. 2020, [4Tdo/41/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=125455), ECLI:SK:NSSR:2020:4603899940.1.*
 
 ### § 567
 
@@ -423,6 +467,14 @@ Krátke ustanovenie zachováva kontinuitu personálnej príslušnosti prokuráto
 Toto je jedno z najrozsiahlejších prechodných ustanovení v tejto kapitole, reagujúce na rozsiahlu novelu účinnú od 1. septembra 2011, ktorá zasiahla najmä konanie o mimoriadnych opravných prostriedkoch (dovolanie) a výkon trestu. Základný princíp (odsek 1) zachováva účinky skorších úkonov, odsek 2 zachováva perpetuatio fori pre už začaté súdne konania s výnimkou vrátenia veci prokurátorovi alebo vzatia obžaloby späť po rozhodnom dátume — v takom prípade sa už postupuje podľa novej úpravy.
 
 Odseky 3 až 7 postupne fixujú viaceré čiastkové lehoty a podmienky dovolacieho konania (§ 362 ods. 1 o lehote na podanie dovolania po dozvedení sa o stíhaní, § 364 ods. 1 a 3, § 369 o podnete na dovolanie, § 370 o doručení rozhodnutia, § 371 o právoplatnosti) na ich znenie účinné do 31. augusta 2011, ak sa relevantná skutočnosť (dozvedenie sa, právoplatnosť, doručenie, podanie podnetu) udiala ešte pred novelou. Odsek 8 rieši dokončenie konania o výzve na zaplatenie peňažného trestu podľa doterajších predpisov, ak bola výzva doručená pred rozhodným dátumom, a odsek 9 analogicky zachováva pôvodné znenie § 415 ods. 1 pre návrhy na podmienečné prepustenie podané pred 1. septembrom 2011.
+
+**Doručenie pred 1. septembrom 2011.** Pri rozhodnutí doručenom v roku 2008 Najvyšší súd citoval pravidlo posledného doručenia podľa § 370 ods. 1. Prechodné ustanovenie v ods. 6 však odkazuje na znenie § 370 účinné do 31. augusta 2011. To upravovalo trojročnú lehotu v prospech obvineného v ods. 2 a posledné doručenie výslovne spomínalo pri ministrovi v ods. 3. Súd tento rozdiel v odôvodnení nevysvetlil.
+
+*NS SR, uznesenie zo dňa 11. 1. 2017, [3Tdo/62/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=65906).*
+
+**Čítanie odkazu na § 371 ods. 4 v uznesení zo septembra 2011.** Pri rozsudku krajského súdu z 30. novembra 2010 Najvyšší súd odkázal na § 371 ods. 4 pri posudzovaní vplyvu chyby na postavenie obvineného. Ide o číslovanie účinné do 31. augusta 2011. Od 1. septembra bola táto podmienka pre dôvod podľa odseku 1 písm. i) v odseku 5. Pre použitie skoršieho znenia § 371 je podľa § 567j ods. 7 rozhodujúca právoplatnosť napadnutého rozhodnutia pred 1. septembrom 2011. Samotné uznesenie prechodné ustanovenie výslovne nerozoberá.
+
+*NS SR, uznesenie zo dňa 14. 9. 2011, [3 Tdo 40/2011](https://www.nsud.sk/ws/opendata.php?getDecision&id=3718).*
 
 ### § 567k — Prechodné ustanovenie k úpravám účinným od 1. januára 2012
 

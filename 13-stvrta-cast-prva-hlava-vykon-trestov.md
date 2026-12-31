@@ -28,6 +28,14 @@ Odsek 4 počíta so súčinnosťou mimosúdnych subjektov — orgánov štátnej
 
 ---
 
+**Príslušnosť pri žiadosti o rozhodnutie o premlčaní výkonu trestu.** Ústavný súd pri skúmaní svojej právomoci vychádzal z § 406 ods. 2. Okresný súd Trnava odstúpil žiadosť o prepustenie a o rozhodnutie o premlčaní výkonu trestu súdu, ktorý vo veci rozhodol v prvom stupni. Proti zamietnutiu žiadosti odsúdený podal sťažnosť. V danom štádiu mohol ochranu poskytnúť krajský súd.
+
+*Ústavný súd SR, uznesenie zo dňa 12. 12. 2013, [II. ÚS 656/2013](https://www.ustavnysud.sk/docDownload/2a5689d3-c95a-4842-b1a0-b5aa4a203289).*
+
+**Príslušnosť pri započítaní.** Hoci výkon trestu nariadil najvyšší súd ako odvolací súd, rozhodnutie o započítaní patrilo súdu prvého stupňa. V bodoch 31 až 36 ústavný súd rozlíšil právomoc nariadiť výkon a právomoc rozhodnúť o započítaní väzby a trestu.
+
+*Ústavný súd SR, nález zo dňa 30. 9. 2021, [III. ÚS 435/2021](https://www.ustavnysud.sk/docDownload/cf9457c6-1b9d-4e67-94c3-577524744953).*
+
 ## Druhý diel — Výkon trestu odňatia slobody
 
 ### § 407 — Všeobecné ustanovenia o výkone trestu odňatia slobody
@@ -78,6 +86,14 @@ Osobitná ochrana sa poskytuje tehotným ženám a matkám novonarodených detí
 
 Odsek 5 zavádza samostatný informačný mechanizmus na ochranu poškodených a svedkov, ktorí požiadali o informovanie o prepustení alebo úteku odsúdeného (viazaný na § 46 ods. 8 a 9 a § 139) — ústav na výkon väzby, resp. neskôr ústav na výkon trestu, má povinnosť takéto osoby bez meškania informovať, čo posilňuje ich bezpečnostnú istotu najmä pri násilnej alebo sexuálnej trestnej činnosti.
 
+**Poradie úkonov pred dodaním do výkonu trestu.** Pri päťročnom treste Ústavný súd SR preveril aj časový vzťah príkazu k rozhodnutiu o žiadosti o odklad. Sťažnosť odsúdeného proti zamietnutiu žiadosti Najvyšší súd zamietol 27. marca 2019. Príkaz vydal špecializovaný súd nasledujúci deň. V tomto postupe súd nezistil porušenie odkladného účinku sťažnosti (body 2 a 17 až 19).
+
+*Ústavný súd SR, uznesenie zo dňa 10. 9. 2019, [I. ÚS 366/2019](https://www.ustavnysud.sk/docDownload/697420af-e6b2-45d7-ae01-f0d44411a698).*
+
+**Údaje v nariadení výkonu trestu.** Odvolací súd označil dobu už vykonaného trestu, pri započítaní väzby však použil krížiky bez časových údajov. Ústavný súd v bode 41 označil takéto vyznačenie za zavádzajúce aj pri zohľadnení právomoci prvostupňového súdu rozhodnúť o započítaní.
+
+*Ústavný súd SR, nález zo dňa 30. 9. 2021, [III. ÚS 435/2021](https://www.ustavnysud.sk/docDownload/cf9457c6-1b9d-4e67-94c3-577524744953).*
+
 ### § 409 — Odklad výkonu trestu zo zdravotných dôvodov a pri tehotenstve
 
 > **§ 409**
@@ -103,6 +119,14 @@ Odklad zo zdravotných dôvodov je viazaný na formalizovanú žiadosť s lekár
 Odklad pri tehotenstve a materstve má naproti tomu presne stanovenú dĺžku (tri roky po pôrode) a je nárokový, nie diskrečný — predseda senátu ho „odloží", nie „môže odložiť". Obom typom odkladu (odseky 2 a 3) je spoločné, že proti rozhodnutiu je prípustná sťažnosť s odkladným účinkom, čo je logické, keďže ide o rozhodnutia zasahujúce priamo do osobnej slobody.
 
 Zneužitie odkladu alebo obava z úteku vedie k jeho odvolaniu uznesením predsedu senátu. Osobitne pri tehotných ženách a matkách zákon umožňuje (nie ukladá) nahradiť výkon trestu odňatia slobody miernejším trestom domáceho väzenia alebo peňažným trestom podľa § 412 ods. 5 — táto väzba na ustanovenie o prerušení výkonu trestu ukazuje, že zákonodarca zaobchádza s odkladom (pred nástupom) a prerušením (počas výkonu) obdobne, pokiaľ ide o následnú substitúciu trestu. Ak odsúdená takto nahradený trest domáceho väzenia porušuje, súd nariadi výkon pôvodného trestu odňatia slobody s prípustnou sťažnosťou s odkladným účinkom.
+
+**Samostatné konanie o odklade výkonu trestu.** V čase rozhodovania o dovolaní sa ešte konalo o žiadosti podľa odseku 2. Najvyšší súd túto okolnosť uviedol pri úvahe o odklade podľa § 380 ods. 4. O výsledku samotnej žiadosti podľa § 409 v uznesení nerozhodol.
+
+*NS SR, uznesenie zo dňa 2. 12. 2015, [3Tdo/14/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=161017), ECLI:SK:NSSR:2015:4412010455.1.*
+
+**Odkladný účinok a podanie obhajkyne.** Sťažovateľ poukazoval na neskoršie podanie svojej obhajkyne. Ústavný súd SR vychádzal z toho, že sťažnosť podal už sám odsúdený ako oprávnená osoba a že o nej bolo rozhodnuté pred vydaním príkazu na dodanie do výkonu trestu. Sťažovateľ neuviedol okolnosti, ktoré by mu bránili v porade pred podaním vlastnej sťažnosti. Ústavnú sťažnosť súd odmietol ako zjavne neopodstatnenú (body 13 a 17 až 19).
+
+*Ústavný súd SR, uznesenie zo dňa 10. 9. 2019, [I. ÚS 366/2019](https://www.ustavnysud.sk/docDownload/697420af-e6b2-45d7-ae01-f0d44411a698).*
 
 ### § 410 — Odklad výkonu trestu z dôležitých dôvodov
 
@@ -190,6 +214,10 @@ Na rozdiel od odkladu a prerušenia, ktoré len posúvajú alebo pozastavujú v�
 
 Druhý dôvod, nevyliečiteľná životu nebezpečná choroba, a tretí dôvod, neprechodná duševná porucha, pre ktorú výkon trestu neplní účel (s možnosťou súbežného uloženia ochranného liečenia na návrh riaditeľa ústavu), sú v právomoci súdu, nie ministra. Spoločným znakom oboch je, že proti uzneseniu je prípustná sťažnosť s odkladným účinkom — na rozdiel od odseku 1, kde sa o sťažnosti proti rozhodnutiu ministra vôbec nehovorí, keďže ide o rozhodnutie mimo súdnej sústavy.
 
+**Hranice analógie pri žiadosti o prepustenie.** Podľa časti I uznesenia ústavného súdu okresný súd použil § 413 ods. 2 analogicky, keďže pre žiadosť založenú na premlčaní výkonu trestu nenašiel osobitný procesný postup. Krajský súd uznesenie zrušil a žiadosť sám zamietol podľa § 406 ods. 2 Trestného poriadku a § 90 ods. 3 Trestného zákona. Ústavný súd časť sťažnosti proti okresnému súdu odmietol pre nedostatok právomoci. Analógiu teda nemožno vydávať za postup schválený ústavným súdom.
+
+*Ústavný súd SR, uznesenie zo dňa 23. 4. 2015, [II. ÚS 266/2015](https://www.ustavnysud.sk/docDownload/f778ea15-5ea5-470f-b9b2-182c58cac389).*
+
 ### § 414 — Započítanie väzby a trestu
 
 > **§ 414**
@@ -207,6 +235,18 @@ Druhý dôvod, nevyliečiteľná životu nebezpečná choroba, a tretí dôvod, 
 Predseda senátu uznesením formálne rozhoduje o zápočte väzby do trestu odňatia slobody, pričom rozhodujúcim je stav ku dňu nariadenia výkonu trestu a počiatočný okamih obmedzenia osobnej slobody obvineného — nie deň väzobného rozhodnutia, ale skutočný moment zadržania či iného obmedzenia slobody. Ide o technické, ale právne významné ustanovenie, keďže od neho závisí reálna dĺžka trestu, ktorý má odsúdený ešte vykonať.
 
 Osobitný mechanizmus rieši sankčnú situáciu, keď si odsúdený úmyselne spôsobil ujmu na zdraví, aby dosiahol prerušenie výkonu trestu na účel liečebnej starostlivosti mimo ústavu — na návrh prokurátora môže súd rozhodnúť, že takýto čas sa do výkonu trestu nezapočíta, čím sa odsúdenému fakticky predlžuje reálna doba, ktorú musí vo výkone trestu stráviť. Rozhoduje sa na verejnom zasadnutí, teda formálnejším postupom než pri bežnom zápočte podľa odseku 1, a sťažnosť proti takémuto uzneseniu má odkladný účinok — na rozdiel od bežnej sťažnosti podľa odseku 2, kde sa odkladný účinok neuvádza.
+
+**Preskúmanie uznesenia o započítaní väzby (§ 414 ods. 1 a 2).** Najvyšší súd pri preskúmaní prvého výroku uznesenia predsedu senátu porovnal rozhodnutia o väzbe a jej predlžovaní s činmi, za ktoré bol uložený úhrnný trest. Zo spisu mal za preukázanú ich zhodu aj trvanie väzby od 25. septembra 2012 do 12. septembra 2017. Započítanie do úhrnného trestu preto považoval za správne. Otázku náhrady trov väzby preskúmal osobitne pri druhom výroku. Sťažnosť zamietol.
+
+*NS SR, uznesenie zo dňa 3. 12. 2018, [2Tost/45/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=82683), ECLI:SK:NSSR:2018:9514100138.6.*
+
+**Vymedzenie započítaného obdobia.** Súd v samostatnom uznesení vychádzal z nepretržitého obmedzenia osobnej slobody od 8. októbra 2010 až do nástupu výkonu trestu 30. januára 2013. V poučení odlíšil prípustnosť sťažnosti proti započítaniu od jej účinku. Uviedol, že táto sťažnosť nemá odkladný účinok.
+
+*Špecializovaný trestný súd, uznesenie zo dňa 8. 4. 2013, [3T/12/2012](https://obcan.justice.sk/content/public/item/f78f440e-b45f-4044-bbee-492dc5d2d266), ECLI:SK:SSPK:2013:9512100044.9.*
+
+**Dodatočné rozhodnutie o započítaní.** V bodoch 35 až 36 a 43 ústavný súd odlíšil započítanie už vykonaného trestu od započítania zadržania. O druhom rozhodol súd prvého stupňa až počas konania pred ústavným súdom. Keďže odsúdený trest už vykonal, príkaz súdu konať by bol neúčelný.
+
+*Ústavný súd SR, nález zo dňa 30. 9. 2021, [III. ÚS 435/2021](https://www.ustavnysud.sk/docDownload/cf9457c6-1b9d-4e67-94c3-577524744953).*
 
 ### § 414a — Premena zvyšku trestu odňatia slobody na trest domáceho väzenia
 
@@ -256,6 +296,18 @@ Osobou odsúdenou za zločin po výkone polovice trestu (teda pri skoršom podmi
 
 Osobitná previazanosť s ochranným liečením (odsek 4, odkaz na § 446a) rieši situáciu, keď má byť popri treste vykonané aj ochranné liečenie, ktoré sa doposiaľ nezačalo — súd musí súčasne s prepustením rozhodnúť aj o jeho ďalšom osude. Zákonná 60-dňová lehota na rozhodnutie o návrhu a povinnosť predsedu senátu bezodkladne vydať príkaz na prepustenie po právoplatnosti zabezpečujú, že odsúdený nezostáva vo výkone trestu dlhšie, než je nevyhnutné.
 
+**Rozhodnutie o návrhu odsúdeného.** Po zrušení uznesenia krajského súdu Najvyšší súd vo výroku spojil odsek 1 s § 66 ods. 1 a § 67 ods. 1 Trestného zákona. Návrh posúdil aj po zistení, že požadovanú dobu odsúdený vykonal. O zamietnutí rozhodlo hodnotenie správania odsúdeného a jeho vyhliadok po prepustení.
+
+*NS SR, uznesenie zo dňa 6. 11. 2019, [3Urtos/8/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128715), ECLI:SK:NSSR:2019:7019200456.1.*
+
+**Uplynutie lehoty na rozhodnutie o podmienečnom prepustení.** Podľa ÚS lehota uplynula 28. júla 2015 a okresný súd rozhodol 8. septembra. ÚS skúmal konkrétne príčiny nečinnosti. Súd napokon rozhodol aj bez všetkých vyžiadaných spisov a dovolenkové obdobie prieťahy neospravedlnilo. ÚS vyslovil porušenie čl. 48 ods. 2 ústavy.
+
+*Ústavný súd SR, nález zo dňa 7. 8. 2018, [III. ÚS 583/2017](https://www.ustavnysud.sk/docDownload/b1a91065-38a0-4565-93d5-2eb3a7261878).*
+
+**Prekročenie lehoty na rozhodnutie.** Krajský súd uznal výhradu k dĺžke rozhodovania. V bode 34 ústavný súd akceptoval aj jeho záver, že samotné nedodržanie poriadkovej lehoty neodôvodňuje vyhovenie žiadosti o podmienečné prepustenie. Splnenie materiálnych podmienok súdy skúmali samostatne.
+
+*Ústavný súd SR, uznesenie zo dňa 15. 4. 2021, [III. ÚS 263/2021](https://www.ustavnysud.sk/docDownload/e4b89e63-2a88-44fb-bc75-a9e39351c9e8).*
+
 ### § 416 — Osvedčenie podmienečne prepusteného a skončenie kontroly technickými prostriedkami
 
 > **§ 416**
@@ -269,6 +321,10 @@ Osobitná previazanosť s ochranným liečením (odsek 4, odkaz na § 446a) rie�
 Po uplynutí skúšobnej doby nastupuje druhé rozhodovanie súdu — či sa podmienečne prepustený osvedčil (a trest sa tak považuje za vykonaný), alebo či sa nariadi výkon zvyšku pôvodného trestu. Rovnako ako pri samotnom prepustení môže priaznivé rozhodnutie o osvedčení urobiť zjednodušene predseda senátu so súhlasom prokurátora, bez potreby zvolávať senát na verejné zasadnutie.
 
 Odsek 2 rieši osobitnú situáciu podmienečného prepustenia spojeného s kontrolou technickými prostriedkami (elektronický monitoring) — jej skončenie je samostatným rozhodnutím súdu na verejnom zasadnutí, oddeleným od rozhodnutia o osvedčení. Zamietnutý návrh na skončenie takejto kontroly možno opakovať po šiestich mesiacoch, s rovnakou výnimkou pre predčasne podaný návrh ako pri § 415 ods. 1 — legislatívna technika teda dôsledne rozlišuje medzi meritórnym zamietnutím a zamietnutím pre predčasnosť.
+
+**Príprava zasadnutia a jeho priebeh.** Najvyšší súd prijal záver, že krajský súd správne určil termín verejného zasadnutia a zadovážil potrebné podklady. Chyba nastala pri ich prejednaní bez predvolaného odsúdeného. Po zrušení uznesenia mal krajský súd vytvoriť priestor na jeho účasť a znovu posúdiť, či sa v skúšobnej dobe osvedčil.
+
+*NS SR, uznesenie zo dňa 24. 10. 2018, [3Urtos/8/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=134298), ECLI:SK:NSSR:2018:9018200101.1.*
 
 ### § 417 — Príslušnosť a procesné záruky pri podmienečnom prepustení
 
@@ -285,11 +341,17 @@ Odsek 2 rieši osobitnú situáciu podmienečného prepustenia spojeného s kont
 - <a name="jud-sk-147550"></a>*NS SR* [6Urtos/2/2017](https://www.nsud.sk/data/att/c6c/577199.5843fa.pdf#page=3) — 2017-04-05, PDF, s. 3 · [karta rozhodnutia](judikatura/NS-SR-6Urtos-2-2017.md) · Historická citácia, [znenie ku dňu rozhodnutia](https://static.slov-lex.sk/static/SK/ZZ/2005/301/20170101.html#paragraf-417) sa líši od znenia v komentári.
   > „V zmysle § 417 ods. 2 Tr. por. pred rozhodnutím o podmienečnom prepustení musí byť odsúdený vyslúchnutý.“
 
+  **Výsluch odsúdeného v posudzovanej veci.** Najvyšší súd uviedol, že odsúdeného vypočul senát krajského súdu na verejných zasadnutiach a oboznámil ho s podkladmi. Sťažnosť proti zamietnutiu žiadosti o podmienečné prepustenie zamietol. Citovaná veta opisuje všeobecné pravidlo. V znení § 417 ods. 2 ku dňu rozhodnutia sa výnimka viazala na postup podľa § 415 ods. 2. V znení komentára z 18. augusta 2026 ide o odkaz na § 415 ods. 3. [S. 3–4](https://www.nsud.sk/data/att/c6c/577199.5843fa.pdf#page=3) [Slov-Lex k 1. 2. 2017](https://www.slov-lex.sk/static/SK/ZZ/2005/301/20170101.html)
+
 **Výklad:**
 
 Miestna príslušnosť sa opäť riadi princípom blízkosti k výkonu trestu — o samotnom prepustení rozhoduje súd v obvode výkonu trestu, o následnom osvedčení rozhoduje ten istý súd, ktorý prepustenie nariadil, čím sa zachováva kontinuita rozhodovania v rukách jedného súdu počas celej skúšobnej doby.
 
 Osobný výsluch odsúdeného je pravidlom, ktoré odpadá len pri zjednodušenom postupe podľa § 415 ods. 3 (rozhodnutie predsedu senátu so súhlasom prokurátora na návrh riaditeľa ústavu) — logicky, keďže tento postup sa vôbec nekoná formou verejného zasadnutia. Pri tomto zjednodušenom postupe je sťažnosť obmedzená len na výrok o dĺžke skúšobnej doby, čo naznačuje, že o samotnom prepustení (priaznivom pre odsúdeného) sa nemá zmysel sťažovať, no dĺžka skúšobnej doby môže byť sporná. Pri ostatných (štandardných) rozhodnutiach podľa § 415 a § 416 je prípustná plnohodnotná sťažnosť s odkladným účinkom, čo chráni pred okamžitým výkonom zvyšku trestu ešte pred jej vybavením.
+
+**Premiestnenie po podaní žiadosti.** V bodoch 37 až 39 ústavný súd pripustil, že postúpenie žiadosti môže predĺžiť rozhodovanie. Výklad ods. 1 však akceptoval. O žiadosti napokon rozhodol súd, v ktorého obvode odsúdený v čase rozhodovania vykonával trest.
+
+*Ústavný súd SR, uznesenie zo dňa 15. 4. 2021, [III. ÚS 263/2021](https://www.ustavnysud.sk/docDownload/e4b89e63-2a88-44fb-bc75-a9e39351c9e8).*
 
 ### § 418 — Sledovanie správania odsúdeného pri probačnom dohľade
 
@@ -304,6 +366,10 @@ Osobný výsluch odsúdeného je pravidlom, ktoré odpadá len pri zjednodušeno
 Ustanovenie zakladá aktívnu dohliadaciu povinnosť súdu voči osobám s podmienečne odloženým trestom odňatia slobody s probačným dohľadom — nejde teda o pasívne čakanie na uplynutie skúšobnej doby, ale o priebežné zisťovanie plnenia uložených povinností a obmedzení prostredníctvom dožiadaní na obce, orgány štátnej správy, záujmové združenia a zamestnávateľa.
 
 Pred meritórnym rozhodnutím (o osvedčení alebo nariadení výkonu trestu) musí súd vždy zabezpečiť aktuálny odpis registra trestov, informáciu o prípadnom prebiehajúcom trestnom stíhaní a informáciu o priestupkovej bezúhonnosti počas skúšobnej doby — ide o komplexné preverenie, ktoré má zaručiť, že rozhodnutie o osvedčení sa neopiera len o formálne plynutie času, ale o skutočné správanie odsúdeného. Faktický výkon tejto zisťovacej činnosti deleguje predseda senátu na probačného a mediačného úradníka, ktorý tak plní úlohu výkonného orgánu súdu v tejto agende.
+
+**Rozsah zisťovania počas skúšobnej doby.** Pri hodnotení námietky nedostatočne zisteného skutkového stavu najvyšší súd preskúmal postup súdu aj probačného úradníka. Počas dvoch rokov opakovane zisťovali pobyt odsúdeného. Ani postúpenie výkonu dohľadu na jeho žiadosť neviedlo ku kontaktu. Vzhľadom na tieto kroky a utajovanie pobytu súd nepovažoval požiadavku ďalšieho zisťovania za opodstatnenú.
+
+*NS SR, uznesenie zo dňa 12. 4. 2017, [3Tost/47/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=67114).*
 
 ### § 419 — Rozhodnutie o osvedčení v skúšobnej dobe
 
@@ -322,6 +388,22 @@ Pred meritórnym rozhodnutím (o osvedčení alebo nariadení výkonu trestu) mu
 Rozhodovanie o osvedčení v skúšobnej dobe pri podmienečnom treste s probačným dohľadom kopíruje logiku § 416 pri podmienečnom prepustení — základnou formou je verejné zasadnutie, priaznivé rozhodnutie o osvedčení môže zjednodušene urobiť predseda senátu so súhlasom prokurátora. Súd môže namiesto definitívneho rozhodnutia zvoliť aj strednú cestu — predĺženie skúšobnej doby, ak správanie odsúdeného nie je jednoznačne pozitívne ani negatívne.
 
 Ak súd rozhodne o neosvedčení, nejde len o formálne nariadenie výkonu trestu — súd musí súčasne rozhodnúť aj o zaradení odsúdeného do konkrétneho typu ústavu a ďalej postupovať podľa § 408 (nariadenie výkonu trestu vrátane prípadného zadržania), čím sa proces neosvedčeného podmienečne odsúdeného plynulo napája na štandardný mechanizmus nástupu do výkonu nepodmienečného trestu. Sťažnosť proti uzneseniu o neosvedčení (či osvedčení) má odkladný účinok, čo bráni okamžitému výkonu trestu pred jej vybavením.
+
+**Procesný základ rozhodnutia o osvedčení sa.** Najvyšší súd vytkol prvostupňovému súdu, že vo výroku chýbal odkaz na § 419 ods. 1. Hmotnoprávne podmienky sa pri uloženom probačnom dohľade skúmali podľa § 52 ods. 1 Trestného zákona. Procesný postup súd odlíšil aj poukazom na § 419 ods. 2, ktorý proti uzneseniu pripúšťa sťažnosť s odkladným účinkom.
+
+*NS SR, uznesenie zo dňa 23. 5. 2018, [3Tost/15/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=78193), ECLI:SK:NSSR:2018:9514100054.1.*
+
+**Súhlas prokurátora pred rozhodnutím o osvedčení.** Pri rozhodnutí predsedu senátu podľa odseku 3 bez verejného zasadnutia Najvyšší súd preveril, či si súd vyžiadal súhlas príslušného prokurátora. Zo spisu aj z vyjadrenia vyššieho súdneho úradníka vyplynulo, že uznesenie bolo pripravené na podpis bez tohto súhlasu. Najvyšší súd uznesenie zrušil.
+
+*NS SR, rozsudok zo dňa 8. 9. 2020, [4Tdo/65/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=123658), ECLI:SK:NSSR:2020:7115010035.1.*
+
+**Rozdiel medzi sťažnosťou a dovolaním vo vykonávacom konaní.** Proti uzneseniu podľa § 419 ods. 1 pripúšťal odsek 2 sťažnosť s odkladným účinkom. V opísanej veci krajský súd uznesenie okresného súdu zrušil a sám rozhodol o neosvedčení sa, výkone trestu aj zaradení do ústavu. Možnosť napadnúť prvostupňové uznesenie sťažnosťou sa nepreniesla na dovolanie obvineného proti novému uzneseniu. Najvyšší súd pri ňom uplatnil osobitnú úpravu § 371 ods. 2.
+
+*NS SR, uznesenie zo dňa 5. 5. 2021, [3Tdo/31/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=175652), ECLI:SK:NSSR:2021:3214010130.1.*
+
+**Súhlas prokurátora pri rozhodnutí o osvedčení.** Po uplynutí skúšobnej doby predsedníčka senátu posúdila správanie odsúdeného a splnenie uloženej povinnosti. So súhlasom prokurátora rozhodla podľa ods. 3 o osvedčení. Uznesenie sa týka kladného rozhodnutia o osvedčení, jeho postup nemožno preniesť na nariadenie výkonu trestu.
+
+*Okresný súd Pezinok, uznesenie zo dňa 16. 12. 2019, [2T/195/2013](https://obcan.justice.sk/content/public/item/cac2b6e7-7e15-410c-a979-0a11c29bcb64), ECLI:SK:OSPK:2019:1713010729.9.*
 
 ### § 420 — Výkon podmienečného trestu odňatia slobody bez probačného dohľadu
 
@@ -386,6 +468,10 @@ Zaistenie majetku je preventívnym opatrením, ktoré predchádza samotnému vý
 Rozsah možného zaistenia zákon prepája s viacerými inými ustanoveniami upravujúcimi zaistenie majetku a vecí všeobecne (§ 50, § 89a, § 90, § 94 až 96g, § 98a), čo naznačuje, že ide o technicky a procesne náročný inštitút zdieľajúci spoločný právny rámec so zaisťovaním výnosov z trestnej činnosti a inými majetkovými zaisťovacími opatreniami. Po vyhlásení konkurzu na majetok obvineného sa výkon trestu prepadnutia majetku podriaďuje konkurznému konaniu a samotné zaistenie zaniká prevzatím majetku správcom konkurznej podstaty — konkurzné konanie tak preberá funkciu, ktorú predtým plnilo trestnoprocesné zaistenie.
 
 Dotknutá osoba má právo žiadať o zrušenie alebo obmedzenie zaistenia, o čom musí byť bezodkladne rozhodnuté; zamietnutú žiadosť (bez nových dôvodov) možno opakovať až po 30 dňoch od právoplatnosti predchádzajúceho rozhodnutia, inak sa o nej nekoná — ide o obdobnú procesnú poistku proti opakovaným bezdôvodným žiadostiam, akú poznáme aj z iných zaisťovacích inštitútov Trestného poriadku. Proti obom typom rozhodnutí (o zaistení aj o žiadosti o zrušenie či obmedzenie zaistenia) je prípustná sťažnosť.
+
+**Procesná povaha zaistenia.** Generálny prokurátor namietal, že súd nerozhodol o zaistení majetku. Najvyšší súd vysvetlil, že odsek 1 je procesným ustanovením. Táto výhrada preto nespadala pod nesprávne použitie iného hmotnoprávneho ustanovenia podľa § 371 ods. 1 písm. i). Rozsudok krajského súdu zrušil pre iné pochybenia, konkrétne pre porušenie § 39 ods. 1 a ods. 3 písm. d) a § 51 ods. 4 písm. d) Trestného zákona.
+
+*NS SR, rozsudok z 8. 12. 2020, [2Tdo/45/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123249), ECLI:SK:NSSR:2020:4118010409.1, výroky I až IV a odpoveď na námietku nezaistenia majetku.*
 
 ### § 426 — Rozsah a účinky zaistenia majetku
 
@@ -458,6 +544,10 @@ Osobitné upovedomenie služobného orgánu pri odsúdenom vojakovi reflektuje �
 Odsúdenému sa na návrh a z dôležitých dôvodov ponúkajú dve alternatívne úľavy — buď odklad splatnosti peňažného trestu až o tri mesiace, alebo povolenie splátkového kalendára s maximálnou dĺžkou jeden rok (pri vyšších sumách presahujúcich 16 590 eur až dva roky) od právoplatnosti rozsudku. Vyššia hraničná suma pre dvojročnú splátkovú lehotu reflektuje reálnu ekonomickú náročnosť splatenia vysokého peňažného trestu v kratšom čase.
 
 Symetricky k iným úľavovým inštitútom tejto hlavy (odklad a prerušenie výkonu trestu odňatia slobody) je aj tu upravené odvolanie povoleného odkladu alebo splátok, ak zaniknú dôvody, pre ktoré boli povolené, alebo ak odsúdený bez závažného dôvodu splátky nedodržiava — ide o kontrolný mechanizmus proti zneužívaniu poskytnutej úľavy.
+
+**Odklad výkonu ako neistá ochrana.** V časti II.C druhý senát vysvetlil, prečo možnosť požiadať o odklad nestačí na zachovanie prístupu k dovolaniu. Podľa vtedajšieho odseku 1 písm. a) predseda senátu nemusel návrhu vyhovieť. Aj povolený odklad mohol trvať najviac tri mesiace od právoplatnosti rozsudku a jeho koniec sa neviazal na rozhodnutie o dovolaní.
+
+*Ústavný súd SR, uznesenie zo dňa 18. 3. 2015, [PLz. ÚS 4/2015](https://www.ustavnysud.sk/docDownload/04c928b6-cab7-4f82-b5d3-814eb34e4476).*
 
 ### § 432 — Upustenie od výkonu peňažného trestu a náhradný trest
 
@@ -731,7 +821,7 @@ Náklady sú rozdelené podľa ich povahy — vnútroštátne náklady spojené 
 >
 > *(4) Ak súd rozhodol o podmienečnom upustení od zvyšku trestu zákazu účasti na verejných podujatiach vzťahujúci sa na športové podujatie, predseda senátu o tejto skutočnosti bez meškania upovedomí správcu informačného systému o bezpečnosti na športových podujatiach podľa osobitného zákona v rozsahu informácií podľa osobitného zákona.*
 >
-> *(5) Na konanie o podmienečnom upustení od výkonu zvyšku trestu zákazu účasti na verejnom podujatí, ako aj na konanie o nariadení výkonu zvyšku tohto trestu sa primerane použijú ustanovenia § 415 až 417.*
+> *(5) Na konanie o podmienečnom upustení od výkonu zvyšku trestu zákazu účasti na verejnom podujatí, ako aj na konanie o nariadení výkonu zvyšku tohto trestu sa primerane použijú ustanovenia § 415 až 417. Príslušným na vydanie rozhodnutí je súd, ktorý vo veci konal v prvom stupni.*
 
 **Výklad:**
 

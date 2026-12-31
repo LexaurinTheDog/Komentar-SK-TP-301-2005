@@ -54,6 +54,146 @@ Odsek 4 upravuje tzv. právo na vyrozumenie blízkej osoby a právo na telefonic
 
 Odseky 5 až 7 upravujú poučovaciu povinnosť orgánov činných v trestnom konaní a súdu — poučenie musí byť nielen formálne oznámené, ale aj zrozumiteľne vysvetlené, pri zadržaní/zatknutí písomne odovzdané (tzv. „letter of rights") a v prípade mladistvého sa musí vzťahovať aj na zákonného zástupcu. Osobitný význam má povinnosť poučiť o adrese na doručovanie a dôsledkoch jej nezmenenia — nesplnenie tejto povinnosti obvineným môže viesť ku konaniu v jeho neprítomnosti (fikcia doručenia), čo je významný procesný dôsledok zasahujúci do práva na obhajobu, ak si ho obvinený neuvedomí.
 
+**Právo navrhnúť dôkaz a reakcia súdu.** Najvyšší súd zahrnul do práva na obhajobu aj možnosť navrhovať dôkazy osobne alebo prostredníctvom obhajcu. Pri návrhu na overenie rezervácií skúmal, či sa ním prvostupňový súd zaoberal a vysvetlil dôvod odmietnutia. Keďže tak urobil na pojednávaní aj v rozhodnutí a vec posúdil aj odvolací súd, zásadné porušenie práva na obhajobu nezistil.
+
+*NS SR, uznesenie zo dňa 14. 11. 2017, [3Tdo/36/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=142065), ECLI:SK:NSSR:2017:1216010430.1.*
+
+**Možnosť využiť procesné právo po obnove.** Najvyšší súd spojil poučovaciu povinnosť podľa odseku 4 s tým, či obvinený mohol reálne uplatniť svoje práva. Keď zostala v platnosti dohoda o vine a znovu sa rozhodovalo o treste, súd mal zistiť záujem strán o dohodu. Opomenutie malo pre obvineného zásadný význam vzhľadom na možný dopad na výšku trestu.
+
+*NS SR, rozsudok zo dňa 17. 3. 2015, [2Tdo/9/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=165938), ECLI:SK:NSSR:2015:5912010216.1.*
+
+**Ako súd preveril tvrdenie o opomenutom návrhu.** Obvinený v dovolaní tvrdil, že navrhol rekonštrukciu. Najvyšší súd preveril, ako obvinený a jeho obhajoba reagovali na výzvy okresného a krajského súdu. Návrh v spise nenašiel. Pri hodnotení namietaného zásahu do obhajoby tak vychádzal z konkrétnych procesných úkonov strán.
+
+*NS SR, uznesenie zo dňa 22. 5. 2018, [4Tdo/13/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=137683), ECLI:SK:NSSR:2018:4015898712.1.*
+
+**Priestor na vyjadrenie k odvolaniu a dôkazom.** Najvyšší súd porovnal tvrdenie obvineného o odňatí možnosti vyjadriť sa s priebehom verejného zasadnutia zachyteným v zápisnici. Obvinený sa vyjadril k odvolaniu aj doplnenému dokazovaniu, predložil písomné vyjadrenie a predniesol konečný návrh. Porušenie práva podľa odseku 1 súd nezistil.
+
+*NS SR, uznesenie zo dňa 26. 9. 2017, [4Tdo/77/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=143492), ECLI:SK:NSSR:2017:4110010188.1.*
+
+**Osobná účasť pri preverovaní rozporov.** Pri čítaní výpovedí spred vznesenia obvinenia, ktoré sa podstatne líšili od neskorších výpovedí, musel mať obžalovaný reálnu možnosť svedkom klásť otázky a namietať obsah zápisníc. V tejto veci samotná prítomnosť obhajcu nepostačovala, keďže súd použil sporné výpovede ako rozhodujúci podklad viny.
+
+*NS SR, rozsudok zo dňa 22. 11. 2012, [5 Tdo 54/2012](https://www.nsud.sk/ws/opendata.php?getDecision&id=25822).*
+
+**Reálna možnosť vykonávať obhajobu.** Pri námietke, že odvolací súd nereagoval na argumenty obvineného, Najvyšší súd skúmal podmienky na výkon procesných práv. Zo spisu zistil, že obvinený bol upovedomený o úkonoch, mohol sa zúčastniť pojednávaní, navrhovať doplnenie dokazovania a vyjadriť sa k dôkazom.
+
+*NS SR, uznesenie zo dňa 31. 12. 2020, [5Tdo/76/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123031), ECLI:SK:NSSR:2020:4118212587.1.*
+
+**Rozhodnutie obvineného obhajovať sa sám.** Pri posudzovanom výsluchu nešlo podľa najvyššieho súdu o povinnú obhajobu. Obvinený po poučení uviedol, že si obhajcu zatiaľ nevolí. Súd prihliadol aj na možnosť oboch obvinených spochybniť dôkazy neskôr v konaní pred súdom prostredníctvom obhajcov.
+
+*NS SR, uznesenie zo dňa 22. 5. 2019, [3Tdo/4/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=131192), ECLI:SK:NSSR:2019:6714010218.1.*
+
+**Rozhodovanie o návrhu obvineného na výsluch.** Najvyšší súd rozlíšil právo navrhnúť dôkaz a otázku jeho potrebnosti. Po vyjadrení prokuratúry, že avizovaný výsluch sa neuskutočnil, mal prvostupňový súd preskúmať, čo nové a podstatné môže výsluch priniesť. Ak návrhu nevyhovie, musí svoje rozhodnutie riadne odôvodniť.
+
+*NS SR, rozsudok zo dňa 22. 8. 2018, [1TdoV/4/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=135506), ECLI:SK:NSSR:2018:9512100044.1.*
+
+**Reálne využitie obhajobných práv.** Pri výhrade k neprítomnosti na vyšetrovacích úkonoch Najvyšší súd overil aj priebeh hlavného pojednávania. Obvinený sa zúčastnil výsluchov spoluobžalovaných a svedkov, mohol klásť otázky a vyjadrovať sa k dôkazom a tieto možnosti aj využíval. Súd prihliadol aj na ustanovenie obhajcu.
+
+*NS SR, uznesenie zo dňa 14. 1. 2020, [4Tdo/71/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=127920), ECLI:SK:NSSR:2020:6713010092.1.*
+
+**Vlastný znalecký posudok.** Obvinený namietal nemožnosť predložiť minikameru vlastnému znalcovi. Najvyšší súd overil predloženie úplného vyšetrovacieho spisu súdu aj to, že obvinený avizoval vlastný posudok, ale nezabezpečil ho. Z nevyužitia tejto možnosti nevyvodil nezákonnosť postupu orgánov.
+
+*NS SR, uznesenie zo dňa 22. 5. 2019, [3Tdo/81/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=131178), ECLI:SK:NSSR:2019:1116010758.1.*
+
+**Výhrady k výkonu obhajoby.** Odvolací súd odlíšil nesúhlas so spôsobom vedenia obhajoby od otázky, či bola obhajoba zabezpečená. Pri prekážke na strane ustanoveného obhajcu ju vykonávala náhradná obhajkyňa. Porušenie práva na obhajobu súd nezistil.
+
+*Krajský súd v Nitre, uznesenie zo dňa 29. 1. 2014, [1To/104/2013](https://obcan.justice.sk/content/public/item/53d298b8-75e3-47ba-adae-48b9d6bce9c0), ECLI:SK:KSNR:2014:4413010100.1.*
+
+**Možnosť voľby obhajcu.** Pri hodnotení námietky porušenia práva na obhajobu najvyšší súd zohľadnil, že obvinený bol poučený o možnosti zvoliť si obhajcu aj po ustanovení obhajcu. Preveril zároveň priebeh verejného zasadnutia a prítomnosť oboch na ňom.
+
+*NS SR, uznesenie zo dňa 22. 1. 2020, [3Tdo/65/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127744), ECLI:SK:NSSR:2020:4217010221.1.*
+
+**Obrana pri zmene kvalifikácie.** K zmene z krádeže na prechodné používanie vozidla viedli aj vyjadrenia samotného obvineného. Najvyšší súd prihliadol aj na možnosť reagovať na novú kvalifikáciu v odvolaní a nezistil zásadné porušenie práva na obhajobu.
+
+*NS SR, uznesenie zo dňa 25. 2. 2021, [5Tdo/77/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124695), ECLI:SK:NSSR:2021:2118013243.1.*
+
+**Možnosť predložiť návrh na dokazovanie.** Pri námietke porušenia práva na obhajobu najvyšší súd preveril aj zápisnicu z verejného zasadnutia. Po priznaní obvineného nepredniesol obvinený ani obhajca konkrétny návrh na pribratie znalca. Ani z iných podkladov súd nezistil dôvodné pochybnosti o duševnom stave obvineného.
+
+*NS SR, uznesenie zo dňa 4. 3. 2021, [5Tdo/5/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=122837), ECLI:SK:NSSR:2021:4217010863.1.*
+
+**Reálna možnosť vykonávať obhajobu.** Pri námietke neúčasti opatrovníka na úkonoch Najvyšší súd skúmal, či orgány bránili výkonu práv obvineného. Zo záznamu o preštudovaní spisu zistil účasť obvineného, dvoch obhajcov aj dvoch opatrovníčok. Zásadné porušenie práva na obhajobu nezistil.
+
+*NS SR, uznesenie zo dňa 7. 10. 2020, [3Tdo/83/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=123523), ECLI:SK:NSSR:2020:6914010679.3.*
+
+**Výsluch spoluobvineného za účasti zvoleného obhajcu.** Krajský súd pri preskúmaní námietky porušenia práva na obhajobu zohľadnil, že pri prvom výsluchu spoluobvineného osobne chýbal vtedy ešte podozrivý, bol však prítomný jeho zvolený obhajca. V okolnostiach prípadu nezistil podstatnú chybu pri vykonaní dôkazu.
+
+*Krajský súd v Banskej Bystrici, rozsudok zo dňa 31. 1. 2017, [5To/114/2016](https://obcan.justice.sk/content/public/item/6792828c-3cf2-41b1-91a4-dba85585a94a), ECLI:SK:KSBB:2017:6112010785.2.*
+
+**Odmietnutie výpovede a neskoršia možnosť vypovedať.** Najvyšší súd vychádzal zo zápisnice, podľa ktorej obžalovaný na hlavnom pojednávaní využil právo nevypovedať. Mohol neskôr požiadať o výsluch. Keď súd po vykonaní dôkazov zisťoval návrhy na doplnenie dokazovania, obžalovaný ani obhajca ďalšie návrhy nemali.
+
+*NS SR, uznesenie zo dňa 18. 2. 2021, [5Tdo/71/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=122889), ECLI:SK:NSSR:2021:5416010171.1.*
+
+**Reálne možnosti obhajoby na hlavnom pojednávaní.** Z prepisu zvukového záznamu súd overil tlmočenie do srbčiny, možnosť klásť otázky svedkom, radiť sa s obhajcom a navrhovať dôkazy. Prvostupňový rozsudok dostal obžalovaný aj v srbčine a mal čas pripraviť odvolacie námietky.
+
+*Krajský súd v Bratislave, uznesenie zo dňa 15. 5. 2018, [4To/47/2018](https://obcan.justice.sk/content/public/item/db091f7a-ed2a-4988-8077-86a581e61de8), ECLI:SK:KSBA:2018:1117010688.3.*
+
+**Poučenie pri neprítomnosti ustanoveného obhajcu.** Súd prvého stupňa obvineného výslovne nevyzval, aby sa vyjadril k zastupovaniu iným advokátom. Najvyšší súd nepovažoval za dostatočné, že obvinený predtým nenamietal substitúciu. Pri prekážke výkonu obhajoby mal dostať poučenie a možnosť zvoliť si nového obhajcu.
+
+*NS SR, rozsudok zo dňa 5. 11. 2019, [4Tdo/28/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128701), ECLI:SK:NSSR:2019:6717010145.1.*
+
+**Možnosť obhajovať sa a čas voľby obhajcu.** Súd zistil, že obvinená mala možnosť navrhovať a predkladať dôkazy, zvoliť si obhajcu a žiadať jeho účasť pri úkonoch. Vzhľadom na absenciu dôvodu povinnej obhajoby zo skutočnosti, že si ho zvolila až po právoplatnom odsúdení, nevyvodil zásadné porušenie jej práv.
+
+*NS SR, uznesenie zo dňa 30. 4. 2019, [3Tdo/59/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=131476), ECLI:SK:NSSR:2019:3814010384.3.*
+
+**Rozhodnutie obhajovať sa osobne.** Pri námietke, že sa obžalovaný nemal s kým poradiť, najvyšší súd skúmal, či sa rozhodol jednoznačne, vedome a dobrovoľne a či mohol predvídať dôsledky. Porovnal poučenia pri zadržaní, po vznesení obvinenia a na hlavnom pojednávaní. Obžalovaný opakovane uviedol, že poučeniu rozumie a obhajcu si nevolí. Po poučení o možnosti bezplatnej obhajoby alebo obhajoby za zníženú odmenu o ustanovenie obhajcu nepožiadal.
+
+*NS SR, uznesenie zo dňa 11. 2. 2020, [4To/11/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127486), ECLI:SK:NSSR:2020:9519100096.1.*
+
+**Čas na prípravu obhajoby.** Pri námietke nedostatku času krajský súd porovnal doručenie obžaloby pri výsluchu 15. marca 2017 s možnosťou vyjadriť sa k nej na hlavnom pojednávaní 20. marca 2018. Overil aj doručenie výzvy na navrhnutie dôkazov. Porušenie obhajoby nezistil.
+
+*Krajský súd v Trnave, rozsudok zo dňa 20. 12. 2018, [5To/75/2018](https://obcan.justice.sk/content/public/item/c1e2ca46-0e4a-4ba1-94c8-9409e68e88f2), ECLI:SK:KSTT:2018:2317010125.2.*
+
+**Konkrétny dopad na obhajobu.** Vytýkanú novú argumentáciu prokurátora o možnom rozvrate spolužitia poškodených súd vyhodnotil ako logický dôsledok už posudzovanej hrozby. Pri nedoručení vyjadrenia k odvolaniu skúmal aj možnosti obhajoby oboznámiť sa s ním a reagovať na verejnom zasadnutí. Zásadné porušenie práva na obhajobu v okolnostiach prípadu nezistil.
+
+*NS SR, uznesenie zo dňa 10. 12. 2019, [4Tdo/55/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128026), ECLI:SK:NSSR:2019:6115010232.1.*
+
+**Navrhovanie dôkazov obvinenou.** Právu obvinenej navrhnúť dôkaz zodpovedá povinnosť súdu návrhom sa zaoberať. Pri výhrade týkajúcej sa lekárskej správy Najvyšší súd overil, že okresný súd správu na pojednávaní oboznámil. Obvinená nemala nárok na to, aby súd z listiny vyvodil ňou presadzovaný skutkový záver.
+
+*NS SR, uznesenie zo dňa 13. 5. 2020, [3Tdo/27/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=126448), ECLI:SK:NSSR:2020:7111011170.1.*
+
+**Poznanie predmetu obvinenia.** Ústavný súd spojil možnosť účinne navrhovať dôkazy s vedomosťou obvineného o konaní, následku a právnej kvalifikácii, ktoré sa mu kladú za vinu. Ak obvinený tvrdí, že ho súd odsúdil za iný skutok, samotný odkaz na možnosti obhajoby, ktoré mal počas konania, nevysvetľuje, či mohol obhajobu zamerať práve na tento skutok.
+
+*Ústavný súd SR, nález zo dňa 18. 3. 2015, [IV. ÚS 98/2014](https://www.ustavnysud.sk/docDownload/14ee47d9-ee63-44ea-9d9d-fd439ecba96e).*
+
+**Možnosť uplatniť práva obhajoby.** Pri posudzovaní dovolacieho dôvodu podľa § 371 ods. 1 písm. c) Najvyšší súd skúmal, či mali obvinený a jeho obhajca vytvorené podmienky na plné uplatnenie procesných práv. Výhrady obvineného smerovali k rozsahu dokazovania a hodnoteniu dôkazov. Konkrétne okolnosti svedčiace o zásadnom zásahu do práva na obhajobu neuviedol.
+
+*NS SR, uznesenie zo dňa 25. 8. 2020, [4Tdo/41/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=125455), ECLI:SK:NSSR:2020:4603899940.1.*
+
+**Tvrdené znemožnenie voľby obhajcu.** Obvinený v sťažnosti proti vzneseniu obvinenia avizoval doloženie plnej moci. Podľa zistení najvyššieho súdu ju následne nedoložil a pri výsluchu uviedol, že obhajcu na plnú moc si nevolí. Vzal na vedomie ustanovenie obhajkyne. Ani pri preštudovaní spisu nenamietal, že v ňom plná moc chýba. Súd v týchto okolnostiach nenašiel oporu pre tvrdenie, že mu orgány bránili dať sa zastupovať zvoleným obhajcom.
+
+*NS SR, uznesenie zo dňa 25. 2. 2020, [4Tdo/53/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127147), ECLI:SK:NSSR:2020:1315010677.1.*
+
+**Popieranie skutku ako súčasť obhajoby.** Generálny prokurátor žiadal zohľadniť pri hodnotení závažnosti skutku aj to, že ho obvinená popierala. Najvyšší súd túto úvahu odmietol. Nesúhlas prokurátora s jej obhajobnou stratégiou jej nemohol byť na ujmu. Súvislosť s § 34 vyplýva z uplatnenia práva na obhajobu, hoci súd v tejto pasáži číslo ustanovenia neuvádza.
+
+*NS SR, uznesenie zo dňa 27. 3. 2019, [2Tdo/78/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=84431), ECLI:SK:NSSR:2019:4617010189.1.*
+
+**Možnosť uplatniť obhajobu.** Pri námietke zásadného porušenia práva na obhajobu najvyšší súd preveril skutočný prístup obvineného k spisu aj postup pri jednotlivých dôkazných návrhoch. Rozlíšil skorší návrh na výsluch, na ktorom podľa zápisnice obhajoba v závere dokazovania netrvala, a návrh na kontrolný posudok, ktorého vykonanie ponechal obvinený na zvážení odvolacieho súdu.
+
+*NS SR, uznesenie zo dňa 16. 10. 2018, [2Tdo/15/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=134512), ECLI:SK:NSSR:2018:1516010173.1.*
+
+**Kedy sa obhajkyňa zapojila do konania.** Najvyšší súd rozlíšil úvodné pojednávania bez obhajcu od pojednávaní rozhodujúcich pre dokazovanie. Zaznamenal aj skorší výsluch obvineného a poškodeného. Obhajkyňa splnomocnená 4. februára 2015 bola podľa súdu prítomná na všetkých pojednávaniach, ktoré boli pre dokazovanie nosné. V tomto priebehu nezistil zásadné porušenie práva na obhajobu. Osobitne pritom upozornil na závažnosť absencie obhajcu pri povinnej obhajobe.
+
+*NS SR, uznesenie zo dňa 26. 4. 2017, [3Tdo/65/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=148866), ECLI:SK:NSSR:2017:6413010845.1.*
+
+**Reálna možnosť zvoliť si obhajcu po vypovedaní plnomocenstva.** Súd po vyjadrení obvineného o záujme zvoliť si nového obhajcu pojednávanie odročil. Do ďalšieho prejednania veci mal obvinený viac než štyri mesiace. Nešlo o povinnú obhajobu a na pojednávaní nežiadal ďalšie odročenie ani ustanovenie obhajcu. Za týchto okolností NS nezistil porušenie práva na obhajobu.
+
+*NS SR, uznesenie zo dňa 31. 3. 2020, [4Tdo/69/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126929), ECLI:SK:NSSR:2020:8214010231.1.*
+
+**Skutočné možnosti obhajoby.** Zo spisu súd zisťoval, či obvinení mohli reagovať na obvinenie a dôkazy, navrhovať svedkov a klásť im otázky. Tieto možnosti mali osobne aj cez obhajcu. Samotné nevyhovenie návrhu preto v danom prípade nepreukázalo zásadné porušenie práva na obhajobu.
+
+*NS SR, uznesenie zo dňa 30. 9. 2010, [1 Tdo V 18/2010](https://www.nsud.sk/ws/opendata.php?getDecision&id=3304).*
+
+**Možnosť využiť jazykovú pomoc pri obhajobe.** Súd preveril, ktoré rozhodnutia dostal obvinený v preklade a ako mu bolo zabezpečené tlmočenie. Za prejav dostatočného zabezpečenia obhajoby považoval jeho účasť na dokazovaní s možnosťou konať samostatne aj prostredníctvom ustanovených obhajcov na oboch stupňoch.
+
+*NS SR, uznesenie zo dňa 27. 10. 2020, [2Tdo/44/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=125139), ECLI:SK:NSSR:2020:7518010370.1.*
+
+**Nedoručenie vyjadrenia poškodeného.** Najvyšší súd uznal, že okresný súd pochybil, keď stranám nedoručil vyjadrenie poškodeného. Pri posúdení dosahu na obhajobu zohľadnil účasť obvinenej a obhajkyne na verejnom zasadnutí, obsah zápisnice aj možnosť uplatniť výhrady. V dovolaní obvinená nekonkretizovala nepriaznivé následky. Súd preto nezistil zásadné porušenie práva na obhajobu.
+
+*NS SR, uznesenie zo dňa 26. 9. 2018, [3Tdo/43/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=83902), ECLI:SK:NSSR:2018:1316010886.1.*
+
+**Obhajoba a rozporné výpovede.** Súd odlíšil možnosť uplatniť procesné práva od požiadavky, aby dovolací súd nanovo posúdil, ktorej výpovedi poškodenej uveriť. Výhrady k vysvetleniu zmeny výpovede mali skutkovú povahu.
+
+*Najvyšší súd SR, uznesenie zo dňa 23. 1. 2018, [2Tdo/13/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=140686), ECLI:SK:NSSR:2018:6615010114.1.*
+
 ### § 35 — Zákonný zástupca obvineného
 
 > **§ 35**
@@ -73,6 +213,10 @@ Ak zákonný zástupca nemôže práva vykonávať (napr. je nedostupný, v konf
 Proti rozhodnutiu o ustanovení opatrovníka zákon výslovne pripúšťa sťažnosť, čo umožňuje procesný prieskum vhodnosti a dôvodnosti tohto rozhodnutia nadriadeným orgánom.
 
 *(Piaty diel — Obhajca)*
+
+**Účasť ustanoveného opatrovníka na vyšetrovacích úkonoch.** Najvyšší súd z oprávnenia opatrovníka zúčastniť sa na úkonoch nevyvodil povinnosť byť prítomný na každom z nich. Pri posúdení konkrétneho postupu zohľadnil riadne upovedomenie aj súbežné zastúpenie obvineného obhajcom.
+
+*NS SR, uznesenie zo dňa 7. 10. 2020, [3Tdo/83/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=123523), ECLI:SK:NSSR:2020:6914010679.3.*
 
 ### § 36 — Obhajca
 
@@ -96,6 +240,18 @@ Odsek 3 stanovuje inkompatibility, ktoré majú zabrániť konfliktu procesných
 
 Zodpovednosť za včasnosť zvolenia obhajcu nesie sám obvinený (odsek 4) — zmena obhajcu preto sama osebe nie je dôvodom na odročenie už nariadeného úkonu, čo bráni obštrukčnému využívaniu tohto inštitútu na predlžovanie konania. Účinky zastúpenia nastávajú až doručením splnomocnenia alebo opatrenia o ustanovení obhajcu príslušnému orgánu (odsek 5), teda nie samotným podpisom plnej moci — táto formálna podmienka je dôležitá pre určenie, od ktorého okamihu má obhajca procesné oprávnenia a povinnosti voči orgánu vedúcemu konanie.
 
+**Zmena obhajcu priamo na hlavnom pojednávaní.** Obvinený vypovedal splnomocnenie jednému z obhajcov na pojednávaní, deň po tom, čo druhá obhajkyňa vypovedala plnú moc. Pri hodnotení postupu súdu Najvyšší súd zohľadnil zodpovednosť obvineného za včasnú voľbu obhajcu aj to, že doterajší obhajca pokračoval v obhajobe a prítomná bola aj náhradná obhajkyňa. Pokračovanie v pojednávaní za týchto okolností považoval za zákonné.
+
+*NS SR, uznesenie zo dňa 7. 4. 2020, [3Tdo/23/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126921), ECLI:SK:NSSR:2020:7113010503.2.*
+
+**Rozsah poverenia iného advokáta.** Najvyšší súd skúmal, na akom základe iný advokát zastupoval obvineného pri výsluchoch aj na hlavnom pojednávaní. Popri výhrade k samotnému nahradeniu súdom ustanoveného obhajcu poukázal aj na všeobecné poverenie na všetky úkony bez ich konkretizácie. Zo spisu nemal preukázané doručenie plnej moci obvinenému ani jeho vedomosť o jej udelení.
+
+*NS SR, rozsudok zo dňa 5. 11. 2019, [4Tdo/28/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128701), ECLI:SK:NSSR:2019:6717010145.1.*
+
+**Význam pojmu obhajca pri podaní dovolania.** Obvinená a jej brat vyvodzovali z použitia slova obhajca v § 373 možnosť podať dovolanie bez advokáta. Súd vyložil toto označenie v spojení s odsekom 1, ktorý výkon obhajoby vyhradzuje advokátovi. Vlastné podania dovolateľov túto požiadavku nesplnili.
+
+*NS SR, uznesenie zo dňa 22. 6. 2021, [2Tdo/36/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=173662), ECLI:SK:NSSR:2021:7115011848.1.*
+
 ### § 37 — Povinná obhajoba (dôvody v prípravnom konaní)
 
 > **§ 37**
@@ -116,6 +272,54 @@ Odsek 2 dopĺňa taxatívny výpočet o generálnu klauzulu — povinná obhajob
 
 Odsek 4 upravuje výnimočnú možnosť vzdať sa práva na povinnú obhajobu, ale iba pri dôvodoch podľa písm. c) a d) — teda pri závažnosti trestného činu, nie pri dôvodoch spojených s obmedzením spôsobilosti alebo osobnej slobody obvineného, kde by vzdanie sa mohlo byť samo osebe dôsledkom stavu, ktorý obhajobu vyžaduje. Podmienkou vzdania sa je predchádzajúca porada s obhajcom (zákon teda vyžaduje, aby vzdanie sa bolo informovaným rozhodnutím), pričom vyhlásenie možno kedykoľvek vziať späť bez toho, aby to spôsobilo neplatnosť medzičasom vykonaných úkonov — ide o vyváženú konštrukciu chrániacu procesnú ekonómiu aj právo obvineného meniť názor.
 
+**Rozlíšenie dôvodov povinnej obhajoby (§ 37 ods. 1 písm. a) a c)).** Pri preskúmaní rozsudku o schválení dohody o vine a treste Najvyšší súd posudzoval osobitne právnu kvalifikáciu a obdobie väzby. Pri stíhanom zločine s trestnou sadzbou sedem až pätnásť rokov nezistil dôvod povinnej obhajoby podľa písm. c). Počas väzby od 14. októbra 2013 do 27. januára 2014 mal obvinený ustanoveného obhajcu. Súd preto nezistil namietané porušenie práva na obhajobu a dovolanie odmietol.
+
+*NS SR, uznesenie zo dňa 2. 12. 2015, [3Tdo/65/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=161006), ECLI:SK:NSSR:2015:8714010120.1.*
+
+**Vznik povinnej obhajoby z dôvodu väzby.** Najvyšší súd spojil vznik tohto dôvodu povinnej obhajoby s vykonateľnosťou rozhodnutia o vzatí obvineného do väzby. Samotné zadržanie ani vznesenie obvinenia zadržanej osobe podľa súdu tento dôvod nezakladalo. Neskorší vznik povinnej obhajoby z dôvodu väzby spätne neovplyvnil zákonnosť skorších úkonov.
+
+*NS SR, uznesenie zo dňa 24. 10. 2018, [6Tdo/61/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=134270), ECLI:SK:NSSR:2018:2116010166.1.*
+
+**Vznik dôvodu povinnej obhajoby v priebehu stíhania.** Pri kontrole práva na obhajobu Najvyšší súd preveril, kedy bol ustanovený obhajca. Po zistení dôvodu podľa odseku 1 písm. a) súd obhajcu ustanovil. Zúčastnil sa na hlavnom pojednávaní, na ktorom súd prijal vyhlásenie obvineného, a zastupoval ho aj na verejnom zasadnutí o odvolaní.
+
+*NS SR, uznesenie zo dňa 12. 6. 2018, [2Tdo/30/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=136826), ECLI:SK:NSSR:2018:6416010181.1.*
+
+**Čas vzniku povinnej obhajoby.** Pri námietke proti skorším výsluchom okresný súd v pôvodnom rozsudku rozlíšil vznik povinnej obhajoby vzatím do väzby od neskoršej zmeny právnej kvalifikácie. V čase tejto zmeny už mal obvinený ustanoveného obhajcu.
+
+*Okresný súd Nitra, rozsudok zo dňa 5. 6. 2019, [33Tk/1/2019](https://obcan.justice.sk/content/public/item/22d57fcf-5709-404c-91b4-7f679751e826), ECLI:SK:OSNR:2019:4119010116.6.*
+
+**Obhajca od začiatku stíhania.** Najvyšší súd pri posudzovaní námietky rozlíšil začiatok trestného stíhania a čas, od ktorého bola obhajoba povinná. V rozhodnom období podľa jeho zistení obvinený obhajcu mal a obhajca si svoje povinnosti plnil.
+
+*NS SR, uznesenie zo dňa 14. 1. 2021, [5Tdo/83/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=122993), ECLI:SK:NSSR:2021:4119010116.1.*
+
+**Spôsobilosť náležite sa obhajovať.** Pri námietke chýbajúcej povinnej obhajoby podľa odseku 2 najvyšší súd skúmal, či spis poskytoval podklady pre pochybnosti o schopnosti obvineného viesť vlastnú obhajobu. Také skutočnosti nezistil. Obvinený začal spochybňovať svoj duševný stav až v odvolaní.
+
+*NS SR, uznesenie zo dňa 4. 3. 2021, [5Tdo/5/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=122837), ECLI:SK:NSSR:2021:4217010863.1.*
+
+**Zastúpenie pri povinnej obhajobe.** Najvyšší súd pri preverení námietok obvineného poukázal na dôvod povinnej obhajoby podľa odseku 1 písm. c). Overil, že po žiadosti pri štúdiu spisu súd obvinenému ustanovil iného obhajcu a že neskôr využil možnosť obhajcu si zvoliť.
+
+*NS SR, uznesenie zo dňa 5. 10. 2020, [6Tdo/73/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=123539), ECLI:SK:NSSR:2020:1117010688.1.*
+
+**Povinná obhajoba počas väzby.** Obvinenému vo väzbe súd ustanovil obhajcu, ktorý sa podieľal na písomných podaniach. Výsluchov aj hlavných pojednávaní sa však zúčastňoval iný advokát na základe substitučného splnomocnenia. V spojení s neoznámením prekážky a chýbajúcou výzvou obvinenému na voľbu nového obhajcu súd tento postup vyhodnotil ako zásadné porušenie obhajoby.
+
+*NS SR, rozsudok zo dňa 5. 11. 2019, [4Tdo/28/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128701), ECLI:SK:NSSR:2019:6717010145.1.*
+
+**Neustanovenie obhajcu a dôvod dovolania.** Pri námietke oneskoreného ustanovenia obhajcu najvyšší súd skúmal, či v niektorej časti konania obvinená zostala bez obhajcu napriek povinnosti mať ho. V tejto veci dôvody povinnej obhajoby nezistil a odmietol záver o zásadnom porušení práva na obhajobu.
+
+*NS SR, uznesenie zo dňa 30. 4. 2019, [3Tdo/59/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=131476), ECLI:SK:NSSR:2019:3814010384.3.*
+
+**Preverenie spôsobilosti náležite sa obhajovať.** Po zmienke o skoršej liečbe si odvolací súd vyžiadal údaje od lekára aj od obžalovaného. Správa lekára tvrdenú liečbu nepotvrdila, obžalovaný na výzvu nereagoval a ďalšia správa nevykazovala zdravotnú prekážku účasti na pojednávaní. Po vyhodnotení týchto podkladov a priebehu výsluchov súd nezistil pochybnosť odôvodňujúcu povinnú obhajobu podľa odseku 2.
+
+*NS SR, uznesenie zo dňa 11. 2. 2020, [4To/11/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127486), ECLI:SK:NSSR:2020:9519100096.1.*
+
+**Tvrdená pasivita ustanoveného obhajcu.** Súd zo spisu preveril, kedy bol obhajca ustanovený, na ktorých úkonoch sa zúčastnil a či navrhoval dôkazy a podával opravné prostriedky. Zistil jeho aktívnu účasť aj nadväznosť zastúpenia pri zmene obhajcu. Nesúhlas obvineného s kvalitou pomoci preto v tejto veci nepreukázal porušenie povinnej obhajoby.
+
+*NS SR, uznesenie zo dňa 10. 2. 2021, [1Tdo/6/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=122902), ECLI:SK:NSSR:2021:1518010647.1.*
+
+**Začiatok povinnej obhajoby z dôvodu väzby.** NS odlíšil zadržanie a vznesenie obvinenia od samotného vzatia do väzby. Dôvod podľa ods. 1 písm. a) spojil až s posledným z týchto úkonov. V posudzovanej veci osobitne vylúčil aj dôvod podľa písm. c). Záver sa preto nedá preniesť na prípad, keď už pred výsluchom existoval iný dôvod povinnej obhajoby.
+
+*NS SR, uznesenie zo dňa 27. 7. 2016, [3Tdo/22/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=156633), ECLI:SK:NSSR:2016:5109010305.1.*
+
 ### § 38 — Povinná obhajoba vo vykonávacom konaní a v konaní o mimoriadnych opravných prostriedkoch
 
 > **§ 38**
@@ -133,6 +337,10 @@ Ustanovenie rozširuje inštitút povinnej obhajoby aj mimo prípravného a hlav
 Osobitosťou je písm. d) odseku 2 — povinná obhajoba v konaní proti odsúdenému, ktorý zomrel (napr. konanie o obnove vedené v prospech zomretého alebo pokračujúce konanie o mimoriadnom opravnom prostriedku). Tu obhajca fakticky zastupuje záujmy zomretého, keďže ten už sám procesné práva vykonávať nemôže, čo je významné najmä pri rehabilitačných konaniach alebo pri posmrtnej obnove konania.
 
 Odsek 3 preberá rovnakú možnosť vzdania sa práva na povinnú obhajobu ako § 37 ods. 4, viazanú na rovnaké dôvody (§ 37 ods. 1 písm. c) a d)) a s rovnakými procesnými zárukami — poradu s obhajcom pred vyhlásením a možnosť odvolania vyhlásenia.
+
+**Osobitná podmienka podania dovolania.** Dovolatelia z výpočtu v odseku 2 usudzovali, že zastúpenie v ich veci nie je povinné. Najvyšší súd dal pri posúdení spôsobu podania dovolania prednosť § 373 ods. 1. Táto osobitná požiadavka sa vzťahovala na obvinenú aj na jej brata, ktorý podal vlastné dovolanie.
+
+*NS SR, uznesenie zo dňa 22. 6. 2021, [2Tdo/36/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=173662), ECLI:SK:NSSR:2021:7115011848.1.*
 
 ### § 39 — Zvolený obhajca
 
@@ -155,6 +363,14 @@ Zvolenie obhajcu je primárnym spôsobom vzniku obhajobného vzťahu — realizu
 Procesnou zárukou je povinnosť orgánov na žiadosť obvineného umožniť mu v stanovenej lehote požiadať oprávnenú osobu o voľbu obhajcu vo vlastnom mene tejto osoby, a povinnosť tieto orgány bezodkladne upovedomiť oprávnenú osobu o takejto žiadosti — ide o aktívnu súčinnostnú povinnosť štátu pri realizácii práva na obhajobu, nie iba pasívne čakanie na iniciatívu obvineného.
 
 Osobitným prípadom je odsek 3, ktorý pri obmedzenej alebo vylúčenej spôsobilosti na právne úkony umožňuje oprávneným osobám zvoliť obhajcu aj proti vôli obvineného — ide o ochranné opatrenie analogické s § 35 ods. 1, ktoré má zabrániť tomu, aby osoba v dôsledku svojho zdravotného stavu ostala bez kvalifikovanej obhajoby. Zákon tiež pripúšťa pluralitu obhajcov v tej istej veci (odsek 4) a právo obvineného kedykoľvek zmeniť zvoleného obhajcu za iného (odsek 5), čo zdôrazňuje osobný a dôverný charakter vzťahu medzi obvineným a jeho obhajcom.
+
+**Strata dôvery k zvolenej obhajkyni.** Pri hodnotení námietky porušenia práva na obhajobu vychádzal Najvyšší súd z plnej moci udelenej obvineným. Obvinený mohol plnú moc vypovedať a zvoliť si iného obhajcu. Na verejnom zasadnutí o odvolaní výhrady nevzniesol a tú istú obhajkyňu si zvolil aj na podanie druhého dovolania. Samotnú nespokojnosť s jej činnosťou súd nepovažoval za dovolací dôvod.
+
+*NS SR, uznesenie zo dňa 3. 9. 2019, [4Tdo/42/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=129664), ECLI:SK:NSSR:2019:6615010343.4.*
+
+**Voľba nového obhajcu pred jeho ustanovením.** Pri prekážke na strane ustanoveného obhajcu mal podľa dovolacieho súdu dostať obvinený priestor na novú voľbu. Až keby si v určenej lehote obhajcu nezvolil a nezvolila mu ho ani iná oprávnená osoba, nastupovalo ustanovenie nového obhajcu súdom.
+
+*NS SR, rozsudok zo dňa 5. 11. 2019, [4Tdo/28/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128701), ECLI:SK:NSSR:2019:6717010145.1.*
 
 ### § 40 — Ustanovený obhajca
 
@@ -179,6 +395,42 @@ Ustanovenie obhajcu je subsidiárnym mechanizmom, ktorý nastupuje tam, kde obvi
 Pri viacerých obvinených platí zásada hospodárnosti — spravidla spoločný obhajca pre tých, ktorých záujmy si neodporujú (odsek 3), avšak pri konflikte záujmov (typicky spoluobvinení obviňujúci sa navzájom) musí byť táto zásada prelomená v prospech samostatných obhajcov, inak by hrozilo porušenie práva na účinnú obhajobu. Odsek 4 rieši technickú kolíziu vznikajúcu pri spojení vecí, keď obvinenému bolo v rôznych veciach ustanovených viac obhajcov — zostáva len jeden, spravidla ten skorší alebo ten z konania o závažnejšom trestnom čine.
 
 Obvinený si môže ustanoveného obhajcu kedykoľvek nahradiť zvoleným obhajcom (odsek 5), čo potvrdzuje prednosť zvolenej obhajoby pred ustanovenou — ustanovenie je len náhradným riešením. Napokon odsek 6 rieši situáciu zmeny majetkových pomerov obvineného v priebehu konania alebo nepreukázania nároku na bezplatnú obhajobu v lehote podľa § 34 ods. 3 — v takom prípade sa ustanovenie obhajcu (poskytnutého z dôvodu nedostatku prostriedkov) zruší, čo má dôsledky aj pre otázku náhrady trov obhajoby, ktoré v takom prípade znáša obvinený sám.
+
+**Rozsah splnomocnenia v spoločnom konaní.** Po oslobodení ustanovenej obhajkyne od povinnosti obhajovať obvineného 29. decembra 2010 sa splnomocnenie zvoleného obhajcu vzťahovalo iba na spreneveru. Na zvolenie obhajcu pre ostatné skutky obvineného nevyzvali. Podľa najvyššieho súdu mu mal súd pri povinnej obhajobe pre tieto skutky ustanoviť obhajcu. Po zrušení rozsudku mal krajský súd pri skúmaní zákonnosti a použiteľnosti dôkazov preveriť najmä to, či obvinený mal obhajcu pri úkonoch, z ktorých súdy vyvodili závery v jeho neprospech.
+
+*NS SR, rozsudok z 21. 3. 2018, [3Tdo/11/2017](https://obcan.justice.sk/content/public/item/20cf567c-531c-4ad3-8871-548078ff062b), ECLI:SK:NSSR:2018:6913010076.1, výrok a pokyny krajskému súdu.*
+
+**Ktorý súd mohol ustanoviť obhajcu.** Najvyšší súd vysvetlil, že pred podaním dovolania nemohol ako dovolací súd ustanoviť obvinenému obhajcu. Pri podaní dovolania považoval § 373 ods. 1 za osobitnú úpravu vo vzťahu k § 40 ods. 1. Po podaní dovolania bez obhajcu mohol obvinený v lehote určenej okresným súdom preukázať nedostatok prostriedkov na obhajobu. O ustanovení obhajcu by vtedy rozhodoval predseda senátu prvostupňového súdu. Obvinený na výzvu nereagoval.
+
+*NS SR, uznesenie zo dňa 18. 12. 2019, [3Tdo/76/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128038), ECLI:SK:NSSR:2019:4414010631.1.*
+
+**Ktorý súd mohol ustanoviť obhajcu.** Pri dovolaní podanom samotným obvineným považoval Najvyšší súd § 373 ods. 1 za osobitnú úpravu vo vzťahu k § 40 ods. 1. Obvinený mal možnosť preukázať nedostatok prostriedkov na výzvu súdu prvého stupňa. Keď ho namietol až v odpovedi dovolaciemu súdu, ten už v danej situácii nemohol obhajcu ustanoviť.
+
+*NS SR, uznesenie zo dňa 13. 12. 2017, [3Tdo/52/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=141580), ECLI:SK:NSSR:2017:5416010027.1.*
+
+**Ustanovenie obhajcu v priebehu konania.** Najvyšší súd zaznamenal opatrenie samosudcu z 25. júna 2013 podľa odseku 2 s odkazom na § 34 ods. 3. Pri posudzovaní práva na obhajobu skúmal popri tomto úkone aj to, ako sa sám obvinený zúčastňoval dokazovania na hlavnom pojednávaní.
+
+*NS SR, uznesenie zo dňa 14. 1. 2020, [4Tdo/71/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=127920), ECLI:SK:NSSR:2020:6713010092.1.*
+
+**Prekážka na strane ustanoveného obhajcu.** Podľa dovolacieho súdu mal obhajca bezodkladne upovedomiť obvineného aj príslušný orgán o prekážke výkonu advokácie. Jeho oprávnenie vzniklo rozhodnutím súdu. Za týchto okolností nemohol výber svojho zástupcu podľa § 17 zákona o advokácii použiť namiesto postupu, pri ktorom má obvinený možnosť novej voľby a následne môže súd ustanoviť iného obhajcu.
+
+*NS SR, rozsudok zo dňa 5. 11. 2019, [4Tdo/28/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128701), ECLI:SK:NSSR:2019:6717010145.1.*
+
+**Účinky už poskytnutej obhajoby.** Najvyšší súd vychádzal z názoru, že osobitná úprava dovolania vylučuje použitie ods. 1. Ústavný súd zdôraznil, že súd už obhajcu ustanovil a ten za obvineného riadne podal dovolanie. Nález riešil následky odmietnutia takého podania. Nepriznal každému dovolateľovi bezpodmienečný nárok na ustanovenie obhajcu.
+
+*Ústavný súd SR, nález zo dňa 20. 4. 2010, [III. ÚS 79/2010](https://www.ustavnysud.sk/docDownload/b0072382-30a7-4b02-9b68-8450f80fc019).*
+
+**Ustanovenie ďalšieho obhajcu.** V deň oslobodenia pôvodného obhajcu od povinnosti obhajovať ustanovil predseda senátu nového obhajcu pre väzobne stíhaného obvineného. Dovolací súd pri posúdení nadväznosti obhajoby doplnil, že obvinený mal aj naďalej možnosť zvoliť si obhajcu sám.
+
+*NS SR, uznesenie zo dňa 10. 2. 2021, [1Tdo/6/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=122902), ECLI:SK:NSSR:2021:1518010647.1.*
+
+**Prevzatie obhajoby zvoleným obhajcom.** Najvyšší súd pripustil, že po prevzatí obhajoby zvoleným obhajcom malo byť ustanovenie pôvodnej obhajkyne aj formálne zrušené. Obvinený však bol pred súdom zastúpený podľa svojej voľby, ďalšie zastupovanie ustanovenou obhajkyňou si neželal a neuviedol konkrétny zásah do svojej obhajoby. Formálne pochybenie preto v tejto veci nedosiahlo intenzitu požadovanú v § 371 ods. 1 písm. c).
+
+*NS SR, uznesenie zo dňa 25. 2. 2020, [4Tdo/53/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127147), ECLI:SK:NSSR:2020:1315010677.1.*
+
+**Ustanovenie obhajkyne a doručenie opatrenia.** NS pri skúmaní námietky porušenia práva na obhajobu rozlíšil dátum opatrenia od dátumu jeho doručenia. Obvinená požiadala o ustanovenie obhajcu pri výsluchu 7. februára 2008. Súd obhajkyňu ustanovil v ten deň, opatrenie jej doručili 15. februára. V tejto veci NS nezistil zásadné porušenie práva na obhajobu.
+
+*NS SR, uznesenie zo dňa 27. 7. 2016, [3Tdo/22/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=156633), ECLI:SK:NSSR:2016:5109010305.1.*
 
 ### § 41 — Prevzatie obhajoby
 
@@ -210,6 +462,22 @@ Inštitút náhradného obhajcu slúži procesnej ekonómii a plynulosti konania
 
 Náhradný obhajca disponuje rovnakými právami a povinnosťami ako riadny obhajca, avšak jeho pôsobenie na hlavnom pojednávaní a verejnom zasadnutí je podmienené (subsidiárne) — aktivuje sa iba pri neúčasti riadneho obhajcu. Na jeho ustanovenie a prevzatie obhajoby sa primerane použijú ustanovenia o ustanovenom obhajcovi (§ 40) a o prevzatí obhajoby (§ 41), čo zaručuje rovnaký procesný režim, akým sa riadi ustanovenie riadneho obhajcu.
 
+**Zastúpenie pri vopred oznámenej neprítomnosti obhajcu.** Ustanovený obhajca oznámil kolíziu termínov a pobyt v zahraničí. Predseda senátu preto ustanovil náhradnú obhajkyňu, ktorá obžalovaného zastupovala v čase neprítomnosti obhajcu. Najvyšší súd pri zamietnutí námietky rozlíšil zabezpečenie zastúpenia od spôsobu vedenia obhajoby vo vzťahu medzi obhajcom a klientom.
+
+*NS SR, uznesenie zo dňa 27. 3. 2014, [5To/11/2013](https://www.nsud.sk/ws/opendata.php?getDecision&id=170657), ECLI:SK:NSSR:2014:9513100009.1.*
+
+**Náhradný obhajca na verejnom zasadnutí.** Po voľbe obhajcu súd zrušil ustanovenie pôvodného obhajcu a pre obavu zo zmarenia verejného zasadnutia ustanovil náhradného. Zvolený obhajca sa v deň zasadnutia ospravedlnil pre práceneschopnosť. Za účasti náhradného obhajcu sa konalo bez toho, aby zvolený obhajca alebo obžalovaný žiadali odročenie tohto zasadnutia.
+
+*Krajský súd v Trnave, uznesenie zo dňa 19. 10. 2018, [5To/50/2018](https://obcan.justice.sk/content/public/item/6f80c5ad-bfe5-43b7-8eeb-b607385e53a5), ECLI:SK:KSTT:2018:2117000424.11.*
+
+**Skutočné zastúpenie pri prekážke.** Pri preskúmaní námietok voči ustanovenému obhajcovi krajský súd poukázal na to, že keď tento nemohol obhajobu vykonávať, prevzala ju náhradná obhajkyňa. Uznesenie sa zaoberá priebehom obhajoby a nerozoberá pôvodné dôvody jej ustanovenia.
+
+*Krajský súd v Nitre, uznesenie zo dňa 29. 1. 2014, [1To/104/2013](https://obcan.justice.sk/content/public/item/53d298b8-75e3-47ba-adae-48b9d6bce9c0), ECLI:SK:KSNR:2014:4413010100.1.*
+
+**Náhradný obhajca a rozsah ústavnej sťažnosti.** Po nevyhovení žiadosti o zmenu termínu verejného zasadnutia ustanovil krajský súd náhradného obhajcu. Keďže sťažovateľ v petite nenapadol samotné opatrenie, ústavný súd ho nemohol preskúmať. Iba na prvý pohľad v ňom nezistil znaky svojvôle a poukázal na účel odseku 1, ktorým je predísť zmareniu úkonu. Tento postreh nemožno zamieňať s úplným preskúmaním zákonnosti opatrenia.
+
+*Ústavný súd SR, uznesenie zo dňa 13. 9. 2018, [IV. ÚS 490/2018](https://www.ustavnysud.sk/docDownload/052bd000-08e8-49c4-bf46-14d5a562db81).*
+
 ### § 43 — Oslobodenie od povinnosti obhajovania
 
 > **§ 43**
@@ -225,6 +493,42 @@ Náhradný obhajca disponuje rovnakými právami a povinnosťami ako riadny obha
 Povinnosť ustanoveného obhajcu prevziať obhajobu (§ 41 ods. 1) nie je absolútna — zo závažných dôvodov (napr. kolízia záujmov, zdravotné dôvody, strata dôvery vo vzťahu obhajca–obvinený) môže byť obhajca na svoju žiadosť alebo žiadosť obvineného oslobodený od tejto povinnosti. Zákon pamätá aj na opačný prípad, keď dôvodom výmeny nie je žiadosť obhajcu, ale jeho dlhodobé neplnenie povinností — ide o ochranu obvineného pred nedôslednou alebo pasívnou obhajobou, ktorá by mohla ohroziť účinnosť jeho práva na obhajobu.
 
 O oslobodení rozhoduje ten istý orgán, ktorý má právomoc obhajcu ustanoviť — predseda senátu, resp. v prípravnom konaní sudca pre prípravné konanie — čo zabezpečuje kontinuitu rozhodovacej právomoci. Kľúčovou procesnou zárukou je odsek 3, podľa ktorého pôvodný obhajca musí plniť svoje povinnosti až do skutočného (fakticky reálneho) prevzatia obhajoby novým obhajcom — táto úprava vylučuje procesnú medzeru, počas ktorej by obvinený zostal bez obhajcu, čo je osobitne dôležité pri povinnej obhajobe.
+
+**Skutočné prevzatie obhajoby.** Najvyšší súd pri použití ods. 3 skúmal, kto obvineného po vypovedaní plnej moci naďalej obhajoval. Doterajší obhajca predniesol aj záverečnú reč a pokračoval v obhajobe až do ustanovenia ďalšieho obhajcu. Popri náhradnej obhajkyni tak mal obvinený po celý čas aj zvoleného alebo ustanoveného obhajcu. Za rozhodujúce súd označil faktické prevzatie obhajoby iným obhajcom.
+
+*NS SR, uznesenie zo dňa 7. 4. 2020, [3Tdo/23/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126921), ECLI:SK:NSSR:2020:7113010503.2.*
+
+**Žiadosť o zmenu ustanoveného obhajcu.** Obvinený pred verejným zasadnutím namietal nedôveru k obhajcovi. Najvyšší súd porovnal žiadosť a vyjadrenie obhajcu so zápisnicou. Obaja sa zúčastnili a zo zápisnice nevyplynulo, že by obvinený žiadosť zopakoval alebo vyjadril nesúhlas. Za týchto okolností súd nezistil zásadné porušenie práva na obhajobu.
+
+*NS SR, uznesenie zo dňa 22. 1. 2020, [3Tdo/65/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127744), ECLI:SK:NSSR:2020:4217010221.1.*
+
+**Narušenie dôvery v ustanoveného obhajcu.** Krajský súd odlíšil nespokojnosť s výkonom obhajoby od pochybenia súdu. Keďže dôvera bola narušená, okresný súd žiadosti vyhovel a ustanovil iného obhajcu. Na hlavnom pojednávaní sa napokon zúčastnil obhajca, ktorého si obžalovaný zvolil.
+
+*Krajský súd v Bratislave, uznesenie zo dňa 15. 5. 2018, [4To/47/2018](https://obcan.justice.sk/content/public/item/db091f7a-ed2a-4988-8077-86a581e61de8), ECLI:SK:KSBA:2018:1117010688.3.*
+
+**Žiadosť o zmenu ustanovenej obhajkyne.** Obvinený namietal málo návštev vo väzbe a oneskorené zaslanie kópií zápisníc. Okresný súd si vyžiadal stanovisko obhajkyne a nezistil neplnenie povinností. Najvyšší súd posudzoval následok pre právo na obhajobu. Samotná nespokojnosť obvineného dovolací dôvod nezaložila.
+
+*NS SR, uznesenie zo dňa 10. 3. 2021, [3Tdo/8/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=122816), ECLI:SK:NSSR:2021:4418010898.1.*
+
+**Reakcia súdu na výhradu proti obhajcovi.** Pri posúdení postupu podľa odseku 1 bolo dôležité, kedy sa o nespokojnosti dozvedel súd. Podľa spisu dostal príslušné podanie po vyhlásení rozsudku. Následne pôvodného obhajcu oslobodil od povinnosti obhajovať a zabezpečil náhradu. Dovolací súd považoval túto reakciu za pohotovú.
+
+*NS SR, uznesenie zo dňa 10. 2. 2021, [1Tdo/6/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=122902), ECLI:SK:NSSR:2021:1518010647.1.*
+
+**Výhrady k práci ustanovenej obhajkyne.** Najvyšší súd poukázal na možnosť riešiť nespokojnosť s výkonom obhajoby návrhom na oslobodenie od povinnosti obhajovania. Obvinený počas zastupovania v prípravnom konaní takú nespokojnosť neprejavil a neskôr si obhajcu sám zvolil. Súd sa pri odmietnutí jeho výhrad oprel aj o to, že známe nedostatky prvýkrát namietal až v dovolaní.
+
+*NS SR, uznesenie zo dňa 25. 2. 2020, [4Tdo/53/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127147), ECLI:SK:NSSR:2020:1315010677.1.*
+
+**Vypovedanie plnej moci pred neverejným zasadnutím.** Odsúdený vypovedal plnú moc obhajkyni pred rozhodnutím o sťažnostiach vo veci podmienečného prepustenia. Najvyšší súd s odkazom na ods. 3 konštatoval, že to nebránilo vykonaniu neverejného zasadnutia. Vtedajšie znenie viazalo trvanie povinností skoršieho obhajcu na skutočné prevzatie obhajoby ďalším obhajcom.
+
+*NS SR, uznesenie zo dňa 24. 9. 2015, [6Urtos/1/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=162890), ECLI:SK:NSSR:2015:9015898839.1.*
+
+**Trvanie povinností pri zmene obhajcu.** Ustanovený obhajca oznámil narušenie dôvery a predseda senátu ho oslobodil od obhajovania až po hlavnom pojednávaní. Ústavný súd pri preskúmaní rozhodnutia o trovách vysvetlil, že aj pri okamžitom oslobodení by musel obhajca podľa odseku 3 plniť povinnosti až do prevzatia obhajoby iným obhajcom (bod 14).
+
+*Ústavný súd SR, uznesenie zo dňa 27. 2. 2025, [III. ÚS 118/2025](https://www.ustavnysud.sk/docDownload/126dc0a2-1d88-483d-a296-f69da0b113fa).*
+
+**Žiadosť o zmenu ustanovenej obhajkyne.** Ústavný súd považoval žiadosť za podnet na preverenie plnenia povinností obhajkyne. Závažnosť dôvodov posudzuje súd. Najvyšší súd preskúmal aj výhradu k oneskorenému podaniu námietky zaujatosti a vysvetlil, prečo by namietaný postup neovplyvnil výsledok (body 33 až 36).
+
+*Ústavný súd SR, nález zo dňa 28. 9. 2023, [III. ÚS 343/2022](https://www.ustavnysud.sk/docDownload/1bce5263-50c3-4357-86f9-1093369b21a8).*
 
 ### § 44 — Práva a povinnosti obhajcu
 
@@ -257,6 +561,50 @@ Odsek 4 rieši časové trvanie splnomocnenia — pokiaľ nebolo dohodnuté inak
 Napokon odseky 7 a 8 riešia situáciu plurality obhajcov toho istého obvineného — každý z nich má samostatné práva a povinnosti, na úkony postačuje prítomnosť jedného z nich (ak zákon nevyžaduje inak), a doručovanie písomností sa sústreďuje na jedného z nich (určeného obhajcami, prípadne prvého zvoleného, prípadne obvineným samotným) — toto pravidlo predchádza procesným komplikáciám pri doručovaní viacerým obhajcom naraz.
 
 *(Šiesty diel — Zúčastnená osoba)*
+
+**Dôkazný návrh obhajcu v mene obvinenej.** V spojení s § 34 ods. 1 Najvyšší súd vysvetlil, že právu obhajcu navrhovať dôkazy podľa odseku 2 zodpovedá povinnosť zaoberať sa každým návrhom. Obhajca navrhol umožniť obvinenej pred súdom prístup na internet na preukázanie rezervácií. Odôvodnené odmietnutie návrhu pre nepodstatnosť dokazovanej okolnosti súd v tomto prípade nepovažoval za zásadné porušenie práva na obhajobu.
+
+*NS SR, uznesenie zo dňa 14. 11. 2017, [3Tdo/36/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=142065), ECLI:SK:NSSR:2017:1216010430.1.*
+
+**Dôkazný návrh prostredníctvom obhajcu.** Najvyšší súd pri námietke nevykonania rekonštrukcie posudzoval, či ju navrhol sám obvinený alebo v jeho mene obhajca. Právo navrhovať dôkazy spojil s povinnosťou súdu zaoberať sa každým návrhom a rozhodnúť o ďalšom dokazovaní. V spise však takýto návrh pri opakovaných výzvach nezistil.
+
+*NS SR, uznesenie zo dňa 22. 5. 2018, [4Tdo/13/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=137683), ECLI:SK:NSSR:2018:4015898712.1.*
+
+**Poučenie o námietke zaujatosti a úloha obhajcu.** Obvinený až v dovolaní vytkol súdu, že ho nepoučil o možnosti namietať zaujatosť nového člena senátu. Najvyšší súd konštatoval nesplnenie podmienky podľa § 371 ods. 4. Doplnil, že obvinený bol po celý čas zastúpený obhajcom povinným poskytovať právnu pomoc a že výslovnú povinnosť súdu poskytnúť takéto konkrétne poučenie v Trestnom poriadku nenašiel.
+
+*NS SR, uznesenie zo dňa 23. 4. 2019, [2Tdo/9/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=131518), ECLI:SK:NSSR:2019:1113010607.1.*
+
+**Skutočný výkon obhajoby pred obnovou a po nej.** Pri námietke zásahu do práva na obhajobu Najvyšší súd preskúmal činnosť oboch postupne zvolených obhajcov. Prihliadol na ich účasť na výsluchoch, pojednávaniach a verejných zasadnutiach aj na podávanie návrhov a opravných prostriedkov. Dospel k záveru, že obhajoba mala priestor na uplatnenie práv a využila ho.
+
+*NS SR, uznesenie zo dňa 11. 1. 2018, [5Tdo/80/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=140586), ECLI:SK:NSSR:2018:1510010828.1.*
+
+**Výkon oprávnení obhajcu proti vôli obvineného.** Pri výklade účasti na vyšetrovacích úkonoch Najvyšší súd odlíšil oprávnenie obhajcu zúčastniť sa na úkone od povinnosti účasti. V súvislosti s odsekom 3 pripomenul význam pozbavenia alebo obmedzenia spôsobilosti na právne úkony pre možnosť konať aj proti vôli obvineného.
+
+*NS SR, uznesenie zo dňa 7. 10. 2020, [3Tdo/83/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=123523), ECLI:SK:NSSR:2020:6914010679.3.*
+
+**Preverenie skutočného výkonu obhajoby.** Pri sťažnosti na komunikáciu obhajkyne s obvineným Najvyšší súd prihliadol na spôsob, akým okresný súd žiadosť preveril, aj na absenciu zistení o porušení povinností. Z rozhodnutia nevyplýva všeobecná minimálna frekvencia návštev vo väzbe.
+
+*NS SR, uznesenie zo dňa 10. 3. 2021, [3Tdo/8/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=122816), ECLI:SK:NSSR:2021:4418010898.1.*
+
+**Hranice zásahu do vedenia obhajoby.** Nad rámec dôvodov odmietnutia dovolania súd pri námietke neúčasti zvoleného obhajcu na vyšetrovacích úkonoch zdôraznil nezávislosť obhajoby. Zásah orgánov spojil s očividnými nedostatkami alebo s dostatočným upozornením na ne. Ako príklad uviedol výzvu na nápravu zjavnej chyby ohrozujúcej opravný prostriedok. V tejto veci očividné zlyhanie nezistil.
+
+*NS SR, uznesenie zo dňa 27. 4. 2021, [4Tdo/39/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=172802), ECLI:SK:NSSR:2021:6116011011.1.*
+
+**Dôkazné návrhy prostredníctvom obhajcu.** Najvyšší súd spojil oprávnenie obhajcu podľa odseku 2 s právom samotnej obvinenej podľa § 34 ods. 1. Pri oboch spôsoboch uplatnenia návrhu treba zabezpečiť jeho procesné vybavenie. Pri hodnotení námietky porušenia práva na obhajobu skúmal aj skutočný priebeh dokazovania.
+
+*NS SR, uznesenie zo dňa 13. 5. 2020, [3Tdo/27/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=126448), ECLI:SK:NSSR:2020:7111011170.1.*
+
+**Pripojenie sa bývalého obhajcu k dovolaniu.** Najvyšší súd preskúmal plnomocenstvo z 19. októbra 2016. Oprávnenie zastupovať obvineného pred prvostupňovým a odvolacím súdom nebolo rozšírené na konanie o mimoriadnych opravných prostriedkoch a skončením trestného stíhania zaniklo. Na podanie tohto advokáta z 3. septembra 2018 preto súd neprihliadal. Samotné dovolanie obvineného posúdil osobitne.
+
+*NS SR, uznesenie zo dňa 5. 12. 2018, [3Tdo/54/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=133696), ECLI:SK:NSSR:2018:6816010230.1.*
+
+**Dôkazný návrh obhajcu.** Súd spojil oprávnenie obhajcu podľa ods. 2 s povinnosťou príslušného orgánu zaoberať sa každým návrhom. Vyhovenie, odmietnutie a rozhodnutie o skončení ďalšieho dokazovania rozlíšil ako možné procesné reakcie. Z práva navrhovať dôkazy nevyvodil nárok na vykonanie všetkých.
+
+*NS SR, uznesenie zo dňa 30. 9. 2010, [1 Tdo V 18/2010](https://www.nsud.sk/ws/opendata.php?getDecision&id=3304).*
+
+**Zabezpečenie sťažnosti počas neprítomnosti obhajcu.** Obhajca zabezpečil preberanie pošty a o doručení uznesenia vedel. Pri plánovanej neprítomnosti mal zabezpečiť aj včasné podanie opravného prostriedku. Najvyšší súd pri posúdení žiadosti o navrátenie lehoty vychádzal z povinností obhajcu podľa odsekov 1 a 2 aj z požiadavky odbornej starostlivosti.
+
+*Najvyšší súd SR, uznesenie zo dňa 21. 3. 2018, [2Tost/10/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=77901), ECLI:SK:NSSR:2018:9516100014.2.*
 
 ### § 45 — Zúčastnená osoba
 
@@ -318,6 +666,74 @@ Odsek 6 zdôrazňuje reštoratívny rozmer trestného konania — právo poškod
 
 Odseky 8 a 9 zavádzajú osobitný informačný mechanizmus pre poškodených ohrozených pobytom obvineného alebo odsúdeného na slobode — právo (na žiadosť, ale v prípade zisteného nebezpečenstva aj bez žiadosti) na informáciu o prepustení, úteku, prerušení výkonu trestu, zmene formy ochranného liečenia či výkone detencie. Ide o dôležitý preventívny a ochranný nástroj najmä pri obetiach násilnej trestnej činnosti, ktorý reflektuje smernicu EÚ o právach obetí trestných činov (2012/29/EÚ), pričom poškodený môže svoje rozhodnutie o tom, či chce byť informovaný, kedykoľvek zmeniť.
 
+**Povaha nároku na vrátenie príspevku.** Najvyšší súd rozlíšil nárok na náhradu škody spôsobenej trestným činom a osobitný verejnoprávny nárok na vrátenie nenávratného finančného príspevku. Pri posúdení nároku ministerstva zohľadnil správne konanie predchádzajúce poskytnutiu príspevku aj pravidlá jeho vrátenia. Uplatnený nárok podľa súdu nebolo možné priznať v adhéznom konaní.
+
+*NS SR, uznesenie zo dňa 20. 3. 2019, [3To/10/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=131928), ECLI:SK:NSSR:2019:9515100005.1.*
+
+**Totožnosť veci po rozhodnutí civilného súdu.** Najvyšší súd pri rozlíšení nároku poškodeného a povinnosti uloženej v skúšobnej dobe doplnil, že pri prekážke právoplatne rozhodnutej veci podľa odseku 4 treba skúmať totožnosť účastníkov aj predmetu konania. V posudzovanej veci civilné súdy uložili povinnosť plniť spoločnosti, v mene ktorej obvinená konala.
+
+*NS SR, rozsudok zo dňa 17. 7. 2019, [6Tdo/26/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=130198), ECLI:SK:NSSR:2019:4112010481.1.*
+
+**Spor o osobu oprávnenú na náhradu.** Obvinený spochybnil prechod nároku banky na označeného postupníka. Najvyšší súd preskúmal aj prílohu zmluvy a dospel k záveru, že nárok na náhradu škody nebol postúpený. Dovolanie však odmietol, pretože rozdiel v osobe príjemcu plnenia podľa neho zásadne neovplyvnil postavenie obvineného.
+
+*NS SR, uznesenie zo dňa 23. 1. 2020, [5Tdo/80/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127748), ECLI:SK:NSSR:2020:6116010565.1.*
+
+**Vymedzenie nároku do skončenia vyšetrovania.** Poškodená včas žiadala 70 000 eur za nemajetkovú ujmu. Bolestné a sťaženie spoločenského uplatnenia vyčíslila až na hlavnom pojednávaní. Súd skúmal včasnosť s prihliadnutím na dôvod aj výšku každého nároku.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 7. 9. 2020, [4T/13/2020](https://obcan.justice.sk/content/public/item/89c7ef2e-e632-427f-b0b3-de3ff353de30), ECLI:SK:SSPK:2020:9520100086.4.*
+
+**Čas predloženia lekárskeho posudku.** Najvyšší súd odlíšil februárové uplatnenie nemajetkovej ujmy od vyčíslenia bolestného a sťaženia spoločenského uplatnenia v auguste 2020. V tejto veci vyhodnotil druhú časť ako oneskorené uplatnenie nároku. Rozhodujúce bolo, čo poškodená žiadala do skončenia vyšetrovania.
+
+*NS SR, uznesenie zo dňa 26. 1. 2021, [4To/12/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124776), ECLI:SK:NSSR:2021:9520100086.1.*
+
+**Spresnenie sumy podľa odborného vyjadrenia.** Podľa rozsudku poškodený v prípravnom konaní požadoval najmenej 266 eur a následne sumu podľa odborného vyjadrenia. Na hlavnom pojednávaní zotrval na sume 1 467 eur. Súd priznal túto náhradu za odcudzené veci.
+
+*Okresný súd Zvolen, rozsudok zo dňa 21. 6. 2019, [4T/128/2018](https://obcan.justice.sk/content/public/item/d1476615-8c57-4bcd-8e40-c7a849a3460a), ECLI:SK:OSZV:2019:6718010651.5.*
+
+**Včasnosť nároku a jeho postupné vyčíslenie.** Okresný súd považoval nároky poškodeného a zdravotnej poisťovne za riadne a včas uplatnené. Pri zmenách konečných súm v prípravnom aj súdnom konaní prihliadol na to, že liečba poškodeného naďalej pokračovala.
+
+*Okresný súd Trebišov, rozsudok zo dňa 8. 4. 2019, [7T/111/2018](https://obcan.justice.sk/content/public/item/33dc35c3-ecf8-4a57-abc1-e40e833e1706), ECLI:SK:OSTV:2019:7918010542.4.*
+
+**Nárok poškodenej po zmene kvalifikácie.** Krajský súd overil riadne a včasné uplatnenie nároku podľa odseku 3. Výšku škody považoval za preukázanú a zachytenú v opise skutku. Aj pri novom rozhodnutí o prečine priznal poškodenej 20 eur.
+
+*Krajský súd v Prešove, rozsudok zo dňa 5. 8. 2020, [9To/28/2020](https://obcan.justice.sk/content/public/item/381a0117-7b4c-4a32-93b0-d62d5589826f), ECLI:SK:KSPO:2020:8518010066.2.*
+
+**Úprava výšky uplatneného nároku.** Na verejnom zasadnutí zástupca poškodeného odpočítal pätnásťpercentný podiel štátneho rozpočtu a žiadal náhradu 8 481,65 eura. Najvyšší súd vychádzal z riadneho a včasného uplatnenia nároku a z informácie, že v civilnom konaní ešte nebol právoplatne priznaný.
+
+*NS SR, rozsudok zo dňa 14. 4. 2020, [2To/2/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=126898), ECLI:SK:NSSR:2020:9517100060.2.*
+
+**Postavenie pestovateľa ako poškodeného.** Okresný súd preveril námietku, že poškodený nepreukázal vlastníctvo pozemkov. Zistil, že pôdu užíval na základe nájomných zmlúv a poškodené plodiny na nej pestoval na vlastný účet. Pri posúdení jeho postavenia vychádzal zo škody na týchto plodinách.
+
+*Okresný súd Nitra, rozsudok zo dňa 17. 4. 2019, [2T/35/2014](https://obcan.justice.sk/content/public/item/b679699a-d141-446d-91b8-06e5773ab54c), ECLI:SK:OSNR:2019:4114010373.16.*
+
+**Zmena stanoviska poškodenej.** Po vrátení veci poškodená pri výsluchu výslovne zmenila skoršie vyjadrenie a náhradu už nežiadala. Zároveň uviedla, že jej obžalovaný škodu dosiaľ nenahradil. Práve zmena jej stanoviska vysvetľuje, prečo súd o pôvodnom nároku v novom rozsudku nerozhodol.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 17. 7. 2020, [5T/7/2019](https://obcan.justice.sk/content/public/item/74b85c58-fd76-463b-8265-10263375a574), ECLI:SK:SSPK:2020:9519100167.3.*
+
+**Uplatnenie nákladov na liečbu.** Okresný súd pri nároku zdravotnej poisťovne osobitne zaznamenal včasné uplatnenie nároku a jeho vyčíslenie do skončenia prípravného konania. Podrobné vyúčtovanie liečebných nákladov potom využil pri rozhodovaní o výške náhrady.
+
+*Okresný súd Banská Bystrica, rozsudok zo dňa 19. 1. 2017, [1Tk/4/2016](https://obcan.justice.sk/content/public/item/bce632d7-8b09-407e-adc7-425ec8e888b4), ECLI:SK:OSBB:2017:6116011011.2.*
+
+**Predchádzajúci rozsudok proti spoločnosti.** V obchodnom spore bola na plnenie zaviazaná spoločnosť. Poškodený v trestnom konaní žiadal rovnakú sumu od jej konateľa. Najvyšší súd pre rozdiel v osobách odmietol záver o totožnosti nároku. Osobitne skúmal, či suma uplatnená proti konateľovi zodpovedá škode spôsobenej zvýhodnením veriteľa.
+
+*NS SR, uznesenie zo dňa 10. 12. 2015, [2Tdo/72/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=161179), ECLI:SK:NSSR:2015:6312010492.1.*
+
+**Čo porovnať pri predchádzajúcom rozhodnutí.** Ústavný súd vyžadoval totožnosť účastníkov, predmetu konania aj skutkových okolností. Hoci poškodená vyčíslila oba nároky podľa tých istých faktúr, proti spoločnosti žiadala cenu diela a proti konateľovi náhradu škody za porušenie jeho zákonných povinností. Súdy nevysvetlili, ako sa pri týchto rozdieloch mohla uplatniť prekážka skoršieho rozhodnutia.
+
+*Ústavný súd SR, nález zo dňa 3. 7. 2012, [IV. ÚS 55/2012](https://www.ustavnysud.sk/docDownload/7aa1f028-cdb6-4a3c-8102-b7c56fdbc389).*
+
+**Uplatnenie škody pri úverovom podvode.** Krajský súd v Žiline podľa odôvodnenia citovaného ÚS zistil riadne a včasné uplatnenie nároku podľa ods. 3. Výšku škody musel prvostupňový súd skúmať už pre právnu kvalifikáciu skutku. ÚS pri odmietnutí sťažnosti poukázal na možnosť obhajoby spochybniť dôvod aj výšku škody už v prvom stupni.
+
+*Ústavný súd SR, uznesenie zo dňa 28. 10. 2014, [I. ÚS 608/2014](https://www.ustavnysud.sk/docDownload/d33d9cef-8dca-4709-acce-0f764495e312).*
+
+**Vlastná ujma pozostalých.** Súd medzi poškodených zaradil aj najbližších pozostalých po obeti. Pri ich nárokoch vychádzal z emocionálnych následkov úmrtia pre každého z nich a overil, že nároky uplatnili včas už v prípravnom konaní.
+
+*Špecializovaný trestný súd, rozsudok zo dňa 6. 11. 2020, [3T/10/2020](https://obcan.justice.sk/content/public/item/5b264d14-b4da-44b1-8e05-3530a224bcb6), ECLI:SK:SSPK:2020:9520100067.15.*
+
+**Daňový nárok a postavenie poškodeného.** Okresný súd odlíšil verejnoprávny nárok štátu na daň od nároku na náhradu škody podľa odseku 3. Finančné riaditeľstvo nepripustil do konania s týmto majetkovým nárokom. Ostatné procesné práva poškodenej strany zostali zachované.
+
+*Okresný súd Liptovský Mikuláš, rozsudok zo dňa 18. 6. 2018, [3T/35/2014](https://obcan.justice.sk/content/public/item/3ddcef9b-8099-4f93-9469-a013d11b08eb), ECLI:SK:OSLM:2018:5614010187.9.*
+
 ### § 47 — Obmedzenia postavenia poškodeného a zastúpenie väčšieho počtu poškodených
 
 > **§ 47**
@@ -363,6 +779,10 @@ Spoločný zástupca má postavenie obdobné splnomocnencovi, avšak s dôležit
 Odseky 2 a 3 rozlišujú dve situácie vyžadujúce ustanovenie opatrovníka: keď zákonný zástupca nemôže práva vykonávať (odsek 2, opatrovník z radov advokátov) a keď samotný poškodený alebo štatutárny orgán poškodenej právnickej osoby nemôže práva vykonávať alebo hrozí nebezpečenstvo z omeškania (odsek 3, širšie vymedzený okruh opatrovníkov). Pri právnickej osobe ako poškodenom tak zákon rieši situáciu, keď štatutárny orgán je napríklad nekontaktný alebo v konflikte záujmov s trestným konaním. Proti rozhodnutiam o ustanovení opatrovníka je vždy prípustná sťažnosť.
 
 Odsek 4 zakotvuje prechod procesných práv poškodeného na jeho právneho nástupcu, pokiaľ ide o uplatnenie nároku na náhradu škody — typicky pri úmrtí poškodeného v priebehu konania prechádza toto oprávnenie na dedičov, čo zabezpečuje kontinuitu ochrany majetkových záujmov aj po zániku pôvodného nositeľa práva.
+
+**Nástupníctvo po smrti poškodeného.** Pri uplatnení nároku na náhradu škody okresný súd považoval dedičské rozhodnutie založené v spise za dostatočný dôkaz právneho nástupníctva. Nevyžiadal preto celý dedičský spis a náhradu priznal dedičom.
+
+*Okresný súd Nitra, rozsudok zo dňa 17. 4. 2019, [2T/35/2014](https://obcan.justice.sk/content/public/item/b679699a-d141-446d-91b8-06e5773ab54c), ECLI:SK:OSNR:2019:4114010373.16.*
 
 ### § 48a — Právo na sprievod dôverníka
 
@@ -423,6 +843,10 @@ Rozsah majetku, na ktorom možno nárok zaistiť, je pomerne široký a odráža
 Odsek 3 stanovuje limity zaistenia zhodné so všeobecnými civilnoprávnymi obmedzeniami exekúcie (veci nepostihnuteľné výkonom rozhodnutia, mzdové a obdobné pohľadávky, výživné, dávky sociálneho zabezpečenia) — ide o ochranu základných existenčných potrieb obvineného a osôb od neho závislých aj v priebehu zaistenia. Rozhodovacia právomoc je rozdelená medzi súd (v konaní pred súdom) a prokurátora (v prípravnom konaní), pričom v prípravnom konaní môže prokurátor konať aj z vlastnej iniciatívy bez návrhu poškodeného, ak to vyžaduje ochrana jeho záujmov najmä pri nebezpečenstve z omeškania — ide o dôležitú odchýlku od inak návrhovej povahy tohto inštitútu.
 
 Poškodený musí byť o zaistení vždy upovedomený vrátane poučenia o dôvodoch zrušenia zaistenia (odkaz na § 51 ods. 1), čo mu umožňuje sledovať vývoj zaistenia a prípadne reagovať na zmenu okolností.
+
+**Zaistenie po vydaní platobných rozkazov.** Krajský súd považoval platobné rozkazy proti spoločnosti za prekážku zaistenia nároku na majetku konateľa. Po zrušení jeho uznesenia mal najprv odôvodnene posúdiť totožnosť nárokov a až potom rozhodnúť o dôvodnosti návrhu. Ústavný súd sám zaistenie nenariadil.
+
+*Ústavný súd SR, nález zo dňa 3. 7. 2012, [IV. ÚS 55/2012](https://www.ustavnysud.sk/docDownload/7aa1f028-cdb6-4a3c-8102-b7c56fdbc389).*
 
 ### § 51 — Zrušenie a obmedzenie zaistenia
 
@@ -530,6 +954,14 @@ Odseky 3 až 6 zavádzajú osobitný procesný nástroj proti prieťahom v súdn
 
 Odsek 7 napokon odkazuje na zodpovednosť štátu za škodu spôsobenú nezákonným rozhodnutím alebo nesprávnym úradným postupom podľa osobitného zákona (zákon o zodpovednosti za škodu spôsobenú pri výkone verejnej moci), s výslovnou výnimkou pre škodu spôsobenú Európskou prokuratúrou — táto výnimka reflektuje osobitné postavenie Európskej prokuratúry ako orgánu EÚ, na ktorý sa vnútroštátny režim zodpovednosti štátu nevzťahuje a ktorého zodpovednosť sa spravuje právom EÚ.
 
+**Oneskorené predloženie sťažnosti na prieťahy.** Sťažnosť z 24. augusta 2025 dostal predseda senátu so spisom až 8. októbra po personálnej výmene na oddelení. Nadriadenému súdu ju predložil 10. októbra a ten ju 21. októbra zamietol. Ústavný súd v postupe okresného súdu videl nedostatok, ktorého intenzita v tomto prípade nepostačovala na záver o porušení namietaných práv (body 12 a 13).
+
+*Ústavný súd SR, uznesenie zo dňa 16. 6. 2026, [IV. ÚS 350/2026](https://www.ustavnysud.sk/docDownload/cc321021-3f8a-46b4-a3cd-ecececeb1c6b).*
+
+**Nečinnosť pri rozhodovaní o prepustení.** V bodoch 23 a 24 ústavný súd označil sťažnosť podľa ods. 3 za účinný prostriedok na určenie lehoty na rozhodnutie o žiadosti. Sťažovateľ netvrdil ani nedoložil jej využitie. Námietka nečinnosti bola preto neprípustná.
+
+*Ústavný súd SR, uznesenie zo dňa 15. 4. 2021, [III. ÚS 263/2021](https://www.ustavnysud.sk/docDownload/e4b89e63-2a88-44fb-bc75-a9e39351c9e8).*
+
 ### § 56 — Dožiadanie
 
 > **§ 56**
@@ -592,6 +1024,34 @@ Odseky 3 až 7 upravujú technické spôsoby vyhotovenia zápisnice o hlavnom po
 
 Odsek 8 napokon vylučuje z pôsobnosti tohto ustanovenia úkony probácie a mediácie, pre ktoré platí osobitný, jednoduchší režim zaznamenávania podľa nasledujúceho § 58a — ide o uznanie odlišnej, menej formálnej povahy týchto alternatívnych postupov v porovnaní s klasickými procesnými úkonmi.
 
+**Záznam o možnosti urobiť vyhlásenie.** Najvyšší súd pri námietke chýbajúceho poučenia vysvetlil, že zápisnica má osvedčiť vykonanie úkonu a stručne a výstižne zachytiť jeho priebeh. Doslovný prepis nepovažoval v tejto veci za potrebný. Zo zápisnice zistil, že obžalovaný dostal možnosť urobiť vyhlásenie a oznámil, že žiadne z vyhlásení urobiť nechce.
+
+*NS SR, uznesenie zo dňa 22. 8. 2018, [3Tdo/40/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=135565), ECLI:SK:NSSR:2018:5814010010.1.*
+
+**Zápisnica ako podklad na preverenie obhajoby.** Pri kontrole verejného zasadnutia Najvyšší súd poukázal na význam zachytenia priebehu úkonu, návrhov strán a námietok proti obsahu zápisnice. Z jednotlivých záznamov o vystúpeniach obvineného overil, kedy mohol reagovať na dokazovanie a predniesť vlastné návrhy.
+
+*NS SR, uznesenie zo dňa 26. 9. 2017, [4Tdo/77/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=143492), ECLI:SK:NSSR:2017:4110010188.1.*
+
+**Identita svedka a čas výsluchu nestačili.** Zápisnice z dvoch pojednávaní zachytili mená vypočutých a čas výsluchov, chýbal však obsah výpovedí. Na pripojenom zvukovom zázname sa nedali presne rozlíšiť vypočúvané osoby. Krajský súd preto nemohol spoľahlivo zistiť, čo vypovedali.
+
+*Krajský súd v Prešove, uznesenie zo dňa 27. 11. 2018, [10To/20/2018](https://obcan.justice.sk/content/public/item/0c90fae1-10d6-426e-b3ff-af417803fe7b), ECLI:SK:KSPO:2018:8714010506.2.*
+
+**Neskoršie prečítanie prepisu.** Podľa krajského súdu sa nedostatok záznamu výpovedí neodstránil tým, že okresný súd po vrátení veci prečítal prepis nevyhovujúcej nahrávky. Osobitne však posúdil zápisnice z prípravného konania prečítané so súhlasom prokurátora a obžalovaného.
+
+*Krajský súd v Prešove, uznesenie zo dňa 11. 3. 2020, [10To/30/2019](https://obcan.justice.sk/content/public/item/2f166ea7-75b8-4373-a968-1c0ecf82f13d), ECLI:SK:KSPO:2020:8714010506.3.*
+
+**Spísanie zápisnice na policajnom oddelení.** Krajský súd vychádzal z pravidla, že zápisnica sa spisuje spravidla pri úkone alebo bezprostredne po ňom. V tejto veci nepovažoval následné spísanie zápisnice o vydaní veci na policajnom oddelení za dôvod nepoužiteľnosti dôkazu. Nález III. ÚS 37/2022 zrušil následné dovolacie uznesenie. Sťažnosť proti tomuto rozsudku Ústavný súd SR odmietol pre nedostatok právomoci (bod 28).
+
+*Krajský súd v Trnave, rozsudok zo dňa 2. 11. 2017, [5To/87/2017](https://obcan.justice.sk/content/public/item/ff285e87-30a3-45d8-b27b-37a8ff6893e5), ECLI:SK:KSTT:2017:2316010302.2.*
+
+**Čo znalec nadiktoval.** Pri kontrole zápisnice z hlavného pojednávania 22. septembra 2011 Najvyšší súd rozlíšil prečítanie písomného posudku na č. l. 180 až 193 od nadiktovania jeho doplnenia podľa ods. 3. Námietku, že dôkaz nebol vykonaný zákonným spôsobom, odmietol s odkazom na záznam na č. l. 204.
+
+*NS SR, uznesenie zo dňa 17. 10. 2018, [3Tdo/7/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=134356), ECLI:SK:NSSR:2018:4111010676.1.*
+
+**Rozsah zápisnice.** Na výhradu, že zápisnica nezachytáva presné znenie svedeckých výpovedí, najvyšší súd odpovedal odkazom na odsek 4. Pri diktovaní zápisnice predsedom senátu sa zaznamenáva podstatný obsah výpovedí.
+
+*Najvyšší súd SR, uznesenie zo dňa 2. 9. 2020, [3Tdo/24/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123727), ECLI:SK:NSSR:2020:6918010376.1.*
+
 ### § 58a — Zaznamenávanie úkonov probácie a výsledku mediácie
 
 > **§ 58a**
@@ -628,6 +1088,10 @@ Osobitná výnimka platí pre výsluch prostredníctvom videokonferenčného zar
 
 Odsek 3 rieši prekážku na strane predsedu senátu (napríklad dlhodobá práceneschopnosť) náhradným podpisom iného sudcu toho istého súdu, s poznámkou dôvodu, ak by prekážka nastala aj u neho. Odsek 4 napokon chráni osoby, ktoré nevedia čítať alebo písať — zápisnicu im prečíta vykonávajúci orgán, čo je zaznamenané v zápisnici, aby bolo zrejmé, že táto osoba mala plnú možnosť oboznámiť sa s obsahom zápisnice napriek svojej negramotnosti.
 
+**Zodpovednosť za zápisnicu z verejného zasadnutia.** Najvyšší súd pri skúmaní priebehu odvolacieho konania pripomenul zodpovednosť predsedu senátu za zápisnicu, ktorú podpisuje spolu so zapisovateľom. Výhradu proti postupu predsedu senátu preveril podľa konkrétneho obsahu zápisnice vrátane záznamu o založení písomného vyjadrenia obvineného.
+
+*NS SR, uznesenie zo dňa 26. 9. 2017, [4Tdo/77/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=143492), ECLI:SK:NSSR:2017:4110010188.1.*
+
 ### § 60 — Oprava a doplnenie záznamu alebo zápisnice
 
 > **§ 60**
@@ -641,6 +1105,10 @@ Odsek 3 rieši prekážku na strane predsedu senátu (napríklad dlhodobá prác
 § 60 upravuje mechanizmus nápravy chýb v zápisnici alebo zázname. O prípadných námietkach proti obsahu zápisnice (napríklad zaznamenaných podľa § 58 ods. 1 písm. f) rozhoduje samotný orgán, ktorého záznam alebo zápisnicu ide — proti tomuto rozhodnutiu je prípustná sťažnosť, čo umožňuje nezávislý prieskum, ak by orgán o vlastnej dokumentácii rozhodol nesprávne.
 
 Odsek 2 rieši jednoduchší prípad zjavných pisárskych chýb a iných zrejmých nesprávností (napr. preklep v mene, chybný dátum), ktoré možno opraviť i po podpise zápisnice bez potreby formálneho rozhodovacieho konania — dôležitou zárukou je požiadavka, aby pôvodný text zostal čitateľný (t. j. nie prepísaním, ale spôsobom umožňujúcim spätnú kontrolu pôvodného znenia), pričom opravu podpisuje ten, kto ju nariadil, čím sa zachováva sledovateľnosť (audit trail) vykonanej zmeny.
+
+**Námietky proti zachyteniu priebehu zasadnutia.** Pri tvrdení, že odvolací súd neumožnil obvinenému vyjadriť sa, Najvyšší súd vychádzal zo zápisnice, ktorá zachytávala viaceré jeho vystúpenia. Pri hodnotení jej významu poukázal aj na to, že žiadna zo strán nespochybnila zachytený priebeh postupom podľa § 58 ods. 1 písm. f) a § 60 ods. 1.
+
+*NS SR, uznesenie zo dňa 26. 9. 2017, [4Tdo/77/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=143492), ECLI:SK:NSSR:2017:4110010188.1.*
 
 ### § 61 — Zápisnica o hlasovaní
 
@@ -662,6 +1130,10 @@ Zabezpečovacím mechanizmom dôvernosti je zalepenie zápisnice a jej pripojeni
 
 Odsek 4 zavádza výnimku pre jednoduché, jednomyseľné rozhodnutia prijaté poradou priamo v pojednávacej sieni bez prerušenia pojednávania — v takom prípade sa osobitná zápisnica o hlasovaní nevyhotovuje, čím sa šetrí procesný čas pri rutinných, nesporných rozhodnutiach.
 
+**Obsah zápisnice a verejnosť výsledku hlasovania.** Najvyšší súd spojil pravidlo odseku 3 s osobitným režimom porady a hlasovania podľa § 170. Na námietku obvineného, že v rozhodnutiach chýbal pomer hlasov, vysvetlil, prečo sa v trestnej veci neuplatnilo všeobecné pravidlo zákona o súdoch o zverejnení výsledku hlasovania.
+
+*NS SR, uznesenie zo dňa 23. 4. 2019, [2Tdo/9/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=131518), ECLI:SK:NSSR:2019:1113010607.1.*
+
 ### § 61a — Zvukový záznam hlavného pojednávania a verejného zasadnutia
 
 > **§ 61a**
@@ -673,6 +1145,18 @@ Odsek 4 zavádza výnimku pre jednoduché, jednomyseľné rozhodnutia prijaté p
 Toto ustanovenie zavádza povinné zvukové zaznamenávanie hlavného pojednávania a tej časti verejného zasadnutia, v ktorej sa vykonáva dokazovanie — ide o dôležitý moderný nástroj zvyšujúci vernosť a preskúmateľnosť priebehu konania nad rámec písomnej zápisnice, ktorá aj pri najdôkladnejšom vedení nemôže zachytiť všetky nuansy ústneho prejavu (tón hlasu, váhanie, spôsob formulácie). Zvukový záznam slúži ako doplnkový, objektívny zdroj informácií o priebehu pojednávania, ktorý môže byť využitý napríklad pri posudzovaní opravných prostriedkov alebo pri spochybnení obsahu zápisnice.
 
 Záznam sa uchováva na nosiči dát, ktorý je súčasťou spisu, čo zabezpečuje jeho trvalú dostupnosť pre všetky oprávnené osoby s prístupom k spisu; zákon pripúšťa aj iný vhodný spôsob uchovávania, čo ponecháva priestor pre technologický vývoj a rôzne systémové riešenia jednotlivých súdov.
+
+**Rozdiel medzi kontrolnou nahrávkou a podkladom zápisnice.** Krajský súd pri zázname podľa § 61a zdôraznil celistvosť a neprerušovanie. Pri vyhotovení zápisnice zo záznamu podľa § 58 bolo potrebné bezpečne priradiť prejavy jednotlivým osobám. Prekrývanie hlasov na použitej nahrávke tomu bránilo.
+
+*Krajský súd v Prešove, uznesenie zo dňa 11. 3. 2020, [10To/30/2019](https://obcan.justice.sk/content/public/item/2f166ea7-75b8-4373-a968-1c0ecf82f13d), ECLI:SK:KSPO:2020:8714010506.3.*
+
+**Nezaznamenaný úvod hlavného pojednávania.** Najvyšší súd odlíšil povinnosť zaznamenať celé hlavné pojednávanie od pravidla pre verejné zasadnutie, pri ktorom poukázal na rozsah vykonávaného dokazovania. Vynechanie úvodu hlavného pojednávania bolo chybou. Keďže záznam zachytil celé dokazovanie a obvinený neuviedol, ako mu chýbajúca časť sťažila obhajobu, táto chyba sama v danej veci nenaplnila dovolací dôvod podľa § 371 ods. 1 písm. c).
+
+*NS SR, rozsudok zo dňa 21. 1. 2020, [4Tdo/63/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127716), ECLI:SK:NSSR:2020:1517010370.1.*
+
+**Chýbajúci záznam a sporné znenie výroku.** Asistentka senátu po vyhlásení rozsudku doplnila právnu vetu v zápisniciach a pripojila údaj o tom, ako mal výrok zaznieť. Odvolací súd tento údaj nemohol overiť, pretože nosič so zvukovým záznamom hlavného pojednávania nebol súčasťou spisu.
+
+*Najvyšší súd SR, uznesenie zo dňa 20. 2. 2019, [6To/5/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=132131), ECLI:SK:NSSR:2019:9516100177.1.*
 
 ### § 61b — Vykonávanie výsluchu prostredníctvom videokonferenčného zariadenia
 
@@ -716,6 +1200,18 @@ Odsek 2 podrobne upravuje osobitný postup pri ústnom podaní trestného oznám
 
 Odsek 3 rieši anonymné podania (bez identifikácie odosielateľa alebo s nepravdivými údajmi o totožnosti) — orgán nie je povinný takéto podanie vybavovať, pokiaľ z jeho obsahu nevyplýva dôvodné podozrenie zo spáchania trestného činu; ak podanie patrí do pôsobnosti iného orgánu, postúpi sa mu na prešetrenie. Táto úprava vyvažuje potrebu efektívneho využívania kapacít orgánov činných v trestnom konaní (aby neboli zavalené neseriózne podanými anonymnými podaniami) s povinnosťou reagovať na skutočne dôvodné oznámenia bez ohľadu na anonymitu oznamovateľa.
 
+**Obsah dovolania pri odlišnom označení dôvodu.** Generálny prokurátor označil za dovolací dôvod nesprávne právne posúdenie skutku. Najvyšší súd podľa obsahu podania zistil, že žiadal inak vyhodnotiť listiny a svedecké výpovede a zmeniť z nich vyvodené skutkové zistenia. Toto rozlíšenie rozhodlo aj o tom, či bol oprávnený také dovolanie podať.
+
+*NS SR, uznesenie zo dňa 29. 5. 2018, [2Tdo/26/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=137431), ECLI:SK:NSSR:2018:6114011237.1.*
+
+**Odpor proti rozsudku posúdený ako odvolanie.** Obžalovaný označil podanie ako odpor, napadol však vinu i trest uložený rozsudkom a žiadal jeho zrušenie. Najvyšší súd ho posúdil ako odvolanie, overil oprávnenie podávateľa a včasnosť a skúmal, ktoré námietky možno po prijatí vyhlásenia o nepopretí skutkov preskúmať.
+
+*NS SR, uznesenie zo dňa 11. 2. 2020, [4To/11/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127486), ECLI:SK:NSSR:2020:9519100096.1.*
+
+**Obsah námietky proti celému súdu.** Obžalovaný rozšíril výhrady voči nestrannosti na všetkých sudcov odvolacieho súdu. Najvyšší súd posúdil podanie zo 6. novembra 2008 podľa obsahu ako žiadosť o odňatie veci. Osobitne potom skúmal, či tvrdené okolnosti predstavujú dôležitý dôvod podľa § 23 ods. 1. Ide o príklad posúdenia obsahu podania, hoci súd § 62 výslovne necitoval.
+
+*NS SR, uznesenie zo dňa 3. 12. 2008, [3 Ndt 16/2008](https://www.nsud.sk/ws/opendata.php?getDecision&id=15011).*
+
 ### § 63 — Počítanie lehôt
 
 > **§ 63**
@@ -740,6 +1236,22 @@ Odsek 5 zavádza tzv. posun lehoty na najbližší pracovný deň, ak by jej kon
 
 Odsek 6 upravuje tzv. zachovanie lehoty pri podaní urobenom na nesprávnom, ale zákonom uznanom mieste — ide o širokú ochranu podávateľa, ktorá zohľadňuje osobitné životné situácie (osoby vo väzbe či výkone trestu, príslušníci ozbrojených síl v službe), kde reálne odovzdanie podania priamo orgánu, ktorý má vo veci rozhodnúť, môže byť sťažené alebo nemožné. Podanie na pošte, u nadriadeného orgánu či u riaditeľa ústavu sa preto považuje za včasné, aj keď fyzicky k adresátovi dorazí neskôr, čo chráni procesné práva osôb v obmedzených podmienkach.
 
+**Koniec lehoty určenej podľa rokov.** Pri dovolaní obvineného Najvyšší súd použil pravidlo odseku 4 o číselnej zhode dní. Za rozhodujúce považoval doručenie rozsudku obvinenému 2. mája 2011. Ako posledný deň trojročnej lehoty označil 2. máj 2014. Osobné podanie obhajcu na súde prvého stupňa 13. februára 2015 preto vyhodnotil ako oneskorené. Výpočet sa týkal samostatného dovolania obvineného.
+
+*NS SR, uznesenie zo dňa 8. 1. 2019, [4Tdo/13/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=133136), ECLI:SK:NSSR:2019:9015897685.1.*
+
+**Koniec trojročnej lehoty v deň pracovného voľna.** Rozsudok bol obvinenému doručený 12. novembra 2014. Najvyšší súd najprv podľa odseku 4 určil zodpovedajúci deň posledného roka lehoty na 12. november 2017. Keďže išlo o deň pracovného voľna, podľa odseku 5 pokladal za posledný deň na podanie dovolania najbližší pracovný deň, 13. november 2017.
+
+*NS SR, uznesenie zo dňa 16. 4. 2019, [2Tdo/24/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=131661), ECLI:SK:NSSR:2019:7614010530.1.*
+
+**Podanie z ústavu a doručenie súdu.** Obžalovaný urobil písomné odvolanie v ústave na výkon väzby 29. júla. Na prvostupňový súd došlo 3. augusta. Najvyšší súd výslovne označil odvolanie za včasné. V odôvodnení rozlíšil oba dátumy, osobitný spor o výpočet lehoty však neriešil.
+
+*NS SR, uznesenie zo dňa 9. 3. 2021, [5To/10/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=122819), ECLI:SK:NSSR:2021:9519100240.1.*
+
+**Kontrola posledného dňa lehoty podľa obálky a údajov pošty.** Rozsudok bol doručený 15. marca 2021. Pri nezapočítaní dňa doručenia pripadol pätnásty deň na 30. marca. Súd porovnal dátum na obálke s údajom pošty podľa podacieho čísla. Už samotné podanie zásielky 31. marca bolo oneskorené, hoci na súd prišla až 6. apríla. Súd pri výpočte výslovne citoval § 309 ods. 1.
+
+*NS SR, uznesenie zo dňa 15. 4. 2021, [5Urto/4/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=122602), ECLI:SK:NSSR:2021:1019200375.1.*
+
 ### § 64 — Navrátenie lehoty
 
 > **§ 64**
@@ -757,6 +1269,22 @@ Navrátenie lehoty (restitutio in integrum) je procesným nástrojom, ktorý zmi
 Osobitná úprava platí pre odvolanie proti rozsudku — odôvodnenie odvolania možno podať ešte v osemdňovej lehote od doručenia uznesenia o povolení navrátenia lehoty, čo reflektuje väčšiu komplexnosť odvolania oproti iným opravným prostriedkom a poskytuje dostatočný priestor na jeho kvalifikované odôvodnenie po povolení navrátenia.
 
 Odsek 2 rieši nadväzujúcu situáciu, keď bol opravný prostriedok už formálne zamietnutý ako omeškaný — povolenie navrátenia lehoty musí byť sprevádzané zrušením tohto zamietavého rozhodnutia, inak by navrátenie lehoty bolo bezúčelné. Odsek 3 napokon rozširuje procesný postup podľa odsekov 1 a 2 aj na prípad, keď sa dodatočne ukáže, že lehota v skutočnosti vôbec zmeškaná nebola (napr. chybný výpočet lehoty orgánom) — aj v takom prípade treba zrušiť nesprávne rozhodnutie o zamietnutí opravného prostriedku ako omeškaného, analogicky k postupu pri navrátení lehoty.
+
+**Prekážka a okamih jej zániku.** Obvinený tvrdil, že sa o dovolaní dozvedel až pri štúdiu vo väzenskej knižnici. Najvyšší súd v okolnostiach prípadu neuznal tvrdenú nevedomosť za dôležitý dôvod. Navyše chýbal konkrétny údaj, kedy prekážka odpadla. Už v decembri 2017 obvinený žiadal o navrátenie lehoty bez pripojenia dovolania. Túto žiadosť vzal späť a ďalšiu podal s dovolaním až v októbri 2018. Pri posudzovaní včasnosti treba odlíšiť formuláciu „do troch pracovných dní“ v závere úvahy od textu vtedajšieho odseku 1, ktorý uvádzal „do troch dní od odpadnutia prekážky“.
+
+*NS SR, uznesenie zo dňa 16. 4. 2019, [2Tdo/24/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=131661), ECLI:SK:NSSR:2019:7614010530.1.*
+
+**Výsledok žiadosti o navrátenie lehoty.** Podľa opisu priebehu konania krajský súd nepovolil navrátenie lehoty na podanie odporu a zamietol sťažnosť obvineného. Pri posúdení podmienok dovolania preto Najvyšší súd vychádzal z toho, že odpor zostal oneskorený. Dôvody nepovolenia navrátenia lehoty sám neposudzoval.
+
+*NS SR, uznesenie zo dňa 7. 3. 2018, [3Tdo/4/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=139143), ECLI:SK:NSSR:2018:4416893558.1.*
+
+**Prekážka podania dovolania a včasnosť žiadosti.** Najvyšší súd odlíšil problém zabezpečenia obhajcu od otázky, či obvinený požiadal o navrátenie lehoty do troch dní od odpadnutia prekážky. Žiadosti nevyhovel pre nedodržanie tejto lehoty. Presný deň odpadnutia prekážky výslovne neurčil. Ústavný súd v uznesení IV. ÚS 430/2012 zo 16. augusta 2012 odmietol sťažnosť ako zjavne neopodstatnenú. Sťažovateľ namietal neustanovenie obhajcu, ale nespochybnil záver o oneskorenosti žiadosti.
+
+*NS SR, uznesenie zo dňa 3. 5. 2012, [6 Ndt 6/2012](https://www.nsud.sk/ws/opendata.php?getDecision&id=22914).*
+
+**Dôležitý dôvod a včasnosť žiadosti.** Najvyšší súd neuznal plánovanú rekreáciu obhajcu ako prekážku včasného podania sťažnosti. Navyše po návrate 20. februára už obhajca mohol konať, no o navrátenie lehoty požiadal až 1. marca. Následné ochorenie nepreukázal. Súd preto nezistil ani splnenie trojdňovej lehoty na podanie žiadosti.
+
+*Najvyšší súd SR, uznesenie zo dňa 21. 3. 2018, [2Tost/10/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=77901), ECLI:SK:NSSR:2018:9516100014.2.*
 
 ### § 65 — Doručovanie
 
@@ -810,6 +1338,22 @@ Odsek 2 obmedzuje okruh osôb oprávnených prevziať zásielku do vlastných r�
 
 Zásadný rozdiel oproti bežnému doručovaniu (§ 65) spočíva v tom, že fikcia doručenia uplynutím odbernej lehoty sa neuplatňuje pri troch osobitne významných písomnostiach — obžalobe, uznesení o podmienečnom zastavení trestného stíhania a trestnom rozkaze (odseky 3 a 4, záverečné vety). Zákonodarca tu uprednostnil skutočnú vedomosť adresáta pred procesnou fikciou vzhľadom na mimoriadny význam týchto úkonov pre postavenie obvineného — bez skutočného doručenia obžaloby by napríklad nemohlo dôjsť k plynutiu lehôt na prípravu obhajoby, a fiktívne doručenie trestného rozkazu by mohlo pripraviť obvineného o možnosť podať odpor bez toho, aby sa vôbec dozvedel o jeho existencii.
 
+**Doručovanie na inú než oznámenú adresu.** Jeden z obvinených oznámil adresu na doručovanie už v konaní o väzbe a okresný súd ju akceptoval. Uznesenie krajského súdu sa mu však pokúšal doručiť na dve iné adresy. Najvyšší súd preto vylúčil fikciu doručenia podľa odseku 4 a pri posudzovaní včasnosti dovolania ministerky vychádzal z toho, že tomuto obvinenému uznesenie stále nebolo doručené.
+
+*NS SR, rozsudok zo dňa 15. 5. 2019, [3Tdo/8/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=131139), ECLI:SK:NSSR:2019:6114010390.1.*
+
+**Doručovanie na adresu uvedenú pri výsluchu.** Pri preverovaní predvolania na verejné zasadnutie Najvyšší súd porovnal adresu uvedenú obvineným pri výsluchu s údajmi v spise a správou obce. Prvý pokus o doručenie s výzvou na opakované doručenie sa uskutočnil 1. decembra 2016, ďalší pokus a uloženie zásielky 2. decembra. Súd vychádzal z odseku 3, pretože adresáta nezastihli na adrese, ktorú na doručovanie sám uviedol.
+
+*NS SR, uznesenie zo dňa 12. 6. 2018, [2Tdo/30/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=136826), ECLI:SK:NSSR:2018:6416010181.1.*
+
+**Doručenie rozsudku pri neprevzatí zásielky.** Najvyšší súd overoval adresu uvedenú obvinenou na doručovanie aj údaje na obálke. Po neúspešných pokusoch 21. a 22. marca 2016 bola zásielka 22. marca uložená na pošte. Za deň doručenia podľa vtedajšieho § 66 ods. 3 súd považoval 29. marec. Od tohto dátumu odvíjal záver o oneskorení odvolania.
+
+*NS SR, uznesenie zo dňa 21. 12. 2016, [3Tdo/73/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=150503), ECLI:SK:NSSR:2016:5415010060.1.*
+
+**Doručenie a podmienky konania v neprítomnosti.** Zásielku s predvolaním si odsúdený nevyzdvihol. Krajský súd vychádzal z fikcie doručenia, ale nevysvetlil, prečo môže konať bez osoby, ktorej účasť označil za nevyhnutnú. Najvyšší súd vyžadoval samostatné posúdenie podmienok podľa § 293. Záver o doručení túto otázku nevyriešil.
+
+*NS SR, uznesenie zo dňa 24. 10. 2018, [3Urtos/8/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=134298), ECLI:SK:NSSR:2018:9018200101.1.*
+
 ### § 66a — Doručovanie elektronickými prostriedkami
 
 > **§ 66a**
@@ -833,6 +1377,10 @@ Toto krátke, ale systematicky dôležité ustanovenie vylučuje aplikáciu vše
 Ustanovenie rieši situáciu úmyselného odopretia prevzatia písomnosti adresátom — ide o obranu proti obštrukčnej taktike, ktorou by sa adresát mohol snažiť vyhnúť účinkom doručenia (napríklad plynutiu lehoty) tým, že jednoducho odmietne zásielku prevziať. Zákon preto priznáva orgánu, ktorý písomnosť odoslal, právomoc posúdiť dôvodnosť odopretia — ak je bezdôvodné, nastupuje fikcia doručenia dňom odopretia, čím sa znemožňuje účelové zmarenie procesných účinkov doručenia.
 
 Podmienkou uplatnenia tejto fikcie je, aby bol adresát vopred upozornený na tento následok doručovateľom v momente pokusu o doručenie (odsek 2, posledná veta) — táto informačná povinnosť je podstatnou procesnou zárukou, ktorá zabezpečuje, že adresát si je vedomý dôsledkov svojho konania, a bráni tak svojvoľnému alebo neinformovanému uplatneniu tejto prísnej fikcie doručenia.
+
+**Poučenie pred odmietnutím písomnosti.** Obhajoba namietala, že na upovedomení o výsluchu nebol záznam o poučení. Senát vychádzal aj zo zápisnice o rannom výsluchu obvineného, podľa ktorej mu vyšetrovateľ prečítal poučenie vrátane následkov podľa ods. 2. Pri neskoršom pokuse doručiť upovedomenie posudzoval aj to, či mal obvinený reálnu možnosť zúčastniť sa výsluchu svedkyne a klásť jej otázky.
+
+*NS SR, uznesenie zo dňa 15. 5. 2019, [3Tdo/69/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=131225), ECLI:SK:NSSR:2019:5917010200.1.*
 
 ### § 68 — Doručovanie právnickým osobám
 
@@ -876,6 +1424,34 @@ Odmietnutie práva nazerať do spisu v prípravnom konaní podlieha dvojstupňov
 
 Odsek 5 kladie dôraz na ochranu rôznych druhov chráneného tajomstva (utajované skutočnosti, obchodné, bankové, daňové, poštové, telekomunikačné tajomstvo) pri povoľovaní nazerania do spisu — ide o vyváženie práva na informácie s ochranou legitímnych záujmov tretích osôb, ktorých údaje sa v spise môžu nachádzať. Osobitne významný je odsek 6, ktorý pri rozhodovaní o väzbe rieši napätie medzi utajením vyšetrovania a právom obvineného poznať dôkazy, na základe ktorých sa o jeho väzbe rozhoduje — aj keď sudca pre prípravné konanie odoprie nazretie do celého spisu, musí sprístupniť aspoň tie časti, ktoré obsahujú skutočnosti a dôkazy relevantné pre samotné rozhodnutie o väzbe (s odkazom na § 71 až 87 a § 339) — táto úprava reflektuje judikatúru Európskeho súdu pre ľudské práva k spravodlivosti väzobného konania (zásada „rovnosti zbraní" pri rozhodovaní o obmedzení osobnej slobody).
 
+**Štúdium spisu v prípravnom konaní.** Pri námietke, že vyšetrovateľ pred výsluchom neumožnil nahliadnuť do spisu, dovolací súd pripomenul možnosť odopretia podľa odseku 2. Poukázal aj na záznam vyšetrovateľa o nevyužitej možnosti študovať spis. Samotný postup vyšetrovateľa v tejto veci nepovažoval za predmet dovolacieho prieskumu.
+
+*NS SR, uznesenie zo dňa 18. 2. 2021, [5Tdo/71/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=122889), ECLI:SK:NSSR:2021:5416010171.1.*
+
+**Nahliadnutie do spisu s tlmočníkom.** Pri preverovaní jazykových námietok krajský súd zistil, že obvinenému umožnili na jeho žiadosť nahliadnuť do vyšetrovacieho spisu v prítomnosti obhajcu a tlmočníka zo srbského jazyka. Tlmočník mu pritom pretlmočil aj výpoveď svedkyne.
+
+*Krajský súd v Bratislave, uznesenie zo dňa 15. 5. 2018, [4To/47/2018](https://obcan.justice.sk/content/public/item/db091f7a-ed2a-4988-8077-86a581e61de8), ECLI:SK:KSBA:2018:1117010688.3.*
+
+**Konkretizácia odopretého prístupu.** Odvolací súd z námietky nezistil, kedy a ako malo byť obžalovanému odmietnuté nahliadnutie do spisu. Zaoberal sa aj možnosťou oboznámiť sa s podkladmi pred súdom, predkladať dôkazy a vyjadriť sa k dôkazom v neprospech obžalovaného.
+
+*Krajský súd v Trnave, rozsudok zo dňa 20. 12. 2018, [5To/75/2018](https://obcan.justice.sk/content/public/item/c1e2ca46-0e4a-4ba1-94c8-9409e68e88f2), ECLI:SK:KSTT:2018:2317010125.2.*
+
+**Štúdium spisu a príprava obhajoby.** Ústavný súd pri výklade práva poznať predmet obvinenia poukázal aj na možnosť obvineného a obhajcu študovať spis. Prístup k spisu im umožňuje pripraviť argumenty a dôkazné návrhy vo vzťahu ku konkrétnemu obvineniu. Nález riešil prieskum totožnosti skutku, o individuálnom odopretí nahliadnutia nerozhodoval.
+
+*Ústavný súd SR, nález zo dňa 18. 3. 2015, [IV. ÚS 98/2014](https://www.ustavnysud.sk/docDownload/14ee47d9-ee63-44ea-9d9d-fd439ecba96e).*
+
+**Nahliadnutie do spisu a vyhotovenie kópie.** Najvyšší súd porovnal dátum doručenia znaleckého posudku s termínmi, keď obvinený mohol študovať spis. Prístup mal aj po založení posudku. Kópiu spisu nedostal, pretože na doručenú výzvu nereagoval a náklady neuhradil. Pri doložených možnostiach oboznámiť sa so spisom súd nezistil porušenie práva na obhajobu.
+
+*NS SR, uznesenie zo dňa 16. 10. 2018, [2Tdo/15/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=134512), ECLI:SK:NSSR:2018:1516010173.1.*
+
+**Obsah zberného spisu dovolacieho súdu.** Ústavný súd v bode 14 nesúhlasil s paušálnym obmedzením práva nazerať do spisu iba na základný spis. V konkrétnej veci však zberný spis obsahoval zápisnicu o hlasovaní, ku ktorej sťažovateľ nemal prístup, a rozhodnutia dostupné aj v sprístupnenom trestnom spise. Ústavne významné porušenie preto nezistil.
+
+*Ústavný súd SR, nález zo dňa 23. 6. 2022, [III. ÚS 530/2021](https://www.ustavnysud.sk/docDownload/ce5a70d3-2263-4221-a4b7-f8bdb22e88f1).*
+
+**Nedostupný pôvodný spis pri obnove.** Ústavný súd zohľadnil, že súdy mali pôvodný rozsudok, ďalší pripojený spis a podklady navrhovateľa. Ten neuviedol, ktorý podklad rozhodnutia nepoznal alebo ku ktorej okolnosti sa nemohol vyjadriť. V týchto pomeroch nemožnosť nahliadnuť do pôvodného spisu neviedla k odopretiu prístupu k súdu (body 53 až 57).
+
+*Ústavný súd SR, uznesenie zo dňa 8. 9. 2020, [IV. ÚS 422/2020](https://www.ustavnysud.sk/docDownload/d05af82d-2542-4f19-8cea-0c8327025906).*
+
 ### § 70 — Poriadková pokuta
 
 > **§ 70**
@@ -893,3 +1469,15 @@ Poriadková pokuta je procesným donucovacím nástrojom slúžiacim na udržani
 Výška pokuty je diferencovaná podľa toho, či ide o fyzickú osobu (do 1 650 eur) alebo právnickú osobu (do 16 590 eur, teda desaťnásobok), čo reflektuje typicky vyššiu majetkovú kapacitu právnických osôb a potrebu, aby aj pre ne bola pokuta skutočne odstrašujúca. Podmienkou uloženia pokuty je predchádzajúce upozornenie dotknutej osoby na túto možnosť — ide o procesnú záruku analogickú upozorneniu pri fikcii doručenia (§ 67), ktorá zabezpečuje informovanosť o hroziacom následku.
 
 Odsek 2 rieši osobitné postavenie príslušníkov niektorých profesií (prokurátor, obhajca, príslušník v služobnom pomere) a osôb vo väzbe či výkone trestu — namiesto poriadkovej pokuty možno vec prenechať príslušnému disciplinárnemu orgánu (komora, nadriadený orgán) alebo riaditeľovi väzenského zariadenia, čo rešpektuje existenciu paralelných disciplinárnych režimov pre tieto osoby a vyhýba sa duplicitnému alebo nekoordinovanému postihu. Napokon proti rozhodnutiu o uložení poriadkovej pokuty (aj proti rozhodnutiu o prenechaní veci na disciplinárne konanie) je vždy prípustná sťažnosť s odkladným účinkom (odsek 3) — táto procesná záruka zabraňuje výkonu sankcie skôr, než je jej dôvodnosť s konečnou platnosťou potvrdená nadriadeným orgánom.
+
+**Upozornenie na pokutu pri vydaní veci.** V tejto veci Najvyšší súd nepovažoval upozornenie na možnosť uloženia poriadkovej pokuty za donútenie. Výška pokuty nebola konkretizovaná, obvineného poučili aj o možnosti odňatia veci a podľa súdu vzhľadom na predchádzajúce odsúdenia poznal trestnoprávne následky držby drog. Súd skúmal dobrovoľnosť vydania veci, nerozhodoval o uložení pokuty.
+
+*NS SR, uznesenie zo dňa 26. 6. 2019, [4Tdo/26/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=130380), ECLI:SK:NSSR:2019:2315010074.1.*
+
+**Zníženie pokuty v sťažnostnom konaní.** Krajský súd zrušil uznesenie o poriadkovej pokute 500 eur a obhajcovi uložil pokutu 100 eur. Najvyšší súd vysvetlil, že ani nové rozhodnutie o výške pokuty nezmenilo procesnú povahu uznesenia. Pri odmietnutí dovolania preto neposudzoval, či obhajca svoju neprítomnosť dostatočne ospravedlnil.
+
+*NS SR, uznesenie zo dňa 13. 2. 2019, [3Tdo/3/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=132429), ECLI:SK:NSSR:2019:4614010060.1.*
+
+**Primeranosť prvej poriadkovej pokuty.** Obžalovaný bol riadne predvolaný a poučený, ale neúčasť na verejnom zasadnutí o vlastnom odvolaní dostatočne neospravedlnil. Iný senát krajského súdu zohľadnil význam zmareného úkonu aj to, že išlo o prvú pokutu. Na zabezpečenie účasti pokladal za dostatočných 300 eur namiesto pôvodných 500 eur.
+
+*Krajský súd v Žiline, uznesenie zo dňa 25. 6. 2019, [2Tos/28/2019](https://obcan.justice.sk/content/public/item/8d93991d-d3f7-41d5-9905-3a36ce7ca37c), ECLI:SK:KSZA:2019:5614010187.8.*

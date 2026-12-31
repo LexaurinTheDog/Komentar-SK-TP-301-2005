@@ -33,6 +33,10 @@ Odsek 2 taxatívne vymenúva výroky cudzieho rozhodnutia, ktoré možno uznať.
 
 Odsek 3 upravuje výnimku zo zásady uznania: ak sa už uznané cudzie rozhodnutie následne zmenilo vo výroku o vine v prospech odsúdeného (typicky pri zmiernení alebo zrušení odsúdenia v cudzom štáte), takáto zmena pôsobí na území Slovenskej republiky priamo, bez nutnosti osobitného uznávacieho konania. Táto úprava reflektuje zásadu priaznivosti pre odsúdeného a zabraňuje nežiaducemu stavu, keď by na Slovensku pretrvávali účinky prísnejšieho rozhodnutia, hoci v cudzine už bolo zmiernené.
 
+**Rozsah uznania pri uloženom treste odňatia slobody.** Hoci odsek 2 písm. b) výslovne uvádza trest, Najvyšší súd odmietol výklad, ktorý by uznanie obmedzil na výrok o treste. Výslovný odkaz na vinu v písm. a) vysvetlil tým, že tam ide o situácie bez uloženia trestu. Opieral sa aj o odsek 3 a účinky uznaného rozhodnutia podľa § 519.
+
+*NS SR, rozsudok zo dňa 6. 6. 2017, [3Urto/2/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=146320), ECLI:SK:NSSR:2017:7015897194.1.*
+
 ### § 516 — Podmienky uznania
 
 > **§ 516**
@@ -58,6 +62,10 @@ Písmeno d) viaže uznanie na dodržanie zásad spravodlivého procesu podľa č
 
 Odsek 2 rieši osobitnú situáciu, keď sa uznávacie konanie vedie v súvislosti s prevzatím alebo odovzdaním odsúdeného na výkon trestu (druhý diel) alebo s prevzatím/odovzdaním výkonu podmienečného trestu s dohľadom (tretí diel), pri ktorých sa spravidla vyžaduje súhlas odsúdeného. Ak odsúdený tento súhlas počas konania odvolá, nebráni to uznaniu cudzieho rozhodnutia — zákon tým oddeľuje otázku uznania (ktoré môže prebehnúť aj bez súhlasu) od otázky faktického odovzdania. Účinky takto uznaného rozhodnutia sa spravujú primerane § 519 ods. 4, ktorý rieši obdobnú situáciu pri výkone.
 
+**Právoplatnosť a ďalšie opravné prostriedky.** Súd pri posúdení § 516 ods. 1 písm. b) vychádzal z príloh predložených českým súdom a z doložiek právoplatnosti a vykonateľnosti. Tvrdenie o mimoriadnom opravnom prostriedku ani zámer domáhať sa obnovy nespochybnili splnenie tejto podmienky. Prípadný neskorší zánik vykonateľnosti odlíšil od otázky uznania.
+
+*NS SR, uznesenie zo dňa 14. 4. 2021, [1Urto/1/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=122597), ECLI:SK:NSSR:2021:8020200656.2.*
+
 ### § 517 — Premena trestu
 
 > **§ 517**
@@ -75,6 +83,22 @@ Ustanovenie upravuje dva alternatívne mechanizmy uznania cudzieho trestu — pr
 Odsek 2 zavádza alternatívny postup kontinuácie, ktorý je použiteľný pri treste odňatia slobody, ak je jeho dĺžka a druh zlučiteľný so slovenským právnym poriadkom — v takom prípade súd nemusí trest premieňať, ale rozhodne o pokračovaní vo výkone pôvodne uloženého trestu. Tento zjednodušený postup je vylúčený, ak sa uznanie týka len časti viacerých trestných činov, o ktorých cudzie rozhodnutie pojednávalo, keďže by nebolo možné oddeliť časť trestu pripadajúcu na uznávaný čin.
 
 Odsek 3 sa vzťahuje špecificky na uznanie cudzieho majetkového rozhodnutia a rieši osud prepadnutého majetku, veci alebo ich časti — súd musí vysloviť, komu tento majetok pripadne, pričom ak tak neurobí výslovne, nastupuje zákonná domnienka, že vlastníkom sa právoplatnosťou rozhodnutia o uznaní stáva Slovenská republika.
+
+**Pokračovanie bez premeny a nahradenie trestu.** Najvyšší súd považoval druh aj výmeru českého trestu odňatia slobody v trvaní dvanásť rokov a šesť mesiacov za zlučiteľné so slovenským právom. Podľa odseku 2 ho preto prevzal bez nového určovania primeraného trestu. O nahradení podľa odseku 1 by uvažoval až pri nesplnení podmienok odseku 2. Vo výroku výslovne uviedol pokračovanie vo výkone bez premeny.
+
+*NS SR, rozsudok zo dňa 6. 6. 2017, [3Urto/2/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=146320), ECLI:SK:NSSR:2017:7015897194.1.*
+
+**Pokračovanie vo výkone trestu.** Najvyšší súd posudzoval druh a dĺžku uloženého trestu aj trestnú sadzbu. Pri zlučiteľnosti štvorročného trestu so slovenským právnym poriadkom akceptoval pokračovanie vo výkone bez premeny podľa § 517 ods. 2. Osobitne preskúmal, či stupeň stráženia zodpovedá podmienkam výkonu v štáte pôvodu.
+
+*NS SR, uznesenie zo dňa 14. 4. 2021, [1Urto/1/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=122597), ECLI:SK:NSSR:2021:8020200656.2.*
+
+**Žiadosť o miernejší druh trestu.** Odsúdený navrhoval okrem iného domáce väzenie. Pri posudzovaní podľa § 517 ods. 2 a § 17 zákona č. 549/2011 Z. z. najvyšší súd považoval druh aj dĺžku uloženého trestu za zlučiteľné so slovenským právom. Žiadosť smerovala k novému výberu miernejšej sankcie, na ktorý krajský súd pri uznaní nemal oprávnenie.
+
+*NS SR, uznesenie zo dňa 19. 11. 2020, [4Urto/7/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123308), ECLI:SK:NSSR:2020:4020200130.1.*
+
+**Prevzatie sankcie bez novej výmery (§ 517 ods. 2).** Najvyšší súd rozlíšil prevzatie cudzej sankcie do výroku slovenského rozsudku od jej nahradenia trestom, ktorý by slovenský súd uložil pri vlastnom rozhodovaní. Pri posúdení zlučiteľnosti sledoval druh a dĺžku trestu vo vzťahu k sadzbe za konkrétny čin aj spôsob výkonu vrátane kategórie ústavu. V tejto veci ponechal ročný trest bez premeny napriek požiadavke odsúdeného na súhrnný trest.
+
+*NS SR, uznesenie zo dňa 25. 11. 2020, [3Urto/6/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124992), ECLI:SK:NSSR:2020:7020200663.1.*
 
 ### § 518 — Uznávacie konanie
 
@@ -98,6 +122,38 @@ Miestna príslušnosť sa určuje podľa bydliska alebo sídla odsúdeného, sub
 
 Proti rozsudku je prípustné odvolanie, ktoré môže podať nielen odsúdený a prokurátor, ale aj minister spravodlivosti osobne — ide o výnimočné oprávnenie, ktoré zdôrazňuje význam medzištátnych vzťahov v tejto oblasti. Odvolací súd rozhoduje tiež na neverejnom zasadnutí a má kasačnú aj apelačnú právomoc — buď odvolanie zamietne, alebo napadnuté rozhodnutie zruší a po prípadnom doplnení konania sám rozhodne rozsudkom. Odsek 5 upravuje nadväzujúce administratívne povinnosti súdu po právoplatnosti — vrátenie spisového materiálu ministerstvu, informovanie generálnej prokuratúry pre účely registra trestov a pri právnických osobách upovedomenie príslušného registra (napr. obchodného registra).
 
+**Rozhodnutie o odvolaní v uznávacom konaní.** Najvyšší súd vyložil tretiu vetu odseku 4 tak, že ak odvolanie nezamietne, musí sám s konečnou platnosťou rozhodnúť o uznaní. Vec nemohol vrátiť krajskému súdu. Preskúmal preto rozsudok ako celok, zrušil ho a vlastným rozsudkom opravil rozsah uznania aj výrok o pokračovaní vo výkone trestu.
+
+*NS SR, rozsudok zo dňa 6. 6. 2017, [3Urto/2/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=146320), ECLI:SK:NSSR:2017:7015897194.1.*
+
+**Tvrdenie o úhrade výživného v odvolaní proti uznaniu.** Odsúdený tvrdil, že riadne platí výživné a uhradil aj dlh. Najvyšší súd vysvetlil, že v uznávacom konaní nemôže skúmať prípadnú ďalšiu trestnú činnosť v inom štáte a s ňou spojenú otázku účinnej ľútosti. Stotožnil sa s posúdením podmienok uznania a odvolanie podľa § 518 ods. 4 zamietol. O tom, či odsúdený dlh skutočne uhradil, tým nerozhodol.
+
+*NS SR, uznesenie zo dňa 17. 4. 2019, [3Urto/5/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=131679), ECLI:SK:NSSR:2019:8018200719.1.*
+
+**Zamietnutie bez prieskumu uznania peňažnej sankcie.** Hoci odsek 4 upravuje zamietnutie nedôvodného odvolania, pri oneskorenom odvolaní proti uznaniu holandského rozhodnutia ho Najvyšší súd použil spolu s § 316 ods. 1 per analogiam. Výrok tak nevyjadruje vecné stanovisko k zákonnosti uznania peňažného trestu a náhradného trestu odňatia slobody.
+
+*NS SR, uznesenie zo dňa 15. 4. 2021, [5Urto/4/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=122602), ECLI:SK:NSSR:2021:1019200375.1.*
+
+**Vecné posúdenie odvolania pri prevzatí poľského trestu.** Po overení oprávnenia odsúdeného podľa § 15 ods. 5 zákona č. 549/2011 Z. z. a včasnosti podania súd skúmal, či bol potrebný osobný súhlas odsúdeného a aký význam má podanie opravného prostriedku v Poľsku. Odvolanie zamietol podľa odseku 4 po posúdení oboch námietok.
+
+*NS SR, uznesenie zo dňa 21. 10. 2020, [4Urto/6/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123378), ECLI:SK:NSSR:2020:5020010014.1.*
+
+**Predmet odvolacieho prieskumu.** Pri odvolaní proti slovenskému rozsudku o uznaní súd preskúmal zákonnosť a odôvodnenosť výrokov aj predchádzajúci postup. Odmietol však opätovne preskúmavať pôvodné české konanie nad rámec osvedčenia a predloženého rozhodnutia. Odvolanie podľa § 518 ods. 4 druhej vety zamietol.
+
+*NS SR, uznesenie zo dňa 14. 4. 2021, [1Urto/1/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=122597), ECLI:SK:NSSR:2021:8020200656.2.*
+
+**Námietka chýbajúcej informácie o konaní.** Odsúdený tvrdil, že o začatí uznávacieho konania nevedel. Pri rozhodovaní o odvolaní najvyšší súd zohľadnil osobnú účasť v pôvodnom konaní, doručenie slovenského rozsudku aj skutočnosť, že sa odsúdený s jeho obsahom oboznámil a podal odvolanie. V tejto veci nezistil nedostatok informácií brániaci výkonu práv. Odvolanie podľa § 518 ods. 4 zamietol.
+
+*NS SR, uznesenie zo dňa 26. 1. 2021, [4Urto/1/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=124611), ECLI:SK:NSSR:2021:1020201260.1.*
+
+**Prípustnosť a dôvodnosť odvolania (§ 518 ods. 4).** Odvolací súd najprv overil oprávnenie odsúdeného podľa § 15 ods. 5 zákona č. 549/2011 Z. z. a včasnosť odvolania. Následne preskúmal námietky k súhlasu s výkonom trestu a k zlučiteľnosti sankcie. Až po ich vecnom posúdení odvolanie na neverejnom zasadnutí zamietol ako nedôvodné.
+
+*NS SR, uznesenie zo dňa 25. 11. 2020, [3Urto/6/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=124992), ECLI:SK:NSSR:2020:7020200663.1.*
+
+**Rozsah prieskumu uznávacieho rozsudku.** Odsúdený žiadal zrušiť rozsudok a po doplnení konania odmietnuť uznanie. Najvyšší súd preskúmal aj postup pred vydaním rozsudku. Chýbajúce údaje v osvedčení o konaní v neprítomnosti porovnal s európskym zatýkacím rozkazom a s talianskym rozsudkom. Keďže v týchto listinách našiel informácie o zastúpení a nezistil dôvod povinného odmietnutia, odvolanie podľa § 518 ods. 4 zamietol.
+
+*NS SR, uznesenie zo dňa 26. 1. 2021, [2Urto/1/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=124691), ECLI:SK:NSSR:2021:7020200494.1.*
+
 ### § 519 — Účinky uznaného cudzieho rozhodnutia
 
 > **§ 519**
@@ -117,6 +173,10 @@ Základným účinkom uznania je fikcia rovnocennosti — uznané cudzie rozhodn
 Odsek 2 obmedzuje personálny rozsah účinkov uznania — ak cudzie rozhodnutie postihuje viacero osôb, uznanie sa vzťahuje len na tú osobu (osoby), ktorej sa týkal konkrétny návrh na uznanie; voči ostatným spoluodsúdeným cudzie rozhodnutie účinky uznania nezakladá. Odsek 3 rieši špecifickú situáciu pokračovacieho trestného činu, ktorého jednotlivé čiastkové útoky boli spáchané na území viacerých štátov — uznanie cudzieho rozhodnutia týkajúceho sa len zahraničnej časti skutku nebráni trestnému stíhaniu za zvyšné čiastkové útoky spáchané na Slovensku, čím sa zabraňuje neodôvodnenej beztrestnosti za časť trestnej činnosti.
 
 Odsek 4 je procesnou poistkou proti obchádzaniu zmyslu inštitútu odovzdania na výkon trestu prostredníctvom dodatočného odvolania súhlasu odsúdeným alebo iným zmarením odovzdania. Aj v takom prípade zostáva uznané rozhodnutie vykonateľné na Slovensku, avšak len za podmienky, že odsúdený trest v odsudzujúcom štáte nevykonal v plnom rozsahu (respektíve pri podmienečnom prepustení len ak odsudzujúci štát žiada výkon zvyšku trestu z dôvodu neosvedčenia sa v skúšobnej dobe) — vylučuje sa tak dvojitý výkon už raz vykonaného trestu.
+
+**Účinky uznania ako argument pri výklade § 515.** Najvyšší súd vysvetlil, že cudzie rozhodnutie by bez uznania viny nemohlo mať rovnaké účinky ako rozsudok slovenského súdu. Aj z toho vyvodil, že uznanie výroku o treste odňatia slobody zahŕňa uznanie výroku o vine.
+
+*NS SR, rozsudok zo dňa 6. 6. 2017, [3Urto/2/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=146320), ECLI:SK:NSSR:2017:7015897194.1.*
 
 ### § 520 — Väzba
 
@@ -159,6 +219,14 @@ Odsek 1 obsahuje dôležitú poistku pre osobitné prípady prevzatia odsúdené
 Príslušnosť na nariadenie výkonu sa presúva z krajského súdu (ktorý rozhodoval o uznaní) na okresný súd, čo zodpovedá bežnej úprave vykonávacieho konania v trestnom poriadku. Určujúcim kritériom je bydlisko odsúdeného, subsidiárne (bez bydliska na Slovensku) je príslušný Mestský súd Bratislava I; pri majetkovom rozhodnutí sa príslušnosť viaže na polohu majetku.
 
 Odseky 5 a 6 riešia situáciu, keď odsúdený v čase uznania ešte fyzicky vykonáva trest v cudzine a má byť následne odovzdaný na Slovensko — súd musí nariadiť výkon uznaného rozhodnutia ešte pred termínom odovzdania, a pri rozhodovaní o dĺžke trestu, ktorý má byť vykonaný, musí zohľadniť (započítať) už vykonanú väzbu, už vykonaný trest v cudzine, ako aj dobu prevozu, aby nedošlo k duplicitnému postihu za rovnaký čas obmedzenia osobnej slobody. Odsek 7 zohľadňuje následnú zmenu okolností — amnestiu, milosť alebo iné rozhodnutie odsudzujúceho štátu, ktoré robí cudzie rozhodnutie (čiastočne alebo úplne) nevykonateľným; súd na to musí reagovať buď ukončením výkonu trestu, alebo rozhodnutím o zostávajúcej časti trestu, ktorá sa má ešte vykonať, pričom proti tomuto rozhodnutiu je prípustná sťažnosť. Odsek 8 napokon subsidiárne odkazuje na všeobecné ustanovenia trestného poriadku o vykonávacom konaní, ktoré sa použijú vo zvyšku primerane.
+
+**Kedy sa skončila väzba a začal výkon trestu (§ 521 ods. 6).** Krajský súd určil začiatok výkonu trestu podľa dňa právoplatnosti rakúskeho rozsudku, 27. januára 2012. Najvyšší súd vychádzal z údaja v rozsudku súdu v Leobene o započítaní väzby do 25. januára 2012 do 15.00 hod. Týmto okamihom sa podľa neho začal výkon trestu. Listiny zároveň preukazovali, že po vydaní zo Slovenska 6. decembra 2011 obmedzenie osobnej slobody pokračovalo v Rakúsku. Súd uznesenie zrušil a sám započítal príslušné obdobia. V záhlaví elektronického prepisu je spisová značka uvedená ako 3Urtos/2/2015.
+
+*NS SR, uznesenie zo dňa 15. 4. 2015, [3Urtos/2/2015](https://www.nsud.sk/ws/opendata.php?getDecision&id=164920), ECLI:SK:NSSR:2015:5013000006.1.*
+
+**Nadväzujúci výpočet po podmienečnom prepustení.** V neskoršom uznesení súd uviedol skoršie rozhodnutie z 15. apríla 2015 pod označením 3 Urtost 2/2015 a prevzal rovnakú časovú hranicu medzi väzbou a výkonom trestu. Pri rozhodovaní o zvyšku trestu vychádzal z pôvodného predpokladaného konca výkonu a z dátumu podmienečného prepustenia. Výpočet krajského súdu opravil o jeden deň.
+
+*NS SR, uznesenie zo dňa 17. 12. 2020, [5Urtos/7/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123077), ECLI:SK:NSSR:2020:5014000035.1.*
 
 ### Druhý diel — Prevzatie a odovzdanie odsúdeného na výkon trestu odňatia slobody
 

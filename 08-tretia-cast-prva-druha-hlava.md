@@ -27,6 +27,14 @@ Odsek 3 upravuje vecnú príslušnosť jednotlivých zložiek súdu na konanie a
 
 ---
 
+**Senát alebo samosudca.** Najvyšší súd pri výklade nezákonného zloženia súdu uviedol ako príklad rozhodovanie samosudcom namiesto senátu alebo naopak. Rozlíšil aj porušenie pravidiel pridelenia veci vedúce k odňatiu zákonnému sudcovi. Obsah dovolania takú chybu nekonkretizoval.
+
+*NS SR, uznesenie zo dňa 11. 5. 2021, [4Tdo/4/2021](https://www.nsud.sk/ws/opendata.php?getDecision&id=124211), ECLI:SK:NSSR:2021:4218010645.1.*
+
+**Samosudca pri spoločnom prejednaní dvoch prečinov.** Okresný súd odôvodnil postup podľa ods. 3 písm. b) tým, že išlo o prečiny. Samosudca tak prejednal porušovanie domovej slobody aj nebezpečné vyhrážanie v ich kvalifikovaných podobách.
+
+*Okresný súd Nitra, rozsudok zo dňa 21. 6. 2017, [21T/97/2014](https://obcan.justice.sk/content/public/item/fc2b50e4-b148-4473-8241-8b6c2ca9d252), ECLI:SK:OSNR:2017:4114011078.14.*
+
 ### § 238 — Preskúmanie obžaloby a rozhodovanie o väzbe
 
 > **§ 238**
@@ -51,6 +59,34 @@ Odsek 4 rieši osobitne naliehavú situáciu obvineného vo väzbe — súd mus�
 
 ---
 
+**Samostatný súdny podklad ďalšej väzby.** Podľa krajského súdu má rozhodnutie po podaní obžaloby zabezpečiť, aby sa pokračujúca väzba pred súdom opierala o rozhodnutie súdu. Samotné podanie obžaloby prokurátorom túto funkciu neplní. Obžalovaný dostal pri rozhodovaní priestor predniesť dôvody proti ponechaniu vo väzbe.
+
+*Krajský súd v Bratislave, uznesenie zo dňa 17. 4. 2019, [1Tos/33/2019](https://obcan.justice.sk/content/public/item/14bada8c-4d77-42fa-8f81-7f6779aa3a38), ECLI:SK:KSBA:2019:1119010210.1.*
+
+**Rozhodnutie o ďalšom trvaní väzby a individuálna žiadosť.** Po podaní obžaloby súd preskúmal dôvody väzby všetkých štyroch obvinených. Od výroku o ponechaní vo väzbe odlíšil rozhodnutie o žiadosti jedného z nich o prepustenie a o jeho písomnom sľube. V poučení osobitne uviedol rozdielne lehoty na podanie sťažnosti proti týmto výrokom.
+
+*Špecializovaný trestný súd, uznesenie zo dňa 18. 4. 2012, [3T/12/2012](https://obcan.justice.sk/content/public/item/9ffeb2ae-47b7-40a2-a746-4fe542cc2755), ECLI:SK:SSPK:2012:9512100044.8.*
+
+**Rozhodovanie o väzbe po podaní obžaloby.** Krajský súd schválil postup okresného súdu, ktorý po podaní obžaloby obžalovaného vypočul a rozhodol o jeho ponechaní vo väzbe. Pri prieskume vychádzal aj z dôkazov podporujúcich podozrenie a z dôvodov ďalšieho trvania väzby.
+
+*Krajský súd v Košiciach, uznesenie zo dňa 22. 12. 2011, [4Tos/98/2011](https://obcan.justice.sk/content/public/item/4e8ae716-e497-4f6d-83b0-1d51d400d391), ECLI:SK:KSKE:2011:7611010972.1.*
+
+**Rozsah prieskumu po podaní obžaloby.** Pri rozhodovaní o ďalšom trvaní väzby súd preveril pretrvávanie podozrenia a konkrétnych väzobných dôvodov. Za podstatné považoval, či dovtedajšie dôkazy spochybnili dôvodnosť stíhania natoľko, že by bolo zjavne neopodstatnené. Konečné hodnotenie vierohodnosti po kontradiktórnom dokazovaní patrilo na hlavné pojednávanie.
+
+*Krajský súd Bratislava, uznesenie zo dňa 8. 11. 2018, [2Tos/119/2018](https://obcan.justice.sk/content/public/item/8c6d8747-b22a-41fd-8cca-7acc1acdb173), ECLI:SK:KSBA:2018:1518010647.2.*
+
+**Preskúmanie väzby po podaní obžaloby.** Najvyšší súd najprv preveril procesné podmienky vrátane včasnosti podania obžaloby. Potom osobitne posúdil podozrenie podľa stavu dokazovania v tomto štádiu, trvanie konkrétnej obavy a možnosť nahradiť väzbu dohľadom. Ponechanie vo väzbe v danej veci obstálo.
+
+*Najvyšší súd SR, uznesenie zo dňa 10. 9. 2018, [4Tost/36/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=81162), ECLI:SK:NSSR:2018:9518100181.1.*
+
+**Rozsah skúmania po podaní obžaloby.** Obvinení spochybnili zákonnosť a použiteľnosť dôkazov z prípravného konania. Pri väzobnom prieskume najvyšší súd posudzoval, či dovtedajší stav dokazovania naďalej podporuje podozrenie. Podrobné uzavretie otázky viny v tomto štádiu by podľa neho predurčilo výsledok hlavného pojednávania.
+
+*Najvyšší súd SR, uznesenie zo dňa 8. 2. 2018, [3Tost/5/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=75453), ECLI:SK:NSSR:2018:9518100008.2.*
+
+**Od prezretia obžaloby k rozhodnutiu.** Po úvodnom prezretí obžaloby podľa odseku 1 samosudca preskúmal obžalobu spolu so spisovým materiálom. Stíhanie zastavil podľa § 241 ods. 1 písm. c) v spojení s § 215 ods. 1 písm. b).
+
+*Okresný súd Bratislava I, uznesenie zo dňa 23. 2. 2018, [3T/41/2017](https://obcan.justice.sk/content/public/item/2d16b142-9f22-4859-848d-8137a021e9dd), ECLI:SK:OSBA1:2018:1117010667.1.*
+
 ### § 239 — Späťvzatie obžaloby alebo návrhu dohody o vine a treste a ustúpenie od obžaloby
 
 > **§ 239**
@@ -68,6 +104,14 @@ Späťvzatie podľa odseku 1 je možné len do začatia hlavného pojednávania 
 Ustúpenie od obžaloby podľa odseku 2 je naproti tomu možné až na hlavnom pojednávaní, teda v neskoršom štádiu konania, a má zásadne odlišný následok — súd obžalovaného oslobodí, či už v celom rozsahu, alebo len pre niektorý zo skutkov, od ktorého prokurátor ustúpil. Kým späťvzatie obžaloby vec vracia späť do prípravného konania bez meritórneho rozhodnutia o vine, ustúpenie od obžaloby na hlavnom pojednávaní vedie k oslobodzujúcemu rozsudku, ktorý zakladá prekážku veci rozsúdenej. Rozlíšenie oboch inštitútov má preto zásadný význam pre ďalší osud veci a pre postavenie obvineného.
 
 ---
+
+**Ustúpenie od obžaloby v následnom civilnom spore.** Z pripojeného trestného spisu okresný súd zistil, že po ustúpení prokurátora od obžaloby na hlavnom pojednávaní nasledovalo oslobodenie. Pre náhradu škody skúmal zvlášť, či žalobca ešte v prípravnom konaní napadol uznesenie o vznesení obvinenia. Ide o zistenie civilného súdu z trestného spisu.
+
+*Okresný súd Lučenec, rozsudok zo dňa 17. 7. 2015, [9C/128/2014](https://obcan.justice.sk/content/public/item/0a30a1a3-0fb4-45e2-ad3a-a08f6fdfc72c), ECLI:SK:OSLC:2015:6614213657.3.*
+
+**Ustúpenie od obžaloby iba pri jednom skutku.** Prokurátor na hlavnom pojednávaní ustúpil od obžaloby v bode 3. Odvolací súd považoval oslobodenie podľa § 285 písm. g) v tomto rozsahu za správne. Pri dvoch zostávajúcich skutkoch osobitne preveril naplnenie znakov pokusu podvodu a odvolanie zamietol.
+
+*NS SR, uznesenie zo dňa 9. 1. 2019, [3To/11/2016](https://www.nsud.sk/ws/opendata.php?getDecision&id=133150), ECLI:SK:NSSR:2019:9512100097.3.*
 
 ### § 240 — Doručenie obžaloby
 
@@ -102,6 +146,34 @@ Odsek 4 spresňuje formálne náležitosti dôkazných návrhov (uvedenie okolno
 Odsek 5 stanovuje trojdňovú lehotu na vzájomné oznámenie svedkov a znalcov medzi obvineným a prokurátorom pred hlavným pojednávaním, ak už neboli oznámení skôr; jej nedodržanie bráni výsluchu na hlavnom pojednávaní, pokiaľ s tým prokurátor a obvinený súhlasne nesúhlasia [pozn.: zdrojový text odsek 5 uvádza opačne — výsluch je bez zachovania lehoty možný len so súhlasom oboch strán]. Účelom je zabezpečiť rovnosť zbraní a možnosť druhej strany pripraviť sa na výsluch.
 
 ---
+
+**Čas a spôsob navrhovania dôkazov.** Pri námietke, že súd nevypočul ďalšie svedkyne k doručovaniu, Najvyšší súd popri význame dôkazu pripomenul aj otázku včasnosti návrhu a skutočnej snahy strany zabezpečiť jeho vykonanie. Uviedol ich ako ďalšie možné dôvody nevykonania dôkazu. Osobitný záver o oneskorenosti návrhu v tejto veci nevyslovil.
+
+*NS SR, uznesenie zo dňa 24. 1. 2018, [3Tdo/82/2017](https://www.nsud.sk/ws/opendata.php?getDecision&id=140426), ECLI:SK:NSSR:2018:3111010143.1.*
+
+**Výzva doručená s obžalobou.** Pri námietke, že súd odmietol výsluch svedka, Najvyšší súd preveril aj prípis doručený obvinenému spolu s obžalobou 13. septembra 2017. Obvinený na výzvu podľa odsekov 3 a 4 neoznámil ďalšie návrhy nad rámec zoznamu dôkazov prokurátorky. Súd preveril aj ďalšie príležitosti na navrhnutie výsluchu počas hlavného pojednávania.
+
+*NS SR, uznesenie zo dňa 17. 9. 2019, [4Tdo/35/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=129214), ECLI:SK:NSSR:2019:2517010267.1.*
+
+**Žiadosť adresovaná obhajcovi a návrh pred súdom.** Obvinený tvrdil, že o zabezpečenie kamerového záznamu požiadal predchádzajúceho obhajcu. Najvyšší súd pri skúmaní výhrady porušenia práva na obhajobu overil, či návrh dostal súd. Podľa spisu ho obvinený neuplatnil ani na výzvu podľa odseku 3 po doručení obžaloby, ani v ďalšom dokazovaní pred prvostupňovým alebo odvolacím súdom.
+
+*NS SR, uznesenie zo dňa 3. 12. 2019, [4Tdo/16/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128178), ECLI:SK:NSSR:2019:8213010339.1.*
+
+**Včasnosť a aktivita pri dôkazných návrhoch.** Pri odlíšení nevykonania dôkazu od nezákonného spôsobu jeho vykonania najvyšší súd všeobecne poukázal aj na koncentráciu dokazovania. Medzi situácie, keď súd nemusí vykonať navrhnutý dôkaz, zaradil podanie návrhu po lehote podľa odseku 3 druhej vety a nedostatok reálnej snahy strany o vykonanie dôkazu podľa odseku 4 tretej vety. V konkrétnej veci skúmal aj dôvody, pre ktoré odvolací súd ďalšie dokazovanie nepovažoval za potrebné.
+
+*NS SR, uznesenie zo dňa 18. 12. 2019, [3Tdo/74/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=128053), ECLI:SK:NSSR:2019:5116011337.1.*
+
+**Dodatočný návrh na výsluch ďalších osôb.** Dovolací súd zaznamenal, že prvostupňový súd podľa odseku 3 odmietol návrh na ďalšie výsluchy o tom, či k útoku došlo v pohostinstve. K tejto otázke už vypovedali iní svedkovia. Pri hodnotení postupu súdu preveril aj ďalšie dokazovanie a záverečné vyjadrenia strán k jeho doplneniu.
+
+*NS SR, uznesenie zo dňa 14. 1. 2020, [4Tdo/71/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=127920), ECLI:SK:NSSR:2020:6713010092.1.*
+
+**Koncentrácia dôkazných návrhov.** Najvyšší súd pri výklade práva na obhajobu rozlíšil návrh po lehote podľa odseku 3 a nedostatok reálnej snahy o vykonanie dôkazu podľa odseku 4. Išlo o všeobecnú úvahu. Pri konkrétnych návrhoch skúmal aj obsah odôvodnenia odvolacieho rozsudku.
+
+*NS SR, uznesenie zo dňa 22. 1. 2020, [3Tdo/65/2019](https://www.nsud.sk/ws/opendata.php?getDecision&id=127744), ECLI:SK:NSSR:2020:4217010221.1.*
+
+**Doplňujúca poznámka k dôkazným návrhom.** Pri vysvetlení rozdielu medzi nevykonaným a nezákonne vykonaným dôkazom súd ako príklady uviedol oneskorený návrh a nedostatok skutočnej snahy strany o vykonanie dôkazu. Odmietnutie znaleckého vyšetrenia v prejednávanej veci posúdil podľa vysvetlenia jeho nepotrebnosti. O oneskorení tohto návrhu nerozhodoval.
+
+*NS SR, uznesenie zo dňa 4. 11. 2020, [3Tdo/55/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=123370), ECLI:SK:NSSR:2020:3718010068.1.*
 
 ## DRUHÁ HLAVA — PRESKÚMANIE A PREDBEŽNÉ PREJEDNANIE OBŽALOBY
 
@@ -151,6 +223,30 @@ Odsek 4 vymedzuje okruh uznesení napadnuteľných sťažnosťou s odkladným ú
 
 ---
 
+**Rozhodnutie po vrátení veci dovolacím súdom.** Po zrušení trestného rozkazu rozsudkom 3Tdo/66/2018 samosudca pri preskúmaní obžaloby vychádzal aj z doplnenej správy školy za zostávajúce obdobie. Stíhanie zastavil podľa odseku 1 písm. c) v spojení s § 215 ods. 1 písm. b) a s poukazom na § 9 ods. 1 písm. e).
+
+*Okresný súd Prešov, uznesenie zo dňa 28. 8. 2019, [4T/103/2016](https://obcan.justice.sk/content/public/item/efddb1c1-dbf7-41a2-a1d2-dfab33b66a8a), ECLI:SK:OSPO:2019:8116011840.4.*
+
+**Postúpenie veci senátu po preskúmaní obžaloby.** Najvyšší súd akceptoval postup samosudkyne podľa odseku 1 písm. k). Pri preskúmaní obžaloby v júni 2014 už vedela o ďalšom trestnom stíhaní obvineného pred senátom. Dovolací súd spojil význam tejto okolnosti s možnosťou uloženia súhrnného trestu podľa pravidla o pôsobnosti samosudcu v § 349 ods. 2.
+
+*NS SR, uznesenie zo dňa 24. 6. 2020, [2Tdo/11/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=125758), ECLI:SK:NSSR:2020:4114010373.1.*
+
+**Námietka, že súd mal odmietnuť obžalobu.** Po dokazovaní na hlavnom pojednávaní a rozhodnutí o obžalobe dovolací súd nepovažoval za účinnú výhradu, že vec sa mala vrátiť prokurátorovi pre spôsob vykonania dôkazov v prípravnom konaní. Doplnil, že samotné odmietnutie obžaloby a vrátenie veci nie je konečným rozhodnutím vo veci samej.
+
+*NS SR, uznesenie zo dňa 18. 2. 2021, [5Tdo/71/2020](https://www.nsud.sk/ws/opendata.php?getDecision&id=122889), ECLI:SK:NSSR:2021:5416010171.1.*
+
+**Zastavenie stíhania pri preskúmaní obžaloby.** Okresný súd Zvolen v konaní 4 T 138/2010 podľa odseku 1 písm. c) v spojení s § 215 ods. 1 písm. b) zastavil stíhanie, pretože skutok nebol trestným činom a nebol dôvod na jeho postúpenie. Najvyšší súd tento záver akceptoval. Pri tvrdenom bránení v užívaní domu poukázal na nejasnosť, kto bol oprávneným užívateľom, aj na listiny podporujúce presvedčenie obvinenej o vlastnom práve.
+
+*NS SR, uznesenie zo dňa 27. 3. 2013, [3 Tdo 80/2012](https://www.nsud.sk/ws/opendata.php?getDecision&id=27422).*
+
+**Rozhodnutie už pri preskúmaní obžaloby.** Samosudca vysvetlil, prečo na posúdenie trestnosti skutku nepotreboval dokazovanie na hlavnom pojednávaní. Spôsob oznámenia údaja podľa neho vylučoval ohrozenie potrebnej intenzity. Stíhanie preto zastavil už pri preskúmaní obžaloby.
+
+*Okresný súd Bratislava I, uznesenie zo dňa 23. 2. 2018, [3T/41/2017](https://obcan.justice.sk/content/public/item/2d16b142-9f22-4859-848d-8137a021e9dd), ECLI:SK:OSBA1:2018:1117010667.1.*
+
+**Čo by mohlo objasniť hlavné pojednávanie?** Podľa krajského súdu musela byť otázka rozhodujúca pre zastavenie stíhania náležite objasnená už v prípravnom konaní. Prezentované informácie boli v podstate neoveriteľné a súd vysvetlil, prečo by vykonanie dôkazov na hlavnom pojednávaní dôkaznú situáciu nezmenilo.
+
+*Krajský súd Bratislava, uznesenie zo dňa 6. 6. 2018, [1To/47/2018](https://obcan.justice.sk/content/public/item/58310413-da71-4b96-869f-00d83236a6f3), ECLI:SK:KSBA:2018:1117010667.1.*
+
 ### § 243 — Predbežné prejednanie obžaloby
 
 > **§ 243**
@@ -176,6 +272,8 @@ Odsek 3 zakotvuje zásadu verejnosti predbežného prejednania s výnimkou, keď
 Odsek 5 obsahuje osobitne rozpracovanú úpravu možnosti uzavrieť dohodu o vine a treste v rámci predbežného prejednania. Súd môže vypočuť obvineného a poškodeného, zisťuje záujem strán o uzavretie dohody a podľa výsledku buď postupuje priamo podľa § 244 ods. 1 písm. g) (ak to navrhne prokurátor), alebo preruší verejné zasadnutie a umožní stranám dohodu dojednať mimo pojednávacej siene, primerane podľa § 232 a 233. Ak k dohode dôjde, súd postupuje primerane podľa § 331, 333 a 334 (úprava schvaľovania dohody), ak k dohode nedôjde alebo ju súd odmietne či neschváli v navrhnutom rozsahu, prípadne ak obvinený na niektorú z otázok kladenú súdom odpovedal záporne, pokračuje sa vo verejnom zasadnutí na podklade pôvodnej obžaloby. Táto úprava odráža snahu zákonodarcu umožniť konsenzuálne skončenie veci aj v štádiu predbežného prejednania obžaloby pred senátom, bez toho, aby to bránilo pokračovaniu štandardného konania, ak sa dohoda nedosiahne.
 
 ---
+
+<a name="judex-244"></a>
 
 ### § 244 — Rozhodnutie pri predbežnom prejednaní obžaloby
 
@@ -210,7 +308,19 @@ Písmeno k) obsahuje analogickú úpravu ako § 241 ods. 1 písm. l) — pri nar
 
 Odsek 2 ukladá súdu poučovaciu povinnosť pri odlišnej právnej kvalifikácii skutku obdobne ako § 241 ods. 2, navyše však výslovne ukladá vyzvať strany na oznámenie doposiaľ nenavrhnutých dôkazov a upozorniť ich na dôsledky vyplývajúce z § 252 ods. 2 až 5 (týkajúce sa dokazovania na hlavnom pojednávaní). Odsek 3 upravuje prípustnosť sťažnosti proti taxatívne vymedzeným uzneseniam s odkladným účinkom a dôsledky zrušenia uznesenia o prijatí obžaloby nadriadeným súdom — analogicky k § 241 ods. 4, s tým následkom, že vec sa vracia do prípravného konania. Odsek 4 upravuje prerušenie trestného stíhania z dôvodu podania návrhu na začatie prejudiciálneho konania pred Súdnym dvorom Európskej únie, tentoraz v právomoci predsedu senátu.
 
+**Kedy sa mala obžaloba odmietnuť?** V konaní o viacerých útokoch prijímania úplatku najvyšší súd vysvetlil, že chýbajúce obvinenie pre jeden zo skutkov bolo dôvodom na odmietnutie obžaloby a vrátenie veci prokurátorovi pri jej predbežnom prejednaní. Súd prvého stupňa však obžalobu prijal na prejednanie a rozhodol rozsudkom. Tým sa podľa odvolacieho súdu pripravil o možnosť použiť odsek 1 písm. h).
+
+*NS SR, uznesenie zo 17. júla 2012, [4To/4/2012](https://www.nsud.sk/ws/opendata.php?getDecision&id=171731), ECLI:SK:NSSR:2012:9512100002.1.*
+
+Keď súd po zrušení rozsudku obžalobu predsa len odmietol, najvyšší súd zrušil aj toto uznesenie. Vytkol mu nerešpektovanie záväzného právneho názoru podľa § 327 ods. 1 aj chyby pri [predvolaní obvineného](10-tretia-cast-stvrta-piata-siesta-hlava.md#judex-292). K výsledku ďalšieho prejednania pozri [§ 285](09-tretia-cast-tretia-hlava-hlavne-pojednavanie.md#judex-285).
+
+*NS SR, uznesenie z 13. novembra 2012, [4 Tost 40/2012](https://www.nsud.sk/ws/opendata.php?getDecision&id=24835).*
+
 ---
+
+**Závažná procesná chyba a nedostatok dôkazov.** Pri predbežnom prejednaní súd odlíšil závažnú chybu prípravného konania od pochybností o presvedčivosti dôkazov. Neunesenie dôkazného bremena sa môže prejaviť až oslobodením. Pri odmietnutí obžaloby podľa ods. 1 písm. h) pripustil výnimočne úplnú absenciu zákonného dôkazu odôvodňujúceho postavenie pred súd alebo nezákonné získanie podstatného usvedčujúceho dôkazu. Taký stav v prejednávanej veci nezistil.
+
+*NS SR, uznesenie zo dňa 16. 5. 2018, [3Tost/1/2018](https://www.nsud.sk/ws/opendata.php?getDecision&id=78191), ECLI:SK:NSSR:2018:9517100070.1.*
 
 ### § 245 — Nové preskúmanie alebo predbežné prejednanie obžaloby
 
